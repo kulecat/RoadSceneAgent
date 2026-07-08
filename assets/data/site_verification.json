@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "maps": 45,
+    "videos": 18,
+    "collision_videos": 9,
+    "near_miss_videos": 9,
+    "posters": 18
+  },
+  "html_refs": [
+    "assets/css/style.css",
+    "#framework",
+    "#videos",
+    "#maps",
+    "assets/figures/framework.png",
+    "assets/js/site-data.js",
+    "assets/js/main.js"
+  ],
+  "errors": []
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RoadSceneAgent</title>
+    <meta
+      name="description"
+      content="RoadSceneAgent: Interaction-Graph-Guided Trajectory-Level Scenario Generation for Autonomous Driving Testing"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <section id="top" class="hero-inner">
+        <h1>
+          RoadSceneAgent: Interaction-Graph-Guided Trajectory-Level Scenario Generation
+          for Autonomous Driving Testing
+        </h1>
+        <p class="authors">Project page</p>
+        <div class="hero-actions" aria-label="Page links">
+          <a class="button" href="#framework">Framework</a>
+          <a class="button" href="#videos">Scenario Videos</a>
+          <a class="button" href="#maps">Map Gallery</a>
+        </div>
+        <section class="abstract">
+          <h2>Abstract</h2>
+          <p>
+            RoadSceneAgent generates trajectory-level multi-agent driving scenarios from
+            natural-language requests. Instead of asking an LLM to directly produce XY
+            coordinates, the system grounds the request into road structure, actor roles,
+            interaction graphs, reusable scene fragments, motion primitives, timed
+            trajectories, and validation reports. This page presents the framework, generated
+            road-map examples, and dynamic collision or near-miss scenario rollouts.
+          </p>
+        </section>
+      </section>
+    </header>
+
+    <main>
+      <section id="framework" class="section">
+        <figure class="framework-card">
+          <img src="assets/figures/framework.png" alt="RoadSceneAgent framework overview" />
+          <figcaption>
+            RoadSceneAgent grounds a request into a road map and actor roles, builds an
+            InteractionGraph, composes SceneFragments and primitives, and exports validated
+            TimedTrajectory and JSON scenario assets.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="videos" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Dynamic showcase</p>
+          <h2>Collision and near-miss scenario videos</h2>
+          <p>
+            The videos use a unified BEV rendering style. Collision videos stop at impact,
+            while near-miss videos continue after the dangerous interaction.
+          </p>
+        </div>
+        <div class="toggle-bar" role="tablist" aria-label="Video outcome filter">
+          <button class="toggle active" type="button" data-video-filter="all">All</button>
+          <button class="toggle" type="button" data-video-filter="near_miss">Near-miss</button>
+          <button class="toggle" type="button" data-video-filter="collision">Collision</button>
+        </div>
+        <div id="videoGrid" class="video-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="maps" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Map gallery</p>
+          <h2>Generated and retrieved road maps</h2>
+          <p>
+            RoadSceneAgent can retrieve or generate task-specific road maps from natural-language
+            descriptions and explicit geometric constraints. The gallery below shows several
+            representative variants for each road type.
+          </p>
+        </div>
+        <div id="mapGallery" class="map-gallery"></div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>
+        RoadSceneAgent project page. Showcase videos are visual assets; quantitative evidence is
+        reported separately in the paper.
+      </p>
+    </footer>
+
+    <script src="assets/js/site-data.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

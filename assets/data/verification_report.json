@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "expected_per_outcome": 9,
+  "entry_count": 18,
+  "checked_videos": 18,
+  "checked_posters": 18,
+  "outcomes": {
+    "collision": [
+      "curve_road",
+      "four_way_intersection",
+      "freeway_mainline",
+      "freeway_ramp",
+      "multi_lane_straight",
+      "roundabout",
+      "t_intersection",
+      "y_intersection_120",
+      "y_intersection_asymmetric"
+    ],
+    "near_miss": [
+      "curve_road",
+      "four_way_intersection",
+      "freeway_mainline",
+      "freeway_ramp",
+      "multi_lane_straight",
+      "roundabout",
+      "t_intersection",
+      "y_intersection_120",
+      "y_intersection_asymmetric"
+    ]
+  },
+  "errors": []
+}
