@@ -1,0 +1,279 @@
+{
+  "map_id": "synthetic_curve_road_001",
+  "source": {
+    "type": "synthetic_sumo",
+    "region": "synthetic_curve_road_001",
+    "osm_bbox": null
+  },
+  "files": {
+    "osm": null,
+    "bev_image": "data\\maps\\curve_road\\synthetic_curve_road_001\\bev.png",
+    "map_info": "data\\maps\\curve_road\\synthetic_curve_road_001\\map_info.json",
+    "sumo_net": "data\\maps\\curve_road\\synthetic_curve_road_001\\raw\\net.xml",
+    "sumo_node": "data\\maps\\curve_road\\synthetic_curve_road_001\\raw\\nodes.nod.xml",
+    "sumo_edge": "data\\maps\\curve_road\\synthetic_curve_road_001\\raw\\edges.edg.xml"
+  },
+  "coordinate_system": "sumo_world",
+  "scale": 1.0,
+  "road_type": "curve_road",
+  "description": "A clean synthetic two-lane curved road with a moderate bend.",
+  "tags": [
+    "adjacent_lane",
+    "clean",
+    "curve",
+    "curve_road",
+    "lane_keep",
+    "osm",
+    "same_direction",
+    "straight",
+    "synthetic"
+  ],
+  "topology": {
+    "intersection_type": null,
+    "has_crosswalk": false,
+    "has_left_turn_lane": false,
+    "has_opposite_straight_lane": false,
+    "has_adjacent_lane": true,
+    "has_merge_area": false,
+    "has_ramp": false,
+    "max_incoming_edges_at_junction": 1
+  },
+  "retrieval_features": {
+    "supported_scenario_types": [
+      "cut_in",
+      "lane_change"
+    ],
+    "available_maneuvers": [
+      "straight"
+    ],
+    "conflict_patterns": [
+      "same_direction_cut_in"
+    ],
+    "min_lane_length_m": 151.97,
+    "max_curve_complexity": "medium"
+  },
+  "lanes": [
+    {
+      "lane_id": "curve_0",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          2.08,
+          -4.33
+        ],
+        [
+          27.46,
+          7.86
+        ],
+        [
+          52.49,
+          25.88
+        ],
+        [
+          81.71,
+          40.49
+        ],
+        [
+          110.79,
+          48.24
+        ],
+        [
+          140.32,
+          50.21
+        ]
+      ],
+      "boundary_left": [
+        [
+          1.387,
+          -2.888
+        ],
+        [
+          26.638,
+          9.232
+        ],
+        [
+          51.665,
+          27.251
+        ],
+        [
+          81.137,
+          41.984
+        ],
+        [
+          110.528,
+          49.818
+        ],
+        [
+          140.213,
+          51.806
+        ]
+      ],
+      "boundary_right": [
+        [
+          2.773,
+          -5.772
+        ],
+        [
+          28.282,
+          6.488
+        ],
+        [
+          53.315,
+          24.509
+        ],
+        [
+          82.283,
+          38.996
+        ],
+        [
+          111.052,
+          46.662
+        ],
+        [
+          140.427,
+          48.614
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    },
+    {
+      "lane_id": "curve_1",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          0.69,
+          -1.44
+        ],
+        [
+          25.82,
+          10.62
+        ],
+        [
+          50.83,
+          28.63
+        ],
+        [
+          80.57,
+          43.5
+        ],
+        [
+          110.26,
+          51.41
+        ],
+        [
+          140.11,
+          53.4
+        ]
+      ],
+      "boundary_left": [
+        [
+          -0.002,
+          0.002
+        ],
+        [
+          24.997,
+          11.992
+        ],
+        [
+          50.006,
+          30.002
+        ],
+        [
+          79.997,
+          44.994
+        ],
+        [
+          109.998,
+          52.988
+        ],
+        [
+          140.004,
+          54.996
+        ]
+      ],
+      "boundary_right": [
+        [
+          1.382,
+          -2.882
+        ],
+        [
+          26.643,
+          9.248
+        ],
+        [
+          51.654,
+          27.258
+        ],
+        [
+          81.143,
+          42.006
+        ],
+        [
+          110.522,
+          49.832
+        ],
+        [
+          140.216,
+          51.804
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    }
+  ],
+  "lane_graph": {
+    "nodes": [
+      "curve_0",
+      "curve_1"
+    ],
+    "edges": []
+  },
+  "route_templates": [
+    {
+      "name": "route_straight_1",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "curve_0"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    },
+    {
+      "name": "route_straight_2",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "curve_1"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    }
+  ],
+  "conflict_candidates": [],
+  "quality": {
+    "disconnected_component_pruning": {
+      "enabled": true,
+      "component_count": 1,
+      "input_lane_count": 2,
+      "kept_lane_count": 2,
+      "removed_lane_count": 0,
+      "removed_lane_ids": [],
+      "removed_lane_ids_truncated": false
+    },
+    "synthetic_clean": true
+  }
+}

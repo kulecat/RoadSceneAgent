@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:44:11Z"/>
+
+  <node id="17808800" lat="52.0663677" lon="-0.1210163"/>
+  <node id="17808801" lat="52.0662927" lon="-0.1225027"/>
+  <node id="17808802" lat="52.0662152" lon="-0.1234954"/>
+  <node id="17808804" lat="52.0659266" lon="-0.1252173"/>
+  <node id="240024406" lat="52.0662971" lon="-0.1217458"/>
+  <node id="275940199" lat="52.0662892" lon="-0.1229649"/>
+  <node id="275940219" lat="52.0664302" lon="-0.1204644"/>
+  <node id="275940290" lat="52.0668322" lon="-0.1226938"/>
+  <node id="275940291" lat="52.0668883" lon="-0.1227790"/>
+  <node id="275940293" lat="52.0664678" lon="-0.1225270"/>
+  <node id="275940298" lat="52.0665870" lon="-0.1225561"/>
+  <node id="275940309" lat="52.0672713" lon="-0.1236387"/>
+  <node id="275940317" lat="52.0671806" lon="-0.1236303"/>
+  <node id="275942445" lat="52.0662223" lon="-0.1234402"/>
+  <node id="275942480" lat="52.0661339" lon="-0.1240090"/>
+  <node id="275942498" lat="52.0664494" lon="-0.1202190"/>
+  <node id="287016573" lat="52.0663845" lon="-0.1208810"/>
+  <node id="2278500777" lat="52.0670983" lon="-0.1234392"/>
+  <node id="2278500792" lat="52.0671333" lon="-0.1235363"/>
+  <node id="2278500897" lat="52.0662666" lon="-0.1232444"/>
+  <node id="2278501002" lat="52.0663736" lon="-0.1209799"/>
+  <node id="3061125968" lat="52.0661491" lon="-0.1239177"/>
+  <node id="3061125969" lat="52.0661855" lon="-0.1236850"/>
+  <node id="3061125981" lat="52.0661215" lon="-0.1240989"/>
+  <node id="3061125982" lat="52.0660990" lon="-0.1242466"/>
+  <node id="13751191708" lat="52.0667357" lon="-0.1226319"/>
+  <way id="25328003">
+    <nd ref="17808801"/>
+    <nd ref="275940293"/>
+    <nd ref="275940298"/>
+    <nd ref="13751191708"/>
+    <nd ref="275940290"/>
+    <nd ref="275940291"/>
+    <nd ref="2278500777"/>
+    <nd ref="2278500792"/>
+    <nd ref="275940317"/>
+    <nd ref="275940309"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Russell Close"/>
+    <tag k="source:name" v="dictaphone"/>
+  </way>
+  <way id="25328105">
+    <nd ref="275942498"/>
+    <nd ref="275940219"/>
+    <nd ref="287016573"/>
+    <nd ref="2278501002"/>
+    <nd ref="17808800"/>
+    <nd ref="240024406"/>
+    <nd ref="17808801"/>
+    <nd ref="275940199"/>
+    <nd ref="2278500897"/>
+    <nd ref="275942445"/>
+    <nd ref="17808802"/>
+    <nd ref="3061125969"/>
+    <nd ref="3061125968"/>
+    <nd ref="275942480"/>
+    <nd ref="3061125981"/>
+    <nd ref="3061125982"/>
+    <nd ref="17808804"/>
+    <tag k="abutters" v="residential"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="maxspeed" v="30 mph"/>
+    <tag k="name" v="Cheyney Street"/>
+  </way>
+
+</osm>

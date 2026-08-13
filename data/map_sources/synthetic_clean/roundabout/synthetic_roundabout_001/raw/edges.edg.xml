@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge id="ring_0" from="r0" to="r1" numLanes="1" speed="9" priority="4" />
+  <edge id="ring_1" from="r1" to="r2" numLanes="1" speed="9" priority="4" />
+  <edge id="ring_2" from="r2" to="r3" numLanes="1" speed="9" priority="4" />
+  <edge id="ring_3" from="r3" to="r4" numLanes="1" speed="9" priority="4" />
+  <edge id="ring_4" from="r4" to="r5" numLanes="1" speed="9" priority="4" />
+  <edge id="ring_5" from="r5" to="r6" numLanes="1" speed="9" priority="4" />
+  <edge id="ring_6" from="r6" to="r7" numLanes="1" speed="9" priority="4" />
+  <edge id="ring_7" from="r7" to="r0" numLanes="1" speed="9" priority="4" />
+  <edge id="west_to_r4" from="west" to="r4" numLanes="1" speed="9" priority="2" />
+  <edge id="r4_to_west" from="r4" to="west" numLanes="1" speed="9" priority="2" />
+  <edge id="east_to_r0" from="east" to="r0" numLanes="1" speed="9" priority="2" />
+  <edge id="r0_to_east" from="r0" to="east" numLanes="1" speed="9" priority="2" />
+  <edge id="south_to_r6" from="south" to="r6" numLanes="1" speed="9" priority="2" />
+  <edge id="r6_to_south" from="r6" to="south" numLanes="1" speed="9" priority="2" />
+  <edge id="north_to_r2" from="north" to="r2" numLanes="1" speed="9" priority="2" />
+  <edge id="r2_to_north" from="r2" to="north" numLanes="1" speed="9" priority="2" />
+</edges>

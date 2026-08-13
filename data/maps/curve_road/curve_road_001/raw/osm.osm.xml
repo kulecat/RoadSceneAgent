@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T10:41:00Z"/>
+
+  <node id="25696929" lat="51.6147318" lon="-0.1026913"/>
+  <node id="25696934" lat="51.6158613" lon="-0.1026930"/>
+  <node id="25696935" lat="51.6159370" lon="-0.1026241"/>
+  <node id="25696936" lat="51.6159677" lon="-0.1024573"/>
+  <node id="25696937" lat="51.6160944" lon="-0.1017634"/>
+  <node id="1597607144" lat="51.6159577" lon="-0.1028093"/>
+  <node id="1597607151" lat="51.6162189" lon="-0.1028246"/>
+  <node id="9812104449" lat="51.6161569" lon="-0.1031624"/>
+  <node id="9812104451" lat="51.6161438" lon="-0.1031103"/>
+  <node id="9812130257" lat="51.6159130" lon="-0.1026614"/>
+  <node id="9812130258" lat="51.6158919" lon="-0.1026834"/>
+  <node id="9812130259" lat="51.6159531" lon="-0.1027487"/>
+  <node id="9812130260" lat="51.6159673" lon="-0.1026949"/>
+  <node id="9812130261" lat="51.6159982" lon="-0.1025502"/>
+  <node id="9812130262" lat="51.6162434" lon="-0.1012224"/>
+  <node id="9812130263" lat="51.6162470" lon="-0.1012064"/>
+  <node id="9812130264" lat="51.6163248" lon="-0.1008243"/>
+  <node id="9812130265" lat="51.6163711" lon="-0.1007249"/>
+  <node id="9812130266" lat="51.6164918" lon="-0.1005249"/>
+  <node id="9812130267" lat="51.6166642" lon="-0.1003386"/>
+  <node id="9812130268" lat="51.6169973" lon="-0.0999684"/>
+  <node id="9812130269" lat="51.6170089" lon="-0.0999684"/>
+  <node id="9812130270" lat="51.6170317" lon="-0.0999777"/>
+  <node id="9812130271" lat="51.6171327" lon="-0.1003144"/>
+  <node id="9812130280" lat="51.6161996" lon="-0.1028177">
+    <tag k="access" v="no"/>
+    <tag k="barrier" v="gate"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="foot" v="yes"/>
+  </node>
+  <node id="10279144824" lat="51.6158843" lon="-0.1031594"/>
+  <node id="10279144825" lat="51.6158904" lon="-0.1027793">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="gate"/>
+    <tag k="horse" v="no"/>
+    <tag k="motor_vehicle" v="no"/>
+  </node>
+  <node id="10279164298" lat="51.6161391" lon="-0.1017870"/>
+  <node id="10279164299" lat="51.6159166" lon="-0.1027380"/>
+  <node id="13484601101" lat="51.6147899" lon="-0.1027133"/>
+  <way id="4278839">
+    <nd ref="25696929"/>
+    <nd ref="13484601101"/>
+    <nd ref="25696934"/>
+    <nd ref="9812130258"/>
+    <nd ref="9812130257"/>
+    <nd ref="25696935"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Chimes Avenue"/>
+  </way>
+  <way id="146468960">
+    <nd ref="25696935"/>
+    <nd ref="25696936"/>
+    <nd ref="25696937"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Chimes Avenue"/>
+  </way>
+  <way id="1068924164">
+    <nd ref="9812104449"/>
+    <nd ref="9812104451"/>
+    <nd ref="1597607151"/>
+    <nd ref="9812130280"/>
+    <nd ref="1597607144"/>
+    <nd ref="9812130259"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="unpaved"/>
+  </way>
+  <way id="1068928500">
+    <nd ref="9812130259"/>
+    <nd ref="9812130260"/>
+    <nd ref="9812130261"/>
+    <nd ref="10279164298"/>
+    <nd ref="9812130262"/>
+    <nd ref="9812130263"/>
+    <nd ref="9812130264"/>
+    <nd ref="9812130265"/>
+    <nd ref="9812130266"/>
+    <nd ref="9812130267"/>
+    <nd ref="9812130268"/>
+    <nd ref="9812130269"/>
+    <nd ref="9812130270"/>
+    <nd ref="9812130271"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1124026421">
+    <nd ref="10279144824"/>
+    <nd ref="10279144825"/>
+    <nd ref="9812130258"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1124030299">
+    <nd ref="9812130259"/>
+    <nd ref="10279164299"/>
+    <nd ref="9812130258"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

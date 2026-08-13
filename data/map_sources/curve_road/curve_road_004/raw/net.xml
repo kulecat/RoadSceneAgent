@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-30T18:42:17.771239+08:00 by Eclipse SUMO netconvert 1.27.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="data\map_sources\curve_road\curve_road_004\raw\osm.osm.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\map_sources\curve_road\curve_road_004\raw\net.xml"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <processing>
+        <geometry.remove value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.discard-simple value="true"/>
+        <tls.join value="true"/>
+        <tls.guess-signals value="true"/>
+    </tls_building>
+
+    <ramp_guessing>
+        <ramps.guess value="true"/>
+    </ramp_guessing>
+
+    <junctions>
+        <junctions.join value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="-701726.64,-5723601.82" convBoundary="0.00,0.00,344.96,315.94" origBoundary="-0.085296,51.627119,-0.080281,51.630013" projParameter="+proj=utm +zone=30 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <type id="highway.service" priority="1" numLanes="1" speed="5.56" allow="pedestrian delivery bicycle" oneway="0"/>
+
+    <edge id=":1862200637_0" function="internal">
+        <lane id=":1862200637_0_0" index="0" allow="pedestrian delivery bicycle" speed="3.65" length="4.67" shape="345.12,246.37 346.23,247.28 346.55,248.12 346.08,248.87 344.80,249.55"/>
+    </edge>
+    <edge id=":5831586653_0" function="internal">
+        <lane id=":5831586653_0_0" index="0" allow="pedestrian delivery bicycle" speed="3.65" length="4.67" shape="278.35,-1.50 279.75,-1.17 280.40,-0.55 280.30,0.33 279.45,1.50"/>
+    </edge>
+
+    <edge id="-616857029" from="1862200637" to="5831586653" priority="1" type="highway.service" shape="344.96,247.96 335.03,246.98 305.26,256.92 291.42,260.93 283.35,263.27 235.26,287.49 209.98,297.45 190.41,305.17 150.87,313.04 119.24,315.94 93.34,312.87 65.60,299.99 39.20,281.51 22.27,263.22 10.21,241.79 8.25,233.47 3.06,211.37 0.00,183.07 1.93,171.70 2.31,169.43 10.70,145.67 17.45,132.50 28.66,117.00 67.62,84.16 98.34,66.66 124.91,55.49 224.19,20.23 278.90,0.00">
+        <lane id="-616857029_0" index="0" allow="pedestrian delivery bicycle" speed="5.56" length="792.52" shape="344.80,249.55 335.21,248.61 305.74,258.45 291.87,262.47 283.94,264.77 235.91,288.95 210.57,298.94 190.86,306.71 151.10,314.63 119.22,317.55 92.90,314.43 64.80,301.38 38.14,282.72 20.97,264.17 8.70,242.38 6.69,233.84 1.48,211.64 -1.61,183.02 0.35,171.43 0.75,169.03 9.23,145.04 16.08,131.66 27.48,115.90 66.70,82.84 97.63,65.22 124.33,54.00 223.64,18.73 278.35,-1.50"/>
+    </edge>
+    <edge id="616857029" from="5831586653" to="1862200637" priority="1" type="highway.service" shape="278.90,0.00 224.19,20.23 124.91,55.49 98.34,66.66 67.62,84.16 28.66,117.00 17.45,132.50 10.70,145.67 2.31,169.43 1.93,171.70 0.00,183.07 3.06,211.37 8.25,233.47 10.21,241.79 22.27,263.22 39.20,281.51 65.60,299.99 93.34,312.87 119.24,315.94 150.87,313.04 190.41,305.17 209.98,297.45 235.26,287.49 283.35,263.27 291.42,260.93 305.26,256.92 335.03,246.98 344.96,247.96">
+        <lane id="616857029_0" index="0" allow="pedestrian delivery bicycle" speed="5.56" length="783.89" shape="279.45,1.50 224.74,21.73 125.49,56.98 99.05,68.10 68.54,85.48 29.84,118.10 18.82,133.34 12.17,146.30 3.87,169.83 3.51,171.97 1.61,183.12 4.64,211.10 9.81,233.10 11.72,241.20 23.57,262.27 40.26,280.30 66.40,298.60 93.78,311.31 119.26,314.33 150.64,311.45 189.96,303.63 209.39,295.96 234.61,286.03 282.76,261.77 290.97,259.39 304.78,255.39 334.85,245.35 345.12,246.37"/>
+    </edge>
+
+    <junction id="1862200637" type="priority" x="344.96" y="247.96" incLanes="616857029_0" intLanes=":1862200637_0_0" shape="344.96,247.96 345.27,244.78 344.96,247.96">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="5831586653" type="priority" x="278.90" y="0.00" incLanes="-616857029_0" intLanes=":5831586653_0_0" shape="278.90,0.00 277.79,-3.00 278.90,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+
+    <connection from="-616857029" to="616857029" fromLane="0" toLane="0" via=":5831586653_0_0" dir="t" state="M"/>
+    <connection from="616857029" to="-616857029" fromLane="0" toLane="0" via=":1862200637_0_0" dir="t" state="M"/>
+
+    <connection from=":1862200637_0" to="-616857029" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":5831586653_0" to="616857029" fromLane="0" toLane="0" dir="t" state="M"/>
+
+</net>

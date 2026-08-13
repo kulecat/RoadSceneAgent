@@ -1,0 +1,47 @@
+road_type: freeway_mainline
+id_prefix: freeway_mainline
+defaults:
+  enabled: false
+  expected_tags:
+    - freeway
+    - highway
+    - multi_lane
+    - straight
+items:
+  - bbox_wsen: [-0.21439970038275472, 51.57874872655038, -0.21338576952817825, 51.57953313283809]
+    expected_tags:
+      - highway_mainline
+      - expressway
+      - multi_lane
+      - dual_carriageway
+      - high_speed
+      - straight
+      - same_direction
+  - bbox_wsen: [-0.2122779753198323, 51.57231865443554, -0.21111945948149027, 51.57326386963324]
+    expected_tags:
+      - highway
+      - freeway
+      - multi_lane
+      - straight
+      - same_direction
+  - bbox_wsen: [-0.18568663193572202, 51.58595652196318, -0.1845654865182978, 51.58625483582236]
+    expected_tags:
+      - highway
+      - freeway
+      - multi_lane
+      - straight
+      - same_direction
+  - bbox_wsen: [-0.13406199646066377, 51.61210636732987, -0.1333113279771503, 51.61268699710062]
+    expected_tags:
+      - highway
+      - freeway
+      - multi_lane
+      - straight
+      - same_direction
+  - bbox_wsen: [-0.105764831968167, 51.61306008608829, -0.10391420747457804, 51.61367634243221]
+    expected_tags:
+      - highway
+      - freeway
+      - multi_lane
+      - straight
+      - same_direction

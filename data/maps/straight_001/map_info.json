@@ -1,0 +1,129 @@
+{
+  "map_id": "straight_001",
+  "source": {
+    "type": "manual",
+    "region": "synthetic_mvp",
+    "osm_bbox": null
+  },
+  "files": {
+    "bev_image": "data/maps/straight_001/bev.png",
+    "map_info": "data/maps/straight_001/map_info.json",
+    "sumo_net": null,
+    "sumo_node": null,
+    "sumo_edge": null
+  },
+  "coordinate_system": "bev_pixel",
+  "scale": 0.1,
+  "road_type": "multi_lane_straight",
+  "description": "A two-lane same-direction straight urban road segment suitable for lane-change and cut-in interactions. The adjacent lanes run eastbound with enough longitudinal distance for speed and gap manipulation.",
+  "tags": [
+    "straight",
+    "multi_lane",
+    "adjacent_lane",
+    "lane_change",
+    "cut_in",
+    "urban"
+  ],
+  "topology": {
+    "intersection_type": null,
+    "has_crosswalk": false,
+    "has_left_turn_lane": false,
+    "has_opposite_straight_lane": false,
+    "has_adjacent_lane": true,
+    "has_merge_area": false,
+    "has_ramp": false
+  },
+  "retrieval_features": {
+    "supported_scenario_types": [
+      "cut_in",
+      "lane_change"
+    ],
+    "available_maneuvers": [
+      "straight",
+      "lane_change",
+      "cut_in"
+    ],
+    "conflict_patterns": [
+      "same_direction_cut_in",
+      "lane_change_close_gap"
+    ],
+    "min_lane_length_m": 24.0,
+    "max_curve_complexity": "low"
+  },
+  "lanes": [
+    {
+      "lane_id": "eastbound_lane_1",
+      "lane_type": "straight",
+      "centerline": [[10, 90], [80, 90], [150, 90], [230, 90]],
+      "boundary_left": [[10, 83], [80, 83], [150, 83], [230, 83]],
+      "boundary_right": [[10, 97], [80, 97], [150, 97], [230, 97]],
+      "successors": [],
+      "predecessors": [],
+      "tags": ["straight", "same_direction"]
+    },
+    {
+      "lane_id": "eastbound_lane_2",
+      "lane_type": "straight",
+      "centerline": [[10, 115], [80, 115], [150, 115], [230, 115]],
+      "boundary_left": [[10, 108], [80, 108], [150, 108], [230, 108]],
+      "boundary_right": [[10, 122], [80, 122], [150, 122], [230, 122]],
+      "successors": [],
+      "predecessors": [],
+      "tags": ["straight", "same_direction", "adjacent_lane"]
+    },
+    {
+      "lane_id": "lane_2_to_lane_1_cut_in",
+      "lane_type": "cut_in",
+      "centerline": [[35, 115], [95, 112], [135, 101], [170, 90]],
+      "boundary_left": [[35, 108], [95, 105], [135, 94], [170, 83]],
+      "boundary_right": [[35, 122], [95, 119], [135, 108], [170, 97]],
+      "successors": ["eastbound_lane_1"],
+      "predecessors": ["eastbound_lane_2"],
+      "tags": ["cut_in", "lane_change"]
+    }
+  ],
+  "lane_graph": {
+    "nodes": [
+      "eastbound_lane_1",
+      "eastbound_lane_2",
+      "lane_2_to_lane_1_cut_in"
+    ],
+    "edges": [
+      ["lane_2_to_lane_1_cut_in", "eastbound_lane_1"]
+    ]
+  },
+  "route_templates": [
+    {
+      "name": "ego_straight_lane_1",
+      "maneuver": "straight",
+      "lane_sequence": ["eastbound_lane_1"],
+      "actor_role": "ego",
+      "relation": null,
+      "tags": ["same_direction"]
+    },
+    {
+      "name": "npc_cut_in_from_lane_2",
+      "maneuver": "cut_in",
+      "lane_sequence": ["lane_2_to_lane_1_cut_in", "eastbound_lane_1"],
+      "actor_role": "npc",
+      "relation": "adjacent_lane",
+      "tags": ["cut_in", "close_gap"]
+    },
+    {
+      "name": "ego_lane_change_to_lane_1",
+      "maneuver": "lane_change",
+      "lane_sequence": ["lane_2_to_lane_1_cut_in", "eastbound_lane_1"],
+      "actor_role": "ego",
+      "relation": null,
+      "tags": ["lane_change"]
+    },
+    {
+      "name": "npc_same_direction_lane_1",
+      "maneuver": "straight",
+      "lane_sequence": ["eastbound_lane_1"],
+      "actor_role": "npc",
+      "relation": "same_direction",
+      "tags": ["same_direction", "lead_vehicle"]
+    }
+  ]
+}

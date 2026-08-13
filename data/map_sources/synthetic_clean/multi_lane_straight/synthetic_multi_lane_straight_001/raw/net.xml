@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-31T13:47:26.525239+08:00 by Eclipse SUMO netconvert 1.27.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="data\map_sources\synthetic_clean\multi_lane_straight\synthetic_multi_lane_straight_001\raw\nodes.nod.xml"/>
+        <edge-files value="data\map_sources\synthetic_clean\multi_lane_straight\synthetic_multi_lane_straight_001\raw\edges.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\map_sources\synthetic_clean\multi_lane_straight\synthetic_multi_lane_straight_001\raw\net.xml"/>
+    </output>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="12"/>
+    </junctions>
+
+    <report>
+        <no-warnings value="true"/>
+    </report>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="12" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="80.00,0.00" convBoundary="0.00,0.00,160.00,0.00" origBoundary="-80.00,0.00,80.00,0.00" projParameter="!"/>
+
+    <edge id="main" from="start" to="end" priority="3">
+        <lane id="main_0" index="0" speed="22.20" length="160.00" shape="-0.00,-8.00 160.00,-8.00"/>
+        <lane id="main_1" index="1" speed="22.20" length="160.00" shape="-0.00,-4.80 160.00,-4.80"/>
+        <lane id="main_2" index="2" speed="22.20" length="160.00" shape="-0.00,-1.60 160.00,-1.60"/>
+    </edge>
+
+    <junction id="end" type="dead_end" x="160.00" y="0.00" incLanes="main_0 main_1 main_2" intLanes="" shape="160.00,-9.60 160.00,0.00"/>
+    <junction id="start" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="-0.00,0.00 -0.00,-9.60"/>
+
+</net>

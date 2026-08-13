@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-31T13:47:27.440959+08:00 by Eclipse SUMO netconvert 1.27.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="data\map_sources\synthetic_clean\curve_road\synthetic_curve_road_001\raw\nodes.nod.xml"/>
+        <edge-files value="data\map_sources\synthetic_clean\curve_road\synthetic_curve_road_001\raw\edges.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\map_sources\synthetic_clean\curve_road\synthetic_curve_road_001\raw\net.xml"/>
+    </output>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="12"/>
+    </junctions>
+
+    <report>
+        <no-warnings value="true"/>
+    </report>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="12" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="70.00,20.00" convBoundary="0.00,0.00,140.00,55.00" origBoundary="-70.00,-20.00,70.00,35.00" projParameter="!"/>
+
+    <edge id="curve" from="start" to="end" priority="3" shape="0.00,0.00 25.00,12.00 50.00,30.00 80.00,45.00 110.00,53.00 140.00,55.00">
+        <lane id="curve_0" index="0" speed="16.70" length="151.97" shape="2.08,-4.33 27.46,7.86 52.49,25.88 81.71,40.49 110.79,48.24 140.32,50.21"/>
+        <lane id="curve_1" index="1" speed="16.70" length="151.97" shape="0.69,-1.44 25.82,10.62 50.83,28.63 80.57,43.50 110.26,51.41 140.11,53.40"/>
+    </edge>
+
+    <junction id="end" type="dead_end" x="140.00" y="55.00" incLanes="curve_0 curve_1" intLanes="" shape="140.43,48.61 140.00,55.00"/>
+    <junction id="start" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="-0.00,-0.00 2.77,-5.77"/>
+
+</net>

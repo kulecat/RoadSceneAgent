@@ -1,0 +1,237 @@
+{
+  "map_id": "synthetic_multi_lane_straight_001",
+  "source": {
+    "type": "synthetic_sumo",
+    "region": "synthetic_multi_lane_straight_001",
+    "osm_bbox": null
+  },
+  "files": {
+    "osm": null,
+    "bev_image": "data\\maps\\multi_lane_straight\\synthetic_multi_lane_straight_001\\bev.png",
+    "map_info": "data\\maps\\multi_lane_straight\\synthetic_multi_lane_straight_001\\map_info.json",
+    "sumo_net": "data\\maps\\multi_lane_straight\\synthetic_multi_lane_straight_001\\raw\\net.xml",
+    "sumo_node": "data\\maps\\multi_lane_straight\\synthetic_multi_lane_straight_001\\raw\\nodes.nod.xml",
+    "sumo_edge": "data\\maps\\multi_lane_straight\\synthetic_multi_lane_straight_001\\raw\\edges.edg.xml"
+  },
+  "coordinate_system": "sumo_world",
+  "scale": 1.0,
+  "road_type": "multi_lane_straight",
+  "description": "A clean synthetic three-lane straight road for lane change and cut-in scenarios.",
+  "tags": [
+    "adjacent_lane",
+    "clean",
+    "cut_in",
+    "lane_change",
+    "multi_lane",
+    "multi_lane_straight",
+    "osm",
+    "same_direction",
+    "straight",
+    "synthetic"
+  ],
+  "topology": {
+    "intersection_type": null,
+    "has_crosswalk": false,
+    "has_left_turn_lane": false,
+    "has_opposite_straight_lane": false,
+    "has_adjacent_lane": true,
+    "has_merge_area": false,
+    "has_ramp": false,
+    "max_incoming_edges_at_junction": 1
+  },
+  "retrieval_features": {
+    "supported_scenario_types": [
+      "cut_in",
+      "lane_change"
+    ],
+    "available_maneuvers": [
+      "straight"
+    ],
+    "conflict_patterns": [
+      "same_direction_cut_in"
+    ],
+    "min_lane_length_m": 160.0,
+    "max_curve_complexity": "low"
+  },
+  "lanes": [
+    {
+      "lane_id": "main_0",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          -0.0,
+          -8.0
+        ],
+        [
+          160.0,
+          -8.0
+        ]
+      ],
+      "boundary_left": [
+        [
+          -0.0,
+          -6.4
+        ],
+        [
+          160.0,
+          -6.4
+        ]
+      ],
+      "boundary_right": [
+        [
+          0.0,
+          -9.6
+        ],
+        [
+          160.0,
+          -9.6
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    },
+    {
+      "lane_id": "main_1",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          -0.0,
+          -4.8
+        ],
+        [
+          160.0,
+          -4.8
+        ]
+      ],
+      "boundary_left": [
+        [
+          -0.0,
+          -3.2
+        ],
+        [
+          160.0,
+          -3.2
+        ]
+      ],
+      "boundary_right": [
+        [
+          0.0,
+          -6.4
+        ],
+        [
+          160.0,
+          -6.4
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    },
+    {
+      "lane_id": "main_2",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          -0.0,
+          -1.6
+        ],
+        [
+          160.0,
+          -1.6
+        ]
+      ],
+      "boundary_left": [
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          160.0,
+          0.0
+        ]
+      ],
+      "boundary_right": [
+        [
+          0.0,
+          -3.2
+        ],
+        [
+          160.0,
+          -3.2
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    }
+  ],
+  "lane_graph": {
+    "nodes": [
+      "main_0",
+      "main_1",
+      "main_2"
+    ],
+    "edges": []
+  },
+  "route_templates": [
+    {
+      "name": "route_straight_1",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "main_0"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    },
+    {
+      "name": "route_straight_2",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "main_1"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    },
+    {
+      "name": "route_straight_3",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "main_2"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    }
+  ],
+  "conflict_candidates": [],
+  "quality": {
+    "disconnected_component_pruning": {
+      "enabled": true,
+      "component_count": 1,
+      "input_lane_count": 3,
+      "kept_lane_count": 3,
+      "removed_lane_count": 0,
+      "removed_lane_ids": [],
+      "removed_lane_ids_truncated": false
+    },
+    "synthetic_clean": true
+  }
+}

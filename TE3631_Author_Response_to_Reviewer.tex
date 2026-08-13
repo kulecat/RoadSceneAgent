@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{mathptmx}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlist{nosep,leftmargin=*}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Author Response to Reviewer}\par
+\vspace{6pt}
+Paper ID: TE3631\par
+\vspace{3pt}
+\textit{RoadSceneAgent: Interaction-Graph-Guided Trajectory-Level Scenario Generation for Autonomous Driving Testing}\par
+\vspace{3pt}
+Shuai Zhou, Zhigang Xu, and Ying Gao
+\end{center}
+
+\vspace{8pt}
+
+Dear Reviewer and ICITE 2026 Organizing Committee,
+
+We thank the reviewer for the careful assessment and constructive suggestions. We have revised the camera-ready manuscript to clarify the evidence boundary, strengthen reproducibility, improve the related-work positioning, and make the limitations more explicit. The responses below refer to the revised manuscript.
+
+\section*{Comment 1: Scope of the 29/29 result}
+
+The reviewer noted that the 100\% result is obtained on a frozen, author-curated benchmark with mock-LLM inputs and internally defined pass criteria. The result therefore demonstrates consistency of the implemented constraint chain rather than generalization or superiority over external methods.
+
+\textbf{Response.} We agree with this assessment and have narrowed the claim accordingly. In Section 4.1, the revised manuscript explicitly states that the 29/29 result measures internal constraint consistency and does not establish generalization or superiority. The Introduction and Conclusion now describe the benchmark as author-curated and identify independent prompts, public benchmarks, and external datasets as necessary future evaluation targets. The 54/71 historical live-LLM trials are reported separately as evidence of model-side variability, rather than as an external generalization result.
+
+\section*{Comment 2: Add a survey of integrated simulation environments}
+
+The reviewer recommended citing ``A Survey of Integrated Simulation Environments for Connected Automated Vehicles: Requirements, Tools, and Architecture.''
+
+\textbf{Response.} We added this work to Section 2.1, ``Scenario Specification and Simulation Benchmarks,'' and included the verified bibliographic record in the reference database as reference [15]:
+
+\begin{quote}
+Stepanyants VG, Romanov AY. A Survey of Integrated Simulation Environments for Connected Automated Vehicles: Requirements, Tools, and Architecture. \textit{IEEE Intelligent Transportation Systems Magazine}. 2024;16(2):6--22. doi: 10.1109/MITS.2023.3335126.
+\end{quote}
+
+The citation is used to position RoadSceneAgent relative to interoperability, tool coverage, and architectural requirements in connected-vehicle simulation environments.
+
+\section*{Comment 3: Reproducibility, failure analysis, and metric definitions}
+
+The reviewer requested more details on scenario specifications, map and skill libraries, random seeds, validation procedures, failure analysis by pipeline stage, collision and TTC metrics, and the applicability of the generated trajectories to external simulators and closed-loop testing.
+
+\textbf{Response.} We added a compact reproducibility description in Section 4.1. Each case is represented by structured scenario specifications, map and route bindings, actor roles, interaction edges, primitive parameters, timed trajectories, and validation reports. The deterministic benchmark uses fixed inputs and mock-LLM outputs, and validation follows fixed map, route, trajectory, timing, risk, background, and visualization checks. We also clarify that the historical live-LLM failures include map mismatch, unsupported planning, schema/API errors, and other pipeline faults.
+
+The revised Section 4.2 defines the engineering diagnostics used in the benchmark. The validator samples synchronized trajectories at the configured time step, computes $d_{\min}$ as the minimum center-to-center distance over overlapping trajectory intervals, and flags a collision below 1.0 m. TTC is estimated for closing pairs from relative position and one-step relative velocity. The manuscript now states explicitly that these are trajectory-level diagnostics, not oriented-body contact or closed-loop outcomes. Accordingly, the generated trajectories are presented as exportable scenario assets for downstream simulation, not as substitutes for an external simulator or a perception-planning-control loop.
+
+\section*{Comment 4: Broaden the related-work discussion}
+
+The reviewer encouraged further comparison with existing work, including relevant papers from the International Journal of Computer Theory and Engineering.
+
+\textbf{Response.} We expanded the related-work discussion across scenario specification and simulation benchmarks, language-driven generation, controllable traffic generation, and adversarial traffic generation. We also added the recommended integrated-simulation survey and clarified that RoadSceneAgent differs from learned traffic-distribution and closed-loop simulation methods by using language for semantic planning while keeping map binding, fragment composition, primitive execution, timing, and validation deterministic. We retained only references that are directly relevant to the paper's trajectory-level scenario-generation scope.
+
+\section*{Additional camera-ready change}
+
+To meet the conference page-length constraint, we removed the optional traffic-control supplementary subsection from the camera-ready manuscript. This editorial change does not alter the 29-case main benchmark, its tables, the framework, or the reported main results. The final manuscript retains the five principal sections and the core evaluation evidence.
+
+We again thank the reviewer for the comments, which helped us make the scope and evidence of the work more precise.
+
+\vspace{8pt}
+
+Sincerely,\\
+Shuai Zhou, Zhigang Xu, and Ying Gao
+
+\end{document}

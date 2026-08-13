@@ -1,0 +1,578 @@
+[
+  {
+    "case_id": "smoke_multi_lane_straight_lane_change_collision",
+    "terrain": "multi_lane_straight",
+    "source_case": "smoke_multi_lane_straight_lane_change",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/multi_lane_straight.mp4",
+    "poster_path": "posters/collision/multi_lane_straight.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 6.599,
+      "min_distance": 4.316073,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "close",
+      "zoom": 1.08,
+      "time_padding_s": 0.4,
+      "trail_s": 1.6,
+      "annotation_density": "compact",
+      "risk_time_shift_s": 0.4,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 4.0,
+      "post_event_overlap_s": 4.9
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_freeway_cut_in_collision",
+    "terrain": "freeway_mainline",
+    "source_case": "smoke_freeway_cut_in",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/freeway_mainline.mp4",
+    "poster_path": "posters/collision/freeway_mainline.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 21.976,
+      "min_distance": 2.041989,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "close",
+      "zoom": 1.08,
+      "time_padding_s": 0.4,
+      "trail_s": 1.6,
+      "annotation_density": "compact",
+      "risk_time_shift_s": 0.0,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 16.8,
+      "post_event_overlap_s": 8.1
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_ramp_merge_collision",
+    "terrain": "freeway_ramp",
+    "source_case": "smoke_ramp_merge",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/freeway_ramp.mp4",
+    "poster_path": "posters/collision/freeway_ramp.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 14.63,
+      "min_distance": 4.674459,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "close",
+      "zoom": 1.08,
+      "time_padding_s": 0.4,
+      "trail_s": 1.6,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -0.8,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 11.0,
+      "post_event_overlap_s": 17.0
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_four_way_left_turn_collision",
+    "terrain": "four_way_intersection",
+    "source_case": "smoke_four_way_left_turn",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/four_way_intersection.mp4",
+    "poster_path": "posters/collision/four_way_intersection.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 2.42,
+      "min_distance": 3.628066,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -1.05,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 2.42,
+      "post_event_overlap_s": 2.156
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_t_intersection_turn_collision_collision",
+    "terrain": "t_intersection",
+    "source_case": "smoke_t_intersection_turn_collision",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/t_intersection.mp4",
+    "poster_path": "posters/collision/t_intersection.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 3.572,
+      "min_distance": 4.642666,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -0.75,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 2.98,
+      "post_event_overlap_s": 2.62
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_curve_opposite_intrusion_collision",
+    "terrain": "curve_road",
+    "source_case": "smoke_curve_opposite_intrusion",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/curve_road.mp4",
+    "poster_path": "posters/collision/curve_road.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 8.932,
+      "min_distance": 4.976568,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "balanced",
+      "zoom": 1.0,
+      "time_padding_s": 0.6,
+      "trail_s": 2.0,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -2.9,
+      "risk_lateral_offset_m": 0.6,
+      "pre_event_overlap_s": 6.2,
+      "post_event_overlap_s": 9.268
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "full_roundabout_background_collision",
+    "terrain": "roundabout",
+    "source_case": "full_roundabout_background",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/roundabout.mp4",
+    "poster_path": "posters/collision/roundabout.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 6.58,
+      "min_distance": 4.401251,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "roundabout_route_composition": "approach_3_merge_with_ring_4_to_14",
+      "risk_time_scale": 0.71,
+      "pre_event_overlap_s": 6.58,
+      "post_event_overlap_s": 3.494
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_y_120_turn_crossing_collision",
+    "terrain": "y_intersection_120",
+    "source_case": "smoke_y_120_turn_crossing",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/y_intersection_120.mp4",
+    "poster_path": "posters/collision/y_intersection_120.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 3.835,
+      "min_distance": 2.980314,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -1.2,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 2.94,
+      "post_event_overlap_s": 2.56
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_y_asymmetric_turn_collision_collision",
+    "terrain": "y_intersection_asymmetric",
+    "source_case": "smoke_y_asymmetric_turn_collision",
+    "status": "showcase_demo",
+    "video_path": "videos/collision/y_intersection_asymmetric.mp4",
+    "poster_path": "posters/collision/y_intersection_asymmetric.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": true,
+      "event_time": 2.498,
+      "min_distance": 4.140299,
+      "obb_clearance": 0.0
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -1.05,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 2.08,
+      "post_event_overlap_s": 3.62
+    },
+    "validation_summary": {
+      "outcome": "collision",
+      "source_validation_passed": true,
+      "first_contact": true
+    }
+  },
+  {
+    "case_id": "smoke_multi_lane_straight_lane_change_near_miss",
+    "terrain": "multi_lane_straight",
+    "source_case": "smoke_multi_lane_straight_lane_change",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/multi_lane_straight.mp4",
+    "poster_path": "posters/near_miss/multi_lane_straight.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 5.989,
+      "min_distance": 5.391018,
+      "obb_clearance": 0.568599
+    },
+    "tuning_parameters": {
+      "variant_id": "close",
+      "zoom": 1.08,
+      "time_padding_s": 0.4,
+      "trail_s": 1.6,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -0.55,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 4.34,
+      "post_event_overlap_s": 4.56
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "smoke_freeway_cut_in_near_miss",
+    "terrain": "freeway_mainline",
+    "source_case": "smoke_freeway_cut_in",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/freeway_mainline.mp4",
+    "poster_path": "posters/near_miss/freeway_mainline.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 20.606,
+      "min_distance": 5.514732,
+      "obb_clearance": 0.61626
+    },
+    "tuning_parameters": {
+      "variant_id": "close",
+      "zoom": 1.08,
+      "time_padding_s": 0.4,
+      "trail_s": 1.6,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -0.95,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 16.38,
+      "post_event_overlap_s": 8.52
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "smoke_ramp_merge_near_miss",
+    "terrain": "freeway_ramp",
+    "source_case": "smoke_ramp_merge",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/freeway_ramp.mp4",
+    "poster_path": "posters/near_miss/freeway_ramp.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 13.91,
+      "min_distance": 5.410715,
+      "obb_clearance": 0.497543
+    },
+    "tuning_parameters": {
+      "variant_id": "close",
+      "zoom": 1.08,
+      "time_padding_s": 0.4,
+      "trail_s": 1.6,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -2.1,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 11.58,
+      "post_event_overlap_s": 16.42
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "smoke_four_way_left_turn_near_miss",
+    "terrain": "four_way_intersection",
+    "source_case": "smoke_four_way_left_turn",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/four_way_intersection.mp4",
+    "poster_path": "posters/near_miss/four_way_intersection.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 4.056,
+      "min_distance": 3.89198,
+      "obb_clearance": 0.512737
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": 1.45,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 1.58,
+      "post_event_overlap_s": 3.02
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "smoke_t_intersection_turn_collision_near_miss",
+    "terrain": "t_intersection",
+    "source_case": "smoke_t_intersection_turn_collision",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/t_intersection.mp4",
+    "poster_path": "posters/near_miss/t_intersection.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 5.172,
+      "min_distance": 4.872413,
+      "obb_clearance": 0.562883
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": 1.35,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 2.48,
+      "post_event_overlap_s": 3.12
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "smoke_curve_opposite_intrusion_near_miss",
+    "terrain": "curve_road",
+    "source_case": "smoke_curve_opposite_intrusion",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/curve_road.mp4",
+    "poster_path": "posters/near_miss/curve_road.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 12.15,
+      "min_distance": 4.776486,
+      "obb_clearance": 0.599872
+    },
+    "tuning_parameters": {
+      "variant_id": "balanced",
+      "zoom": 1.0,
+      "time_padding_s": 0.6,
+      "trail_s": 2.0,
+      "annotation_density": "compact",
+      "risk_time_shift_s": 2.55,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 9.4,
+      "post_event_overlap_s": 6.482
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "full_roundabout_background_near_miss",
+    "terrain": "roundabout",
+    "source_case": "full_roundabout_background",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/roundabout.mp4",
+    "poster_path": "posters/near_miss/roundabout.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 6.52,
+      "min_distance": 5.048137,
+      "obb_clearance": 0.326478
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "roundabout_route_composition": "approach_3_merge_with_ring_4_to_14",
+      "risk_time_scale": 0.7,
+      "pre_event_overlap_s": 6.52,
+      "post_event_overlap_s": 3.412
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "smoke_y_120_turn_crossing_near_miss",
+    "terrain": "y_intersection_120",
+    "source_case": "smoke_y_120_turn_crossing",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/y_intersection_120.mp4",
+    "poster_path": "posters/near_miss/y_intersection_120.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 3.755,
+      "min_distance": 3.019581,
+      "obb_clearance": 0.574949
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -1.5,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 3.16,
+      "post_event_overlap_s": 2.34
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  },
+  {
+    "case_id": "smoke_y_asymmetric_turn_collision_near_miss",
+    "terrain": "y_intersection_asymmetric",
+    "source_case": "smoke_y_asymmetric_turn_collision",
+    "status": "showcase_demo",
+    "video_path": "videos/near_miss/y_intersection_asymmetric.mp4",
+    "poster_path": "posters/near_miss/y_intersection_asymmetric.png",
+    "duration_s": 10.0,
+    "fps": 24,
+    "measured_metrics": {
+      "collision": false,
+      "event_time": 2.398,
+      "min_distance": 5.038921,
+      "obb_clearance": 0.611826
+    },
+    "tuning_parameters": {
+      "variant_id": "context",
+      "zoom": 0.94,
+      "time_padding_s": 0.8,
+      "trail_s": 2.4,
+      "annotation_density": "compact",
+      "risk_time_shift_s": -1.25,
+      "risk_lateral_offset_m": 0.0,
+      "pre_event_overlap_s": 2.18,
+      "post_event_overlap_s": 3.52
+    },
+    "validation_summary": {
+      "outcome": "near_miss",
+      "source_validation_passed": true,
+      "first_contact": false
+    }
+  }
+]

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T10:41:00Z"/>
+
+  <node id="25696938" lat="51.6162092" lon="-0.1011628"/>
+  <node id="25703595" lat="51.6160228" lon="-0.1011567"/>
+  <node id="25703597" lat="51.6157838" lon="-0.1009743"/>
+  <node id="25703598" lat="51.6157313" lon="-0.1006492"/>
+  <node id="8130254021" lat="51.6156178" lon="-0.1000602"/>
+  <node id="8130254023" lat="51.6156810" lon="-0.1001535"/>
+  <node id="8130254027" lat="51.6156664" lon="-0.1001052"/>
+  <node id="8130254029" lat="51.6156424" lon="-0.1000730"/>
+  <node id="8130254033" lat="51.6155025" lon="-0.1000312"/>
+  <node id="8130254034" lat="51.6159464" lon="-0.1011502"/>
+  <node id="8130254035" lat="51.6158391" lon="-0.1010858"/>
+  <node id="8130254036" lat="51.6158919" lon="-0.1011341"/>
+  <way id="4278916">
+    <nd ref="25696938"/>
+    <nd ref="25703595"/>
+    <nd ref="8130254034"/>
+    <nd ref="8130254036"/>
+    <nd ref="8130254035"/>
+    <nd ref="25703597"/>
+    <nd ref="25703598"/>
+    <nd ref="8130254023"/>
+    <nd ref="8130254027"/>
+    <nd ref="8130254029"/>
+    <nd ref="8130254021"/>
+    <nd ref="8130254033"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Wauthier Close"/>
+  </way>
+
+</osm>

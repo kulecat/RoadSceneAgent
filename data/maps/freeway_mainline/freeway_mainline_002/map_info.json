@@ -1,0 +1,641 @@
+{
+  "map_id": "freeway_mainline_002",
+  "source": {
+    "type": "osm",
+    "region": "freeway_mainline_002",
+    "osm_bbox": [
+      -0.2122779753198323,
+      51.57231865443554,
+      -0.21111945948149027,
+      51.57326386963324
+    ]
+  },
+  "files": {
+    "osm": "data\\maps\\freeway_mainline\\freeway_mainline_002\\raw\\osm.osm.xml",
+    "bev_image": "data\\maps\\freeway_mainline\\freeway_mainline_002\\bev.png",
+    "map_info": "data\\maps\\freeway_mainline\\freeway_mainline_002\\map_info.json",
+    "sumo_net": "data\\maps\\freeway_mainline\\freeway_mainline_002\\raw\\net.xml",
+    "sumo_node": null,
+    "sumo_edge": null
+  },
+  "coordinate_system": "sumo_world",
+  "scale": 1.0,
+  "road_type": "freeway_mainline",
+  "description": "An OSM-derived freeway_mainline road structure with tags: adjacent_lane, freeway, freeway_mainline, highway, multi_lane, osm, same_direction, straight.",
+  "tags": [
+    "adjacent_lane",
+    "freeway",
+    "freeway_mainline",
+    "highway",
+    "multi_lane",
+    "osm",
+    "same_direction",
+    "straight"
+  ],
+  "topology": {
+    "intersection_type": null,
+    "has_crosswalk": false,
+    "has_left_turn_lane": false,
+    "has_opposite_straight_lane": false,
+    "has_adjacent_lane": true,
+    "has_merge_area": false,
+    "has_ramp": false,
+    "max_incoming_edges_at_junction": 1
+  },
+  "retrieval_features": {
+    "supported_scenario_types": [
+      "cut_in",
+      "lane_change"
+    ],
+    "available_maneuvers": [
+      "straight"
+    ],
+    "conflict_patterns": [
+      "same_direction_cut_in"
+    ],
+    "min_lane_length_m": 808.1,
+    "max_curve_complexity": "low"
+  },
+  "lanes": [
+    {
+      "lane_id": "50218173_0",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          720.23,
+          1.58
+        ],
+        [
+          645.2,
+          133.76
+        ],
+        [
+          604.15,
+          196.78
+        ],
+        [
+          590.99,
+          215.73
+        ],
+        [
+          548.63,
+          276.73
+        ],
+        [
+          511.82,
+          325.28
+        ],
+        [
+          488.25,
+          356.38
+        ],
+        [
+          464.56,
+          387.61
+        ],
+        [
+          338.98,
+          556.45
+        ],
+        [
+          319.25,
+          582.01
+        ],
+        [
+          309.43,
+          594.56
+        ],
+        [
+          267.35,
+          639.49
+        ],
+        [
+          249.42,
+          657.06
+        ]
+      ],
+      "boundary_left": [
+        [
+          718.839,
+          0.79
+        ],
+        [
+          643.825,
+          132.942
+        ],
+        [
+          602.815,
+          195.897
+        ],
+        [
+          589.676,
+          214.817
+        ],
+        [
+          547.333,
+          275.793
+        ],
+        [
+          510.545,
+          324.313
+        ],
+        [
+          486.975,
+          355.413
+        ],
+        [
+          463.278,
+          386.653
+        ],
+        [
+          337.698,
+          555.492
+        ],
+        [
+          317.986,
+          581.03
+        ],
+        [
+          308.242,
+          593.488
+        ],
+        [
+          266.196,
+          638.382
+        ],
+        [
+          248.3,
+          655.917
+        ]
+      ],
+      "boundary_right": [
+        [
+          721.621,
+          2.37
+        ],
+        [
+          646.575,
+          134.578
+        ],
+        [
+          605.485,
+          197.663
+        ],
+        [
+          592.304,
+          216.643
+        ],
+        [
+          549.927,
+          277.667
+        ],
+        [
+          513.095,
+          326.247
+        ],
+        [
+          489.525,
+          357.347
+        ],
+        [
+          465.842,
+          388.567
+        ],
+        [
+          340.262,
+          557.408
+        ],
+        [
+          320.514,
+          582.99
+        ],
+        [
+          310.618,
+          595.632
+        ],
+        [
+          268.504,
+          640.598
+        ],
+        [
+          250.54,
+          658.203
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    },
+    {
+      "lane_id": "50218173_1",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          717.45,
+          -0.0
+        ],
+        [
+          642.47,
+          132.1
+        ],
+        [
+          601.49,
+          194.99
+        ],
+        [
+          588.36,
+          213.9
+        ],
+        [
+          546.04,
+          274.85
+        ],
+        [
+          509.27,
+          323.35
+        ],
+        [
+          485.7,
+          354.45
+        ],
+        [
+          462.0,
+          385.69
+        ],
+        [
+          336.43,
+          554.52
+        ],
+        [
+          316.72,
+          580.05
+        ],
+        [
+          307.0,
+          592.48
+        ],
+        [
+          265.06,
+          637.25
+        ],
+        [
+          247.18,
+          654.77
+        ]
+      ],
+      "boundary_left": [
+        [
+          716.059,
+          -0.79
+        ],
+        [
+          641.095,
+          131.282
+        ],
+        [
+          600.156,
+          194.107
+        ],
+        [
+          587.046,
+          212.987
+        ],
+        [
+          544.743,
+          273.913
+        ],
+        [
+          507.995,
+          322.383
+        ],
+        [
+          484.425,
+          353.483
+        ],
+        [
+          460.718,
+          384.733
+        ],
+        [
+          335.148,
+          553.562
+        ],
+        [
+          315.456,
+          579.07
+        ],
+        [
+          305.813,
+          591.408
+        ],
+        [
+          263.906,
+          636.142
+        ],
+        [
+          246.06,
+          653.627
+        ]
+      ],
+      "boundary_right": [
+        [
+          718.841,
+          0.79
+        ],
+        [
+          643.845,
+          132.918
+        ],
+        [
+          602.824,
+          195.873
+        ],
+        [
+          589.674,
+          214.813
+        ],
+        [
+          547.337,
+          275.787
+        ],
+        [
+          510.545,
+          324.317
+        ],
+        [
+          486.975,
+          355.417
+        ],
+        [
+          463.282,
+          386.647
+        ],
+        [
+          337.712,
+          555.478
+        ],
+        [
+          317.984,
+          581.03
+        ],
+        [
+          308.187,
+          593.552
+        ],
+        [
+          266.214,
+          638.358
+        ],
+        [
+          248.3,
+          655.913
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    },
+    {
+      "lane_id": "50218173_2",
+      "lane_type": "straight",
+      "centerline": [
+        [
+          714.67,
+          -1.58
+        ],
+        [
+          639.74,
+          130.44
+        ],
+        [
+          598.83,
+          193.2
+        ],
+        [
+          585.73,
+          212.07
+        ],
+        [
+          543.45,
+          272.97
+        ],
+        [
+          506.72,
+          321.42
+        ],
+        [
+          483.15,
+          352.52
+        ],
+        [
+          459.44,
+          383.77
+        ],
+        [
+          333.88,
+          552.59
+        ],
+        [
+          314.19,
+          578.09
+        ],
+        [
+          304.57,
+          590.4
+        ],
+        [
+          262.77,
+          635.01
+        ],
+        [
+          244.94,
+          652.48
+        ]
+      ],
+      "boundary_left": [
+        [
+          713.279,
+          -2.37
+        ],
+        [
+          638.365,
+          129.622
+        ],
+        [
+          597.496,
+          192.317
+        ],
+        [
+          584.416,
+          211.158
+        ],
+        [
+          542.153,
+          272.033
+        ],
+        [
+          505.445,
+          320.453
+        ],
+        [
+          481.875,
+          351.553
+        ],
+        [
+          458.158,
+          382.813
+        ],
+        [
+          332.598,
+          551.632
+        ],
+        [
+          312.925,
+          577.11
+        ],
+        [
+          303.383,
+          589.327
+        ],
+        [
+          261.616,
+          633.902
+        ],
+        [
+          243.82,
+          651.337
+        ]
+      ],
+      "boundary_right": [
+        [
+          716.061,
+          -0.79
+        ],
+        [
+          641.115,
+          131.258
+        ],
+        [
+          600.164,
+          194.083
+        ],
+        [
+          587.044,
+          212.982
+        ],
+        [
+          544.747,
+          273.907
+        ],
+        [
+          507.995,
+          322.387
+        ],
+        [
+          484.425,
+          353.487
+        ],
+        [
+          460.722,
+          384.727
+        ],
+        [
+          335.162,
+          553.548
+        ],
+        [
+          315.455,
+          579.07
+        ],
+        [
+          305.757,
+          591.473
+        ],
+        [
+          263.924,
+          636.118
+        ],
+        [
+          246.06,
+          653.623
+        ]
+      ],
+      "successors": [],
+      "predecessors": [],
+      "tags": [
+        "straight",
+        "sumo"
+      ]
+    }
+  ],
+  "lane_graph": {
+    "nodes": [
+      "50218173_0",
+      "50218173_1",
+      "50218173_2"
+    ],
+    "edges": []
+  },
+  "route_templates": [
+    {
+      "name": "route_straight_1",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "50218173_0"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    },
+    {
+      "name": "route_straight_2",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "50218173_1"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    },
+    {
+      "name": "route_straight_3",
+      "maneuver": "straight",
+      "lane_sequence": [
+        "50218173_2"
+      ],
+      "actor_role": null,
+      "relation": null,
+      "tags": [
+        "single_lane"
+      ]
+    }
+  ],
+  "conflict_candidates": [],
+  "quality": {
+    "disconnected_component_pruning": {
+      "enabled": true,
+      "component_count": 4,
+      "input_lane_count": 8,
+      "kept_lane_count": 3,
+      "removed_lane_count": 5,
+      "removed_lane_ids": [
+        "1152712564_0",
+        "1154010472_0",
+        "51926059_0",
+        "51926059_1",
+        "51926059_2"
+      ],
+      "removed_lane_ids_truncated": false
+    }
+  }
+}

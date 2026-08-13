@@ -1,0 +1,15 @@
+{
+  "main_tex": "docs\\paper\\icite\\latex\\roadsceneagent_icite_2026\\main.tex",
+  "figures": [
+    "figures/figure1.png",
+    "figures/figure2.png",
+    "figures/figure3.png"
+  ],
+  "figure_count": 3,
+  "table_count": 4,
+  "section_count": 8,
+  "subsection_count": 14,
+  "cite_key_count": 18,
+  "bibitem_count": 18,
+  "errors": []
+}

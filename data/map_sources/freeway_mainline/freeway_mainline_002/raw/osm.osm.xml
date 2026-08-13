@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:11:30Z"/>
+
+  <node id="222451" lat="51.5747807" lon="-0.2142355"/>
+  <node id="222452" lat="51.5712663" lon="-0.2101371"/>
+  <node id="450948582" lat="51.5738956" lon="-0.2128336"/>
+  <node id="450948735" lat="51.5738498" lon="-0.2130042"/>
+  <node id="450949413" lat="51.5745253" lon="-0.2136275"/>
+  <node id="450955701" lat="51.5723546" lon="-0.2111328"/>
+  <node id="450955880" lat="51.5722906" lon="-0.2112873"/>
+  <node id="450957971" lat="51.5705301" lon="-0.2093818"/>
+  <node id="623899543" lat="51.5713767" lon="-0.2100209"/>
+  <node id="623899733" lat="51.5717145" lon="-0.2106403"/>
+  <node id="623899734" lat="51.5707044" lon="-0.2095606"/>
+  <node id="623899735" lat="51.5699512" lon="-0.2088258"/>
+  <node id="623899736" lat="51.5687391" lon="-0.2078180"/>
+  <node id="2040986626" lat="51.5742008" lon="-0.2134075"/>
+  <node id="3671675992" lat="51.5746173" lon="-0.2139874"/>
+  <node id="3930102469" lat="51.5762022" lon="-0.2175406">
+    <tag k="bench" v="yes"/>
+    <tag k="bin" v="yes"/>
+    <tag k="bus" v="yes"/>
+    <tag k="highway" v="bus_stop"/>
+    <tag k="lit" v="yes"/>
+    <tag k="local_ref" v="N"/>
+    <tag k="name" v="North Circular Road"/>
+    <tag k="naptan:AtcoCode" v="490003096N"/>
+    <tag k="naptan:NaptanCode" v="53114"/>
+    <tag k="public_transport" v="platform"/>
+    <tag k="ref" v="53114"/>
+    <tag k="shelter" v="yes"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="5603354569" lat="51.5709371" lon="-0.2094666"/>
+  <node id="5603354572" lat="51.5709159" lon="-0.2095523"/>
+  <node id="7116467398" lat="51.5720019" lon="-0.2109629"/>
+  <node id="9406662811" lat="51.5740859" lon="-0.2132743"/>
+  <node id="9406662812" lat="51.5742476" lon="-0.2132521"/>
+  <node id="10054526733" lat="51.5741587" lon="-0.2135387"/>
+  <node id="10721676449" lat="51.5759995" lon="-0.2170748"/>
+  <node id="10721691856" lat="51.5719565" lon="-0.2110458"/>
+  <node id="10721691857" lat="51.5741491" lon="-0.2135273"/>
+  <node id="10721691858" lat="51.5741625" lon="-0.2135857"/>
+  <node id="10721691859" lat="51.5742911" lon="-0.2137520"/>
+  <node id="10721691860" lat="51.5744957" lon="-0.2140254"/>
+  <node id="10721691861" lat="51.5745842" lon="-0.2141484"/>
+  <node id="10721691862" lat="51.5746662" lon="-0.2142298"/>
+  <node id="10721691863" lat="51.5747437" lon="-0.2143059"/>
+  <node id="10721691864" lat="51.5748372" lon="-0.2144598"/>
+  <node id="10721691865" lat="51.5751209" lon="-0.2149606"/>
+  <node id="10721691866" lat="51.5751908" lon="-0.2151031"/>
+  <node id="10721691867" lat="51.5753865" lon="-0.2155853"/>
+  <node id="10721691868" lat="51.5755933" lon="-0.2160985"/>
+  <node id="10721691869" lat="51.5756785" lon="-0.2163002"/>
+  <node id="10721691870" lat="51.5759260" lon="-0.2168559"/>
+  <node id="10721691871" lat="51.5760068" lon="-0.2170965"/>
+  <node id="10721691872" lat="51.5760945" lon="-0.2173224">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10721691873" lat="51.5761976" lon="-0.2175319"/>
+  <node id="10721691874" lat="51.5762347" lon="-0.2176016"/>
+  <node id="10721691875" lat="51.5750866" lon="-0.2149001"/>
+  <node id="10721741567" lat="51.5762980" lon="-0.2177106"/>
+  <node id="10732596127" lat="51.5749398" lon="-0.2140110"/>
+  <node id="10732596128" lat="51.5749312" lon="-0.2139232"/>
+  <node id="10732596129" lat="51.5746546" lon="-0.2135502"/>
+  <node id="10732596130" lat="51.5746294" lon="-0.2135212"/>
+  <node id="10732596131" lat="51.5745604" lon="-0.2134709"/>
+  <node id="10732596132" lat="51.5745200" lon="-0.2134516"/>
+  <node id="10732596133" lat="51.5743558" lon="-0.2132635"/>
+  <node id="10732596134" lat="51.5739022" lon="-0.2127421"/>
+  <node id="10732596135" lat="51.5734992" lon="-0.2122970"/>
+  <node id="10732596136" lat="51.5729459" lon="-0.2116750"/>
+  <node id="10732596138" lat="51.5745395" lon="-0.2134609"/>
+  <node id="10732596139" lat="51.5724276" lon="-0.2110882"/>
+  <node id="10732596140" lat="51.5718062" lon="-0.2103934"/>
+  <node id="10732596141" lat="51.5714548" lon="-0.2100052"/>
+  <node id="10732633525" lat="51.5712673" lon="-0.2097983"/>
+  <node id="10732633526" lat="51.5712061" lon="-0.2097259"/>
+  <node id="10732633527" lat="51.5710890" lon="-0.2096253"/>
+  <node id="10732633528" lat="51.5714025" lon="-0.2099475">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10733113367" lat="51.5718952" lon="-0.2109875"/>
+  <node id="10733113368" lat="51.5718405" lon="-0.2109309"/>
+  <node id="10733113369" lat="51.5717331" lon="-0.2108037"/>
+  <node id="10733113370" lat="51.5719729" lon="-0.2110643">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10733113371" lat="51.5715477" lon="-0.2105789"/>
+  <node id="10733113376" lat="51.5711566" lon="-0.2101639"/>
+  <node id="10733113377" lat="51.5707545" lon="-0.2097412"/>
+  <node id="10733113378" lat="51.5704824" lon="-0.2094786"/>
+  <node id="10733113379" lat="51.5703500" lon="-0.2093479"/>
+  <node id="10733113381" lat="51.5704761" lon="-0.2094709"/>
+  <node id="10733113383" lat="51.5704006" lon="-0.2093973"/>
+  <node id="10733436050" lat="51.5700673" lon="-0.2090772"/>
+  <node id="10733436051" lat="51.5699466" lon="-0.2089632"/>
+  <way id="50218173">
+    <nd ref="623899736"/>
+    <nd ref="623899735"/>
+    <nd ref="450957971"/>
+    <nd ref="623899734"/>
+    <nd ref="222452"/>
+    <nd ref="623899733"/>
+    <nd ref="7116467398"/>
+    <nd ref="450955880"/>
+    <nd ref="450948735"/>
+    <nd ref="9406662811"/>
+    <nd ref="2040986626"/>
+    <nd ref="3671675992"/>
+    <nd ref="222451"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="expressway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="40 mph"/>
+    <tag k="name" v="Hendon Way"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A41"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="sidewalk:left:surface" v="paving_stones"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="51926059">
+    <nd ref="450949413"/>
+    <nd ref="9406662812"/>
+    <nd ref="450948582"/>
+    <nd ref="450955701"/>
+    <nd ref="623899543"/>
+    <nd ref="5603354572"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="expressway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="40 mph"/>
+    <tag k="name" v="Hendon Way"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A41"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1152712564">
+    <nd ref="10733436051"/>
+    <nd ref="10733436050"/>
+    <nd ref="10733113379"/>
+    <nd ref="10733113383"/>
+    <nd ref="10733113381"/>
+    <nd ref="10733113378"/>
+    <nd ref="10733113377"/>
+    <nd ref="10733113376"/>
+    <nd ref="10733113371"/>
+    <nd ref="10733113369"/>
+    <nd ref="10733113368"/>
+    <nd ref="10733113367"/>
+    <nd ref="10721691856"/>
+    <nd ref="10733113370"/>
+    <nd ref="10721691857"/>
+    <nd ref="10054526733"/>
+    <nd ref="10721691858"/>
+    <nd ref="10721691859"/>
+    <nd ref="10721691860"/>
+    <nd ref="10721691861"/>
+    <nd ref="10721691862"/>
+    <nd ref="10721691863"/>
+    <nd ref="10721691864"/>
+    <nd ref="10721691875"/>
+    <nd ref="10721691865"/>
+    <nd ref="10721691866"/>
+    <nd ref="10721691867"/>
+    <nd ref="10721691868"/>
+    <nd ref="10721691869"/>
+    <nd ref="10721691870"/>
+    <nd ref="10721676449"/>
+    <nd ref="10721691871"/>
+    <nd ref="10721691872"/>
+    <nd ref="10721691873"/>
+    <nd ref="3930102469"/>
+    <nd ref="10721691874"/>
+    <nd ref="10721741567"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1154010472">
+    <nd ref="10732596127"/>
+    <nd ref="10732596128"/>
+    <nd ref="10732596129"/>
+    <nd ref="10732596130"/>
+    <nd ref="10732596131"/>
+    <nd ref="10732596138"/>
+    <nd ref="10732596132"/>
+    <nd ref="10732596133"/>
+    <nd ref="10732596134"/>
+    <nd ref="10732596135"/>
+    <nd ref="10732596136"/>
+    <nd ref="10732596139"/>
+    <nd ref="10732596140"/>
+    <nd ref="10732596141"/>
+    <nd ref="10732633528"/>
+    <nd ref="10732633525"/>
+    <nd ref="10732633526"/>
+    <nd ref="10732633527"/>
+    <nd ref="5603354569"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="paving_stones:material" v="concrete"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+
+</osm>

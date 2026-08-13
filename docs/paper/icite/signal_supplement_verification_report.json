@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "docx": "docs/paper/icite/RoadSceneAgent_ICITE_2026_signal_supplement_draft.docx",
+  "rendered_pdf": "docs/paper/icite/rendered_signal_supplement/RoadSceneAgent_ICITE_2026_signal_supplement_draft.pdf",
+  "page_count": 9,
+  "page_requirement_6_to_10": true,
+  "layout_review": {
+    "pages_inspected": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "clipping_detected": false,
+    "overlap_detected": false,
+    "table_4_readable": true
+  },
+  "content_checks": {
+    "signal_experiments_completed": "3/3",
+    "main_benchmark_regression": "29/29",
+    "pending_placeholders_absent": true,
+    "main_and_signal_results_reported_separately": true,
+    "original_29_cases_not_claimed_as_signal_controlled": true
+  },
+  "artifact_checks": {
+    "original_draft_preserved": true,
+    "original_draft_sha256": "67314e47c1fbdc3b53441e0f93b3c9c6dd5c47008d62fee3c8f3fea756785d6c",
+    "supplement_draft_sha256": "3dee46bc53f5faec0e1aac60f72e344ee589a3d53dcef01e4b9dac37232de419",
+    "v3_figure_sha256": "57e9de6cb5f49eb1fdb21b81f4b0c41f47e9f724262fcaf18e2b5837928f90a5",
+    "v3_figure_embedded_exactly_once": true
+  }
+}

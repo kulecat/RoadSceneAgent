@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:08:22Z"/>
+
+  <node id="25475984" lat="51.5205396" lon="-0.1638098"/>
+  <node id="34991948" lat="51.5209985" lon="-0.1642646"/>
+  <node id="135602804" lat="51.5217907" lon="-0.1648432"/>
+  <node id="1270099231" lat="51.5208701" lon="-0.1650156"/>
+  <node id="1270099256" lat="51.5211780" lon="-0.1644197"/>
+  <node id="1270104430" lat="51.5215624" lon="-0.1646855"/>
+  <node id="1635864540" lat="51.5209209" lon="-0.1641021"/>
+  <node id="2112283201" lat="51.5208421" lon="-0.1645163">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="2112283202" lat="51.5209541" lon="-0.1645285">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="2112284706" lat="51.5209637" lon="-0.1644718">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="surface;dots"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="2112284708" lat="51.5209114" lon="-0.1644455"/>
+  <node id="2112284710" lat="51.5208815" lon="-0.1645363">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="2112289533" lat="51.5209722" lon="-0.1638002">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="2112289535" lat="51.5209592" lon="-0.1638820">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="2112289539" lat="51.5210873" lon="-0.1637880">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="no"/>
+    <tag k="traffic_signals:vibration" v="no"/>
+  </node>
+  <node id="2112289542" lat="51.5210080" lon="-0.1639016"/>
+  <node id="2112289544" lat="51.5210342" lon="-0.1637626">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="2312840086" lat="51.5210101" lon="-0.1635856"/>
+  <node id="2419782787" lat="51.5209414" lon="-0.1641482"/>
+  <node id="2419782788" lat="51.5208092" lon="-0.1639711">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="backward"/>
+  </node>
+  <node id="2419782789" lat="51.5209589" lon="-0.1641916"/>
+  <node id="2419782791" lat="51.5210934" lon="-0.1643571">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="2419782792" lat="51.5209777" lon="-0.1642325"/>
+  <node id="2419782794" lat="51.5208641" lon="-0.1640074"/>
+  <node id="5600767418" lat="51.5210712" lon="-0.1638742">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="5600785822" lat="51.5208568" lon="-0.1644387">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="6442227144" lat="51.5214094" lon="-0.1645773"/>
+  <node id="7709990638" lat="51.5210799" lon="-0.1643462">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="7800629776" lat="51.5211152" lon="-0.1643757"/>
+  <node id="7800629777" lat="51.5211390" lon="-0.1642200"/>
+  <node id="7800629779" lat="51.5210511" lon="-0.1639820"/>
+  <node id="7800629780" lat="51.5211463" lon="-0.1640347">
+    <tag k="access" v="permissive"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="7800629781" lat="51.5211288" lon="-0.1642871">
+    <tag k="access" v="permissive"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="8016588939" lat="51.5202890" lon="-0.1654535">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="flush"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="8042560998" lat="51.5205961" lon="-0.1638436"/>
+  <node id="8387600458" lat="51.5206668" lon="-0.1644133">
+    <tag k="access" v="permissive"/>
+    <tag k="entrance" v="main"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="9288383280" lat="51.5208299" lon="-0.1639830">
+    <tag k="button_operated" v="no"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11170578360" lat="51.5210910" lon="-0.1637688"/>
+  <node id="11170578361" lat="51.5209989" lon="-0.1638991">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11170578362" lat="51.5210612" lon="-0.1637757">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11649689214" lat="51.5210286" lon="-0.1629148"/>
+  <node id="11649689220" lat="51.5198072" lon="-0.1634584"/>
+  <node id="11649700736" lat="51.5197775" lon="-0.1634397"/>
+  <node id="11649700737" lat="51.5208163" lon="-0.1640651">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11649700739" lat="51.5205758" lon="-0.1639286">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12148074864" lat="51.5208385" lon="-0.1641167"/>
+  <node id="12148074866" lat="51.5207104" lon="-0.1649426"/>
+  <node id="12148074867" lat="51.5205602" lon="-0.1652983"/>
+  <node id="12148074870" lat="51.5207846" lon="-0.1644847"/>
+  <node id="12148074871" lat="51.5208448" lon="-0.1638972">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12254005619" lat="51.5211245" lon="-0.1643154">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="12254005620" lat="51.5210805" lon="-0.1642836"/>
+  <node id="12254005621" lat="51.5210702" lon="-0.1642554"/>
+  <node id="12254005623" lat="51.5211147" lon="-0.1640175">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="12254005639" lat="51.5210479" lon="-0.1644681"/>
+  <node id="12254005640" lat="51.5210269" lon="-0.1644872"/>
+  <node id="12254005641" lat="51.5210181" lon="-0.1645343"/>
+  <node id="12254005643" lat="51.5211155" lon="-0.1645078">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="12254005645" lat="51.5211165" lon="-0.1643101">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="12254005647" lat="51.5210242" lon="-0.1645016"/>
+  <node id="12254005648" lat="51.5211364" lon="-0.1638136">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12254005650" lat="51.5211116" lon="-0.1640342">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="12254005679" lat="51.5210551" lon="-0.1644397">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12254005680" lat="51.5210887" lon="-0.1643137">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12254005681" lat="51.5210937" lon="-0.1642935"/>
+  <node id="12263107856" lat="51.5209289" lon="-0.1644532">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12263107857" lat="51.5208056" lon="-0.1644969">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12297039686" lat="51.5208820" lon="-0.1654207"/>
+  <node id="12297039687" lat="51.5209319" lon="-0.1650313"/>
+  <node id="12339989805" lat="51.5208810" lon="-0.1654388">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12344204339" lat="51.5203006" lon="-0.1654468"/>
+  <node id="12355605081" lat="51.5209998" lon="-0.1644902">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12369697143" lat="51.5208544" lon="-0.1639987"/>
+  <node id="12369697144" lat="51.5208741" lon="-0.1640199"/>
+  <node id="12369697145" lat="51.5208853" lon="-0.1640368"/>
+  <node id="12369697146" lat="51.5210284" lon="-0.1642962"/>
+  <node id="12369697147" lat="51.5209864" lon="-0.1642477"/>
+  <node id="12369697148" lat="51.5209288" lon="-0.1641178"/>
+  <node id="12370402674" lat="51.5206796" lon="-0.1650773"/>
+  <node id="12370402675" lat="51.5206262" lon="-0.1652176"/>
+  <node id="12370402676" lat="51.5207768" lon="-0.1644802"/>
+  <node id="12370402677" lat="51.5208779" lon="-0.1638645"/>
+  <node id="12370402678" lat="51.5208813" lon="-0.1638432"/>
+  <node id="12370402679" lat="51.5210424" lon="-0.1629500"/>
+  <node id="12370424055" lat="51.5208943" lon="-0.1653107"/>
+  <node id="12370424056" lat="51.5209091" lon="-0.1651894"/>
+  <node id="12938716438" lat="51.5205661" lon="-0.1637383"/>
+  <node id="13058220611" lat="51.5208951" lon="-0.1645422"/>
+  <node id="13058220612" lat="51.5210399" lon="-0.1644754"/>
+  <node id="13058220613" lat="51.5210762" lon="-0.1642718"/>
+  <node id="13830253060" lat="51.5206133" lon="-0.1652334"/>
+  <node id="13832788928" lat="51.5207849" lon="-0.1653751"/>
+  <node id="13832788929" lat="51.5207836" lon="-0.1653701"/>
+  <node id="13832788930" lat="51.5208323" lon="-0.1649358"/>
+  <node id="13832788931" lat="51.5209166" lon="-0.1644478"/>
+  <way id="41588192">
+    <nd ref="1270099231"/>
+    <nd ref="2112283202"/>
+    <nd ref="2112284706"/>
+    <nd ref="34991948"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="horse" v="yes"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="motor_vehicle" v="designated"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="name:ru" v="Мерилибон-роуд"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="postal_code" v="NW1"/>
+    <tag k="ref" v="A501"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+    <tag k="wikidata" v="Q1365199"/>
+  </way>
+  <way id="150698256">
+    <nd ref="34991948"/>
+    <nd ref="12369697147"/>
+    <nd ref="2419782792"/>
+    <nd ref="2419782789"/>
+    <nd ref="2419782787"/>
+    <nd ref="12369697148"/>
+    <nd ref="1635864540"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="Seymour Place"/>
+    <tag k="ref" v="B507"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="source" v="Bing;survey"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="150698258">
+    <nd ref="1635864540"/>
+    <nd ref="12369697145"/>
+    <nd ref="12369697144"/>
+    <nd ref="2419782794"/>
+    <nd ref="12369697143"/>
+    <nd ref="9288383280"/>
+    <nd ref="2419782788"/>
+    <nd ref="8042560998"/>
+    <nd ref="25475984"/>
+    <tag k="cycleway:both" v="no"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxlength" v="40'"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Seymour Place"/>
+    <tag k="note" v="Maxlength 40ft applies to goods vehicles except for access"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source" v="Bing;survey"/>
+    <tag k="source:maxspeed" v="The City of Westminster (Speed Limit) (No. 2) Experimental Traffic Order 2017"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="201273409">
+    <nd ref="34991948"/>
+    <nd ref="7800629779"/>
+    <nd ref="5600767418"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="busway:left" v="lane"/>
+    <tag k="cycleway:left" v="share_busway"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:psv" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="motor_vehicle" v="designated"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="name:ru" v="Мерилибон-роуд"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="postal_code" v="NW1"/>
+    <tag k="ref" v="A501"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes" v="left;through|through|through"/>
+    <tag k="wikidata" v="Q1365199"/>
+  </way>
+  <way id="222302523">
+    <nd ref="2112289533"/>
+    <nd ref="2112289535"/>
+    <nd ref="1635864540"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="motor_vehicle" v="designated"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="name:ru" v="Мерилибон-роуд"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A501"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="222302524">
+    <nd ref="1635864540"/>
+    <nd ref="5600785822"/>
+    <nd ref="2112283201"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="cycleway:left" v="share_busway"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="horse" v="yes"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:psv" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="motor_vehicle" v="designated"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="name:ru" v="Мерилибон-роуд"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="postal_code" v="NW1"/>
+    <tag k="ref" v="A501"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q1365199"/>
+  </way>
+  <way id="233621570">
+    <nd ref="135602804"/>
+    <nd ref="1270104430"/>
+    <nd ref="6442227144"/>
+    <nd ref="1270099256"/>
+    <nd ref="7800629776"/>
+    <nd ref="2419782791"/>
+    <nd ref="7709990638"/>
+    <nd ref="12369697146"/>
+    <nd ref="34991948"/>
+    <tag k="cycleway:both" v="no"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="Lisson Grove"/>
+    <tag k="postal_code" v="NW1"/>
+    <tag k="ref" v="B507"/>
+    <tag k="ref:GB:usrn" v="8400993"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:maxspeed" v="The City of Westminster (Speed Limit) (No. 1) Experimental Traffic Order 2017"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q67080063"/>
+  </way>
+  <way id="769165911">
+    <nd ref="11170578362"/>
+    <nd ref="2112289539"/>
+    <nd ref="12254005648"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="traffic_signals" v="yes"/>
+  </way>
+  <way id="769165913">
+    <nd ref="2112284710"/>
+    <nd ref="13058220611"/>
+    <nd ref="2112284708"/>
+    <nd ref="13832788931"/>
+    <nd ref="12263107856"/>
+    <tag k="footway" v="traffic_island"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="769165915">
+    <nd ref="11170578361"/>
+    <nd ref="2112289542"/>
+    <nd ref="2112289544"/>
+    <nd ref="11170578362"/>
+    <tag k="footway" v="traffic_island"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="835725200">
+    <nd ref="7800629776"/>
+    <nd ref="12254005619"/>
+    <nd ref="7800629781"/>
+    <nd ref="7800629777"/>
+    <nd ref="7800629780"/>
+    <nd ref="12254005623"/>
+    <nd ref="7800629779"/>
+    <tag k="highway" v="service"/>
+    <tag k="surface" v="concrete"/>
+  </way>
+  <way id="1205328057">
+    <nd ref="5600767418"/>
+    <nd ref="2112289539"/>
+    <nd ref="11170578360"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="cycleway:left" v="no"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="motor_vehicle" v="designated"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="name:ru" v="Мерилибон-роуд"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="postal_code" v="NW1"/>
+    <tag k="ref" v="A501"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q1365199"/>
+  </way>
+  <way id="1205328058">
+    <nd ref="2312840086"/>
+    <nd ref="2112289533"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="motor_vehicle" v="designated"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="name:ru" v="Мерилибон-роуд"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A501"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1253330875">
+    <nd ref="11649700736"/>
+    <nd ref="11649689220"/>
+    <nd ref="11649700739"/>
+    <nd ref="11649700737"/>
+    <nd ref="12148074864"/>
+    <nd ref="12148074870"/>
+    <nd ref="12148074866"/>
+    <nd ref="12370402674"/>
+    <nd ref="12370402675"/>
+    <nd ref="13830253060"/>
+    <nd ref="12148074867"/>
+    <nd ref="12344204339"/>
+    <nd ref="8016588939"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1312466596">
+    <nd ref="12148074871"/>
+    <nd ref="12370402677"/>
+    <nd ref="12370402678"/>
+    <nd ref="12370402679"/>
+    <nd ref="11649689214"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1312466598">
+    <nd ref="12263107857"/>
+    <nd ref="12148074870"/>
+    <nd ref="12370402676"/>
+    <nd ref="8387600458"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1312466599">
+    <nd ref="12370402678"/>
+    <nd ref="2112289535"/>
+    <nd ref="11170578361"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1312466600">
+    <nd ref="11649700737"/>
+    <nd ref="9288383280"/>
+    <nd ref="12148074871"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1324238287">
+    <nd ref="12254005643"/>
+    <nd ref="12254005639"/>
+    <nd ref="13058220612"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Lisson Grove"/>
+    <tag k="street:name" v="Lisson Grove"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1324238291">
+    <nd ref="12263107856"/>
+    <nd ref="2112284706"/>
+    <nd ref="12355605081"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="surface;dots"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1324238293">
+    <nd ref="12254005645"/>
+    <nd ref="12254005681"/>
+    <nd ref="12254005620"/>
+    <nd ref="13058220613"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Lisson Grove"/>
+    <tag k="street:name" v="Lisson Grove"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1324238300">
+    <nd ref="12254005679"/>
+    <nd ref="7709990638"/>
+    <nd ref="12254005680"/>
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1324238301">
+    <nd ref="12254005680"/>
+    <nd ref="12254005681"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1324238302">
+    <nd ref="12254005639"/>
+    <nd ref="12254005679"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1333798079">
+    <nd ref="13058220612"/>
+    <nd ref="12254005640"/>
+    <nd ref="12254005647"/>
+    <nd ref="12254005641"/>
+    <nd ref="12297039687"/>
+    <nd ref="12370424056"/>
+    <nd ref="12370424055"/>
+    <nd ref="12297039686"/>
+    <nd ref="12339989805"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="street:name" v="Marylebone Road"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1335631721">
+    <nd ref="12355605081"/>
+    <nd ref="12254005647"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1335631722">
+    <nd ref="2112284710"/>
+    <nd ref="2112283201"/>
+    <nd ref="12263107857"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1405984240">
+    <nd ref="12938716438"/>
+    <nd ref="12148074871"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1420977012">
+    <nd ref="13058220613"/>
+    <nd ref="12254005621"/>
+    <nd ref="12254005650"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Marylebone Road"/>
+    <tag k="street:name" v="Marylebone Road"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1514196644">
+    <nd ref="13832788928"/>
+    <nd ref="13832788929"/>
+    <nd ref="13832788930"/>
+    <nd ref="13832788931"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

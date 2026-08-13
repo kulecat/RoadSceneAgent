@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1320" viewBox="0 0 2400 1320">
+<rect width="2400" height="1320" fill="white"/>
+<text x="1200.0" y="69.5" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="38" font-weight="bold">InteractionGraph-Driven Scene Fragment Reuse and Composition</text>
+<text x="340" y="169.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="30" font-weight="bold">InteractionGraph</text>
+<circle cx="220" cy="350" r="58" fill="#0072B2" stroke="white" stroke-width="3"/>
+<text x="220" y="358.5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="23" font-weight="bold">ego</text>
+<circle cx="470" cy="350" r="58" fill="#D55E00" stroke="white" stroke-width="3"/>
+<text x="470" y="358.5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="23" font-weight="bold">risk</text>
+<circle cx="220" cy="675" r="58" fill="#009E73" stroke="white" stroke-width="3"/>
+<text x="220" y="686.0" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="23" font-weight="bold">bg1</text>
+<circle cx="470" cy="675" r="58" fill="#009E73" stroke="white" stroke-width="3"/>
+<text x="470" y="686.0" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="23" font-weight="bold">bg2</text>
+<line x1="280" y1="350" x2="408" y2="350" stroke="#D55E00" stroke-width="6"/>
+<polygon points="408,350 392.65,359.41 392.65,340.59" fill="#D55E00"/>
+<polygon points="280,350 295.35,340.59 295.35,359.41" fill="#D55E00"/>
+<text x="345" y="279.5" text-anchor="middle" fill="#D55E00" font-family="Arial, sans-serif" font-size="21" font-weight="normal">dangerous edge</text>
+<line x1="280" y1="675" x2="408" y2="675" stroke="#009E73" stroke-width="6"/>
+<polygon points="408,675 392.65,684.41 392.65,665.59" fill="#009E73"/>
+<polygon points="280,675 295.35,665.59 295.35,684.41" fill="#009E73"/>
+<text x="345" y="604.5" text-anchor="middle" fill="#009E73" font-family="Arial, sans-serif" font-size="21" font-weight="normal">safe edge</text>
+<rect x="710" y="255" width="480" height="190" rx="12" fill="#FBE9E2" stroke="#D55E00" stroke-width="3"/>
+<text x="950.0" y="335.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="24" font-weight="normal">Core SceneFragment</text>
+<text x="950.0" y="361.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="24" font-weight="normal">ego + risk actor</text>
+<text x="950.0" y="387.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="24" font-weight="normal">priority: dangerous</text>
+<rect x="710" y="585" width="480" height="190" rx="12" fill="#E4F4ED" stroke="#009E73" stroke-width="3"/>
+<text x="950.0" y="665.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="24" font-weight="normal">Background SceneFragment</text>
+<text x="950.0" y="691.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="24" font-weight="normal">bg1 + bg2</text>
+<text x="950.0" y="717.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="24" font-weight="normal">priority: background</text>
+<line x1="535" y1="350" x2="690" y2="350" stroke="#D55E00" stroke-width="4"/>
+<polygon points="690,350 674.65,359.41 674.65,340.59" fill="#D55E00"/>
+<line x1="535" y1="675" x2="690" y2="675" stroke="#009E73" stroke-width="4"/>
+<polygon points="690,675 674.65,684.41 674.65,665.59" fill="#009E73"/>
+<rect x="1390" y="180" width="760" height="155" rx="12" fill="#F1EAF6" stroke="#9B59B6" stroke-width="3"/>
+<text x="1770.0" y="252.5" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">ResourceAllocator</text>
+<text x="1770.0" y="280.5" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">reserve lanes + conflict point + time window</text>
+<line x1="1190" y1="350" x2="1380" y2="270" stroke="#9B59B6" stroke-width="4"/>
+<polygon points="1380,270 1369.51,284.63 1362.21,267.28" fill="#9B59B6"/>
+<line x1="1190" y1="675" x2="1480" y2="335" stroke="#9B59B6" stroke-width="4"/>
+<polygon points="1480,335 1477.2,352.78 1462.88,340.57" fill="#9B59B6"/>
+<rect x="1390" y="465" width="760" height="155" rx="12" fill="#F1EAF6" stroke="#9B59B6" stroke-width="3"/>
+<text x="1770.0" y="540.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">ComposedScenarioPlan</text>
+<text x="1770.0" y="568.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">1 core fragment + N background fragments</text>
+<line x1="1770" y1="335" x2="1770" y2="450" stroke="#9B59B6" stroke-width="4"/>
+<polygon points="1770,450 1760.59,434.65 1779.41,434.65" fill="#9B59B6"/>
+<rect x="1390" y="770" width="760" height="230" rx="12" fill="#FFF0CB" stroke="#E69F00" stroke-width="3"/>
+<text x="1770.0" y="852.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">PrimitivePlan</text>
+<text x="1770.0" y="880.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">ego: turn_left -&gt; route_follow</text>
+<text x="1770.0" y="908.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">risk: fast_approach</text>
+<text x="1770.0" y="936.0" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="25" font-weight="normal">background: safe route_follow</text>
+<line x1="1770" y1="620" x2="1770" y2="755" stroke="#E69F00" stroke-width="4"/>
+<polygon points="1770,755 1760.59,739.65 1779.41,739.65" fill="#E69F00"/>
+<text x="350" y="1032.5" text-anchor="middle" fill="#25324B" font-family="Arial, sans-serif" font-size="27" font-weight="bold">Reuse key</text>
+<text x="350" y="1098.0" text-anchor="middle" fill="#667085" font-family="Arial, sans-serif" font-size="23" font-weight="normal">interaction type + actor roles</text>
+<text x="350" y="1124.0" text-anchor="middle" fill="#667085" font-family="Arial, sans-serif" font-size="23" font-weight="normal">+ map preconditions</text>
+<text x="1200.0" y="1251.0" text-anchor="middle" fill="#667085" font-family="Arial, sans-serif" font-size="24" font-weight="normal">The reusable unit is an interaction fragment, not a complete road-specific scenario.</text>
+</svg>

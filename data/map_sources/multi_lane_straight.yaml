@@ -1,0 +1,55 @@
+# Compact OSM candidates for multi-lane straight roads.
+# Fill only bbox_wsen and optional expected_tags. IDs are generated as
+# multi_lane_straight_001, multi_lane_straight_002, ...
+road_type: multi_lane_straight
+id_prefix: multi_lane_straight
+defaults:
+  enabled: false
+  expected_tags:
+    - multi_lane
+    - straight
+    - lane_change
+    - cut_in
+  required_osm_tags:
+    lanes: present
+items:
+  - bbox_wsen: [-0.14294836634756394, 51.49937452583301, -0.14222407218140057, 51.49971097665412]
+    expected_tags:
+      - straight
+      - multi_lane
+      - urban
+      - arterial
+      - straight_movement
+      - same_direction
+  - bbox_wsen: [-0.14412983404300087, 51.496571785430326, -0.14327172361980225, 51.49680890228408]
+    expected_tags:
+      - straight
+      - multi_lane
+      - urban
+      - arterial
+      - straight_movement
+      - same_direction
+  - bbox_wsen: [-0.1455575423999589, 51.50203433971159, -0.1445177169134038, 51.5025352289103]
+    expected_tags:
+      - straight
+      - multi_lane
+      - urban
+      - arterial
+      - straight_movement
+      - same_direction
+  - bbox_wsen: [-0.7228926191558439, 51.722595367858474, -0.7218525742705896, 51.72364213014159]
+    expected_tags:
+      - straight
+      - multi_lane
+      - urban
+      - arterial
+      - straight_movement
+      - same_direction
+  - bbox_wsen: [-0.7609643656204426, 51.776258031031425, -0.7594782602689644, 51.77679572976006]
+    expected_tags:
+      - straight
+      - multi_lane
+      - urban
+      - arterial
+      - straight_movement
+      - same_direction

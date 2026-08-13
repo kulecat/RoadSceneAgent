@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="forward_0_start" x="-95.145" y="5.448" type="priority" />
+  <node id="forward_0_end" x="95.127" y="5.449" type="priority" />
+  <node id="forward_1_start" x="-95.23" y="8.647" type="priority" />
+  <node id="forward_1_end" x="95.202" y="8.648" type="priority" />
+  <node id="backward_0_start" x="94.873" y="-5.449" type="priority" />
+  <node id="backward_0_end" x="-94.855" y="-5.448" type="priority" />
+  <node id="backward_1_start" x="94.798" y="-8.648" type="priority" />
+  <node id="backward_1_end" x="-94.77" y="-8.647" type="priority" />
+</nodes>

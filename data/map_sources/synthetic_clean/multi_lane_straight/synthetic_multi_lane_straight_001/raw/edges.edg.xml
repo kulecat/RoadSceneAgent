@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge id="main" from="start" to="end" numLanes="3" speed="22.2" priority="3" />
+</edges>

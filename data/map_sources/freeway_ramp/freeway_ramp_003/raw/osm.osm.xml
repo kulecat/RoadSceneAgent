@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:11:30Z"/>
+
+  <node id="247392140" lat="51.5056873" lon="-0.1523327"/>
+  <node id="247392143" lat="51.5045452" lon="-0.1533505"/>
+  <node id="247392144" lat="51.5049613" lon="-0.1525426"/>
+  <node id="247392213" lat="51.5047982" lon="-0.1528482"/>
+  <node id="247392214" lat="51.5051176" lon="-0.1523357"/>
+  <node id="247392215" lat="51.5055316" lon="-0.1523208"/>
+  <node id="247392216" lat="51.5061086" lon="-0.1524917"/>
+  <node id="247392217" lat="51.5064719" lon="-0.1528007"/>
+  <node id="247392218" lat="51.5076632" lon="-0.1542169"/>
+  <node id="247392219" lat="51.5086848" lon="-0.1555154"/>
+  <node id="247393225" lat="51.5108249" lon="-0.1580005">
+    <tag k="created_by" v="JOSM"/>
+  </node>
+  <node id="452413249" lat="51.5083563" lon="-0.1550688">
+    <tag k="access" v="yes"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="671360937" lat="51.5085813" lon="-0.1553725"/>
+  <node id="671360985" lat="51.5050462" lon="-0.1523709"/>
+  <node id="671361023" lat="51.5053003" lon="-0.1523132"/>
+  <node id="671361033" lat="51.5067793" lon="-0.1531661"/>
+  <node id="734960177" lat="51.5099718" lon="-0.1575233"/>
+  <node id="734960178" lat="51.5094110" lon="-0.1564796"/>
+  <node id="734960179" lat="51.5089814" lon="-0.1564051"/>
+  <node id="734960181" lat="51.5092412" lon="-0.1569381"/>
+  <node id="734960182" lat="51.5088085" lon="-0.1558987"/>
+  <node id="734984842" lat="51.5095306" lon="-0.1567161"/>
+  <node id="734984844" lat="51.5098473" lon="-0.1570902"/>
+  <node id="734984859" lat="51.5089710" lon="-0.1558307"/>
+  <node id="734984875" lat="51.5093664" lon="-0.1565387"/>
+  <node id="745976310" lat="51.5114115" lon="-0.1583816"/>
+  <node id="811246766" lat="51.5078314" lon="-0.1544173"/>
+  <node id="1506823063" lat="51.5049895" lon="-0.1524386"/>
+  <node id="2410536991" lat="51.5097788" lon="-0.1567369">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="2478366036" lat="51.5089400" lon="-0.1555251">
+    <tag k="highway" v="speed_camera"/>
+  </node>
+  <node id="7561148553" lat="51.5090818" lon="-0.1559388"/>
+  <node id="7561148554" lat="51.5099609" lon="-0.1569215"/>
+  <node id="7561148560" lat="51.5090482" lon="-0.1556972"/>
+  <node id="7567885288" lat="51.5090618" lon="-0.1558629"/>
+  <node id="7567885289" lat="51.5094236" lon="-0.1566020"/>
+  <node id="7567885290" lat="51.5098049" lon="-0.1570558"/>
+  <node id="7567885291" lat="51.5090915" lon="-0.1560947"/>
+  <node id="7813413877" lat="51.5120431" lon="-0.1586892"/>
+  <node id="9371363595" lat="51.5083674" lon="-0.1548402"/>
+  <node id="9371363600" lat="51.5088744" lon="-0.1554293"/>
+  <node id="9807435581" lat="51.5089114" lon="-0.1556641"/>
+  <node id="11286928418" lat="51.5089320" lon="-0.1557419"/>
+  <node id="11286928426" lat="51.5097689" lon="-0.1570112"/>
+  <node id="12917856601" lat="51.5089833" lon="-0.1555940"/>
+  <node id="12917856608" lat="51.5085829" lon="-0.1551085"/>
+  <node id="12917856609" lat="51.5088045" lon="-0.1554068"/>
+  <node id="12917856610" lat="51.5088662" lon="-0.1554880"/>
+  <node id="12917856611" lat="51.5088888" lon="-0.1555251"/>
+  <node id="12917856612" lat="51.5089015" lon="-0.1555654"/>
+  <node id="12917856613" lat="51.5089088" lon="-0.1556075"/>
+  <node id="12917856614" lat="51.5083295" lon="-0.1548813"/>
+  <node id="12917856615" lat="51.5081530" lon="-0.1546690"/>
+  <node id="12917856616" lat="51.5087201" lon="-0.1553816"/>
+  <node id="12917856617" lat="51.5087546" lon="-0.1554378"/>
+  <way id="22960996">
+    <nd ref="247392143"/>
+    <nd ref="247392213"/>
+    <nd ref="247392144"/>
+    <nd ref="1506823063"/>
+    <nd ref="671360985"/>
+    <nd ref="247392214"/>
+    <nd ref="671361023"/>
+    <nd ref="247392215"/>
+    <nd ref="247392140"/>
+    <nd ref="247392216"/>
+    <nd ref="247392217"/>
+    <nd ref="671361033"/>
+    <nd ref="247392218"/>
+    <nd ref="811246766"/>
+    <nd ref="452413249"/>
+    <nd ref="671360937"/>
+    <nd ref="247392219"/>
+    <nd ref="734960182"/>
+    <nd ref="734960179"/>
+    <nd ref="734960181"/>
+    <nd ref="734960177"/>
+    <nd ref="247393225"/>
+    <nd ref="745976310"/>
+    <nd ref="7813413877"/>
+    <tag k="bicycle" v="no"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="bridleway"/>
+    <tag k="name" v="Dorchester Ride"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="59275287">
+    <nd ref="7561148560"/>
+    <nd ref="7567885288"/>
+    <nd ref="7561148553"/>
+    <nd ref="734960178"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="highway" v="service"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="5 mph"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="808607456">
+    <nd ref="7561148560"/>
+    <nd ref="2410536991"/>
+    <nd ref="7561148554"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="horse" v="yes"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Park Lane"/>
+    <tag k="name:etymology:wikidata" v="Q123738"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A4202"/>
+    <tag k="shoulder" v="no"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q378991"/>
+  </way>
+  <way id="809387539">
+    <nd ref="12917856613"/>
+    <nd ref="9807435581"/>
+    <nd ref="11286928418"/>
+    <nd ref="734984859"/>
+    <nd ref="7567885291"/>
+    <nd ref="734984875"/>
+    <nd ref="7567885289"/>
+    <nd ref="734984842"/>
+    <nd ref="11286928426"/>
+    <nd ref="7567885290"/>
+    <nd ref="734984844"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="cycle_network" v="GB:London Streetspace"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Park Lane"/>
+    <tag k="name:etymology:wikidata" v="Q123738"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1068343773">
+    <nd ref="9371363595"/>
+    <nd ref="12917856608"/>
+    <nd ref="12917856609"/>
+    <nd ref="12917856610"/>
+    <nd ref="12917856611"/>
+    <nd ref="12917856612"/>
+    <nd ref="12917856613"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Park Lane"/>
+    <tag k="name:etymology:wikidata" v="Q123738"/>
+    <tag k="oneway" v="no"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1336794363">
+    <nd ref="9371363600"/>
+    <nd ref="2478366036"/>
+    <nd ref="12917856601"/>
+    <nd ref="7561148560"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="horse" v="yes"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Park Lane"/>
+    <tag k="name:etymology:wikidata" v="Q123738"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A4202"/>
+    <tag k="shoulder" v="no"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q378991"/>
+  </way>
+  <way id="1395561365">
+    <nd ref="12917856615"/>
+    <nd ref="12917856614"/>
+    <nd ref="12917856616"/>
+    <nd ref="12917856617"/>
+    <nd ref="9807435581"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

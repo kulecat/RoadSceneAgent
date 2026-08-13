@@ -1,0 +1,26 @@
+{
+  "default_provider": "deepseek",
+  "providers": {
+    "deepseek": {
+      "provider_type": "openai_compatible",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "api_key_env_fallbacks": ["ANTHROPIC_AUTH_TOKEN"],
+      "model": "deepseek-chat",
+      "timeout_s": 120,
+      "streaming": true,
+      "max_tokens": 4096,
+      "temperature": 0.0
+    },
+    "deepseek_anthropic": {
+      "provider_type": "anthropic_compatible",
+      "base_url": "https://api.deepseek.com/anthropic",
+      "api_key_env": "ANTHROPIC_AUTH_TOKEN",
+      "model": "deepseek-v4-pro[1m]",
+      "timeout_s": 120,
+      "streaming": true,
+      "max_tokens": 4096,
+      "temperature": 0.0
+    }
+  }
+}

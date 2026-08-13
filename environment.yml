@@ -1,0 +1,28 @@
+name: roadsceneagent
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pillow
+  - pyyaml
+  - shapely
+  - networkx
+  - scikit-learn
+  - pydantic
+  - tqdm
+  - pytest
+  - ipykernel
+  - pip
+  - pip:
+      - eclipse-sumo
+      - langchain-core
+      - langchain-openai
+      - langchain-anthropic
+      - openai
+      - python-dotenv
+      - imageio
+      - imageio-ffmpeg

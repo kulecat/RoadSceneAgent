@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="west" x="-110" y="0.94" type="priority" />
+  <node id="merge" x="6.217" y="0" type="priority" />
+  <node id="east" x="115" y="0.785" type="priority" />
+  <node id="ramp_start" x="-85" y="-48.117" type="priority" />
+</nodes>

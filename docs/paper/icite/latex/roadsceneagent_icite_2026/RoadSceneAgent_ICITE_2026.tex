@@ -1,0 +1,350 @@
+
+\documentclass{IOS-Book-Article}
+
+\usepackage{mathptmx}
+\usepackage{soul}\setuldepth{article}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{url}
+
+\def\hb{\hbox to 11.5 cm{}}
+
+\begin{document}
+
+\pagestyle{headings}
+\def\thepage{}
+\begin{frontmatter}
+
+\title{RoadSceneAgent: Interaction-Graph-Guided Trajectory-Level Scenario Generation for Autonomous Driving Testing}
+\markboth{}{ICITE 2026\hb}
+
+\author[A]{\fnms{First} \snm{Author}\thanks{Corresponding author: [Name]; E-mail: [email address].}}
+and
+\author[B]{\fnms{Second} \snm{Author}}
+
+\runningauthor{First Author and Second Author}
+\address[A]{[Department, University, City, Country]}
+\address[B]{[Department, University, City, Country]}
+
+\begin{abstract}
+Safety-critical driving scenarios are difficult to collect and costly to configure manually, while language-model-generated scripts do not by themselves guarantee map consistency, legal route direction, continuous trajectories, or temporally valid risk interactions. This paper presents RoadSceneAgent, a structure-constrained framework that converts natural-language requests into validated trajectory-level multi-agent scenarios. Large language models are restricted to semantic expansion and interaction planning. Deterministic modules perform map retrieval or parameterized generation, actor-role decomposition, InteractionGraph construction, reusable SceneFragment retrieval, route binding, Frenet/route-local primitive execution, interaction-aware timing, resource allocation, refinement, and validation. The framework uses interaction fragments rather than complete scenario templates as the unit of reuse. Evaluation covers nine road-map configurations, including seven base road types and two Y-intersection variants, with 29 representative cases. Under fixed inputs and mock-LLM conditions, all 29 cases satisfy their predefined map, direction, trajectory, risk, and background constraints. Thirteen target primitives have execution evidence, and 21 tested interactions satisfy arrival-order, time-window, and risk-phase requirements. Historical live-LLM trials achieve 54/71 end-to-end success, exposing the remaining model-side uncertainty. The results support RoadSceneAgent as an interpretable scenario-asset generation pipeline rather than a high-fidelity closed-loop simulator.
+\end{abstract}
+
+\begin{keyword}
+Autonomous driving testing \sep scenario generation \sep large language models \sep interaction graph \sep motion primitives \sep trajectory validation
+\end{keyword}
+\end{frontmatter}
+\markboth{ICITE 2026\hb}{ICITE 2026\hb}
+
+\section{Introduction}
+
+\noindent Safety-critical driving scenarios are essential for evaluating autonomous-driving systems before large-scale deployment. Rare interactions such as sudden braking, unsafe lane changes, unprotected turns, and signal violations are difficult to collect at scale, while manual configuration requires expertise in geometry, routing, behavior timing, and evaluation \cite{ref1,ref2}. Simulation-based testing therefore provides a practical way to construct repeatable and controllable long-tail cases.
+
+Existing methods address complementary parts of this problem. Scenic enables executable probabilistic specification \cite{ref3}, SafeBench standardizes safety evaluation \cite{ref1}, and AdvSim and Learning to Collide search for challenging cases against target driving systems \cite{ref4,ref5}. SceneGen, TrafficGen, RealGen, and ProSim improve traffic realism, diversity, controllability, or reactive rollout through learned distributions and retrieval \cite{ref6,ref7,ref8,ref9}.
+
+LLMs offer a convenient natural-language interface. ChatScene and Text2Scenario translate descriptions into structured, simulator-compatible representations \cite{ref10,ref11}, while LCTGen and CTG++ condition learned traffic generation on language \cite{ref12,ref13}. However, semantic plausibility does not ensure execution validity: lane identifiers may not exist, routes may be reversed, paths may be discontinuous, or spatially intersecting actors may arrive at different times.
+
+A four-way-intersection left-turn near-miss is therefore more than a text-to-scene task. It requires a compatible map, legal routes, explicit actor roles, continuous paths, coordinated arrival times, protected background traffic, and evidence that the intended risk occurs. Direct language-to-coordinate or language-to-script generation makes these failures difficult to localize and interaction structures difficult to reuse across maps.
+
+RoadSceneAgent addresses this gap by separating semantic planning from deterministic execution. The LLM is restricted to semantic expansion and interaction planning. Deterministic modules retrieve or generate maps, construct ActorRolePlans and InteractionGraphs, retrieve reusable SceneFragments, bind routes, execute map-local primitives, calibrate timing, allocate resources, and validate the result. A complex request becomes one executable core dangerous fragment plus independently scheduled background fragments, yielding an inspectable TimedTrajectory and ValidationReport.
+
+Evaluation covers 29 cases across nine road-map configurations. Under fixed inputs and mock-LLM conditions, 29/29 satisfy their predefined map, direction, trajectory, risk, and background constraints. Internal ablations, three fixed-window traffic-control experiments, and 54/71 successful historical live-LLM trials further characterize capability and model-side uncertainty. These results position RoadSceneAgent as a scenario-asset pipeline rather than a high-fidelity simulator.
+
+The main contributions are:
+
+\begin{itemize}
+
+\item A traceable natural-language-to-trajectory framework combining semantic planning, map grounding, fragment retrieval, primitive execution, timing calibration, and validation.
+
+\item An InteractionGraph-guided composition mechanism that separates one core dangerous interaction from independently scheduled safe background fragments.
+
+\item Map-bound primitive and interaction-aware timing modules that preserve legal route direction and intended risk semantics in executable timed trajectories.
+
+\item An evidence-bounded evaluation spanning 29 deterministic cases, internal baselines and ablations, historical live-LLM trials, and three traffic-control-aware supplementary experiments.
+
+\end{itemize}
+
+\section{Related Work}
+
+\subsection{Scenario specification and simulation benchmarks}
+
+\noindent CARLA provides an urban environment for perception, planning, and control research \cite{ref2}, while SUMO supports microscopic network-level simulation \cite{ref14}. Scenic expresses scenes and behaviors as probabilistic programs \cite{ref3}, OpenSCENARIO standardizes dynamic scenario descriptions \cite{ref15}, and CommonRoad supplies composable motion-planning benchmarks \cite{ref16}. SafeBench integrates safety-critical scenarios, routes, generators, and driving agents \cite{ref1}. These platforms improve reproducibility, but users must still translate open-ended requests into compatible geometry, routes, behavior phases, and timing constraints.
+
+\subsection{LLM-based scenario generation}
+
+ChatScene decomposes descriptions and retrieves Scenic snippets for behavior, geometry, and relative placement \cite{ref10}. Text2Scenario extracts requirement elements and matches them with hierarchical scenario resources \cite{ref11}, while OmniTester coordinates LLM-based road, vehicle, and evaluator components \cite{ref17}. These systems reduce specification effort but also show why retrieval, schemas, and deterministic guards are preferable to unconstrained code or coordinate generation.
+
+\subsection{Controllable and adversarial traffic generation}
+
+AdvSim perturbs actor trajectories and LiDAR observations to expose autonomy-stack failures \cite{ref4}. Learning to Collide and related search methods adapt scenario parameters against target driving systems \cite{ref5,ref18}. SceneGen learns realistic scene distributions \cite{ref6}, TrafficGen generates and augments diverse traffic \cite{ref7}, RealGen retrieves and recombines behaviors \cite{ref8}, and ProSim supports promptable reactive rollout \cite{ref9}. These methods emphasize challenge search or learned traffic distributions rather than reusable, inspectable trajectory plans grounded by deterministic execution.
+
+\subsection{Language-guided traffic simulation and positioning}
+
+LCTGen uses language supervision to guide map-location selection and dynamic traffic generation \cite{ref12}, whereas CTG++ converts a query into guidance for scene-level diffusion \cite{ref13}. RoadSceneAgent is complementary: it does not learn a human-driving distribution or optimize against a specific ego policy. Language guides semantic planning, while map binding, fragment composition, primitive execution, timing alignment, and evidence checking remain deterministic. Its target is an interpretable trajectory-level scenario asset for downstream simulation and testing, not replacement of a learned traffic model or simulator.
+
+\section{Problem Formulation and Framework}
+
+\noindent Given a request Q, a structured map library D\_M, and an executable skill registry D\_S, the task is to produce a multi-agent timed trajectory T and a validation report V. The intermediate plan is defined as Z=(M,A,G,F,P), where M is the selected or generated map, A is the ActorRolePlan, G is the InteractionGraph, F is a set of instantiated SceneFragments, and P is the actor-level PrimitivePlan.
+
+\begin{equation}
+Q \rightarrow Z=(M,A,G,F,P) \rightarrow Y=(T,V)
+\end{equation}
+
+This formulation intentionally excludes free-form model text from the executable result. A plan proceeds only after schema validation, map-condition checking, route binding, and skill-status checking. Skills marked metadata-only can describe unsupported capabilities but cannot emit trajectories.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure1.png}
+\caption{Overview of the RoadSceneAgent framework. Given a natural-language request, the system performs semantic grounding and map retrieval, constructs an InteractionGraph and reusable SceneFragments, executes map-bound primitives, and finally produces validated timed trajectories and exportable scenario assets.}
+\label{fig:1}
+\end{figure}
+
+\section{Methodology}
+
+\subsection{Map grounding and map-aware semantic refinement}
+
+\noindent The first LLM or rule stage preserves explicit road constraints such as road type, lane count, branch angles, and vehicle count. Map-RAG scores structured assets using topology, tags, route feasibility, and quality. Explicit geometry is treated as a hard constraint: if no indexed asset satisfies it, a parameterized clean map is generated and indexed. After selection, lane summaries, route candidates, and conflict points are returned to a second map-aware refinement stage. This prevents a plausible narrative from silently replacing a requested Y-intersection with a generic T-junction.
+
+\subsection{InteractionGraph and reusable SceneFragments}
+
+Actors are classified as ego, risk\_actor, support\_actor, or background\_actor. Nodes in G represent actors; edges encode interaction type, priority, collision expectation, target distance, and temporal policy. The first implementation admits one executable core dangerous edge and any number of background fragments. Skill retrieval is driven primarily by interaction semantics and actor roles, while map topology and route availability act as execution filters. This avoids enumerating complete templates for every road type and actor count. Background actors are packed into safe single, pair, or platoon fragments and remain subordinate to the core interaction.
+
+\subsection{Primitive execution and spatial trajectories}
+
+A SceneFragment is compiled into actor-specific primitives including lane\_keep, route\_follow, follow, lane\_change, turn\_left, turn\_right, fast\_approach, merge, cut\_in, intrusion, accelerate, decelerate, and stop\_or\_yield. Geometry is generated in Frenet or route-local coordinates and then mapped to XY. For lane changes, a quintic lateral profile is used:
+
+\begin{equation}
+l(r)=\Delta l\left(10r^3-15r^4+6r^5\right),\quad r\in[0,1]
+\end{equation}
+
+The profile has zero lateral velocity and acceleration at both ends. Optional driving styles add bounded low-frequency lateral bias in the legal corridor; no random noise is injected into XY coordinates. Route continuity and lane direction are checked before timing.
+
+\subsection{Interaction-aware timing, refinement, and allocation}
+
+Timing is centered on an interaction anchor rather than assigned uniformly from the spawn point. Each interaction type defines an arrival relation Δt = t\_risk - t\_ego. Cut-in actors generally arrive slightly earlier, rear actors arrive later but close with higher speed, and crossing or merge actors arrive near-simultaneously. Start times and speed profiles are back-solved from the path distance to the anchor. Negative start times are removed by a common shift.
+
+\begin{equation}
+Δt = t\_risk(q*) - t\_ego(q*)
+\end{equation}
+
+After initial timing, interaction-aware refinement may adjust the risk actor's start time, speed, anchor location, or bounded lateral offset within its current primitive phase. The ResourceAllocator reserves lanes, route corridors, conflict points, longitudinal ranges, and time windows for the core fragment. Background fragments must select another route, shift their time window, or be rejected if they would alter the core risk or create an unintended collision.
+
+\subsection{Validation}
+
+Validation combines map/type constraints, forward route direction, lane departure, reverse motion, heading continuity, curvature, lateral acceleration, temporal continuity, interaction phase, minimum distance, TTC when defined, collision expectation, and background interference. Current collision and TTC values are trajectory-level engineering approximations; they are not substitutes for rigid-body dynamics or a complete perception-planning-control loop.
+
+\subsection{Traffic-control-aware validation}
+
+For signalized supplementary cases, RoadSceneAgent attaches a fixed-window SignalControlPlan to intersection movements. The plan specifies movement-level signal intervals, stop-line geometry, actor-to-movement bindings, conflict-zone geometry, and expected compliance or violation semantics. Each ActorSignalEvent records stop-line arrival and crossing times, the signal state at crossing, stopping behavior, and release after green; the SignalEventReport aggregates these observations. The validator then checks signal compliance, right-of-way semantics, conflict-zone occupancy, collision expectation, and whether the intended timed risk is retained or suppressed. For highlighted closing interactions, TTC* denotes the projected TTC when the actor pair first enters the configured 10 m risk range. It is a risk-moment diagnostic rather than a universal minimum TTC for all crossing scenarios.
+
+\section{Experiments}
+
+\subsection{Protocol and coverage}
+
+\noindent The authoritative deterministic benchmark contains 29 author-curated cases across nine road-map configurations: seven base types (multi-lane straight, freeway mainline, freeway ramp, four-way intersection, T-intersection, curve road, and roundabout) plus equal-angle and asymmetric Y-intersection variants. Cases cover lane-change/overtake, cut-in, sudden-brake rear-end, turn-versus-straight conflict, cross traffic, merge, opposite intrusion, roundabout entry/exit, and mixed background flows. Fixed inputs and mock-LLM outputs isolate the deterministic generation chain. Separate historical trials characterize live-LLM variability.
+
+\begin{table}[t]
+\caption{Specification conformity under fixed-input deterministic evaluation.}
+\label{tab:1}
+\centering
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+Validation item & Evaluated & Passed & Evidence unit \\
+\midrule
+Road-type consistency & 29 & 29 & Scenario cases \\
+Vehicle-count conformity & 29 & 29 & Scenario cases \\
+Background-actor count & 29 & 29 & Scenario cases \\
+Required background maneuver conformity & 29 & 29 & Scenario cases \\
+Route directionality & 29 & 29 & Scenario cases \\
+Explicit geometry constraints & 5 & 5 & Constrained cases \\
+Collision expectation & 21 & 21 & Core interactions \\
+Conflict-point presence & 11 & 11 & Required cases \\
+Interaction timing semantics & 21 & 21 & Core interactions \\
+Target primitive execution & 13 & 13 & Primitive types \\
+Structured fields overall & 182 & 182 & Field labels \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Denominators differ because checks apply to different evidence units. The 100\% values describe conformity on the frozen, author-curated benchmark and do not imply perfect parsing or generalization for arbitrary requests.
+
+\begin{table}[t]
+\caption{Benchmark composition and coverage by road configuration.}
+\label{tab:2}
+\centering
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+Road configuration & Passed & Total actors per case & Background actors & Representative interactions \\
+\midrule
+Multi-lane straight & 4/4 & 3-8 & 0-8 & Lane-change, cut-in, rear-end, dense flow \\
+Freeway mainline & 3/3 & 3-8 & 1-8 & Highway cut-in, high-speed rear-end, flow \\
+Freeway ramp & 3/3 & 4-6 & 2-6 & Merge conflict, insufficient yielding, flow \\
+Four-way intersection & 4/4 & 3-8 & 1-8 & Left-turn, rear-end, crossing, mixed flow \\
+T-intersection & 3/3 & 4-6 & 2-6 & Turn-straight, post-turn conflict, mixed flow \\
+Curve road & 3/3 & 2-6 & 0-6 & Opposite intrusion, rear-end, safe flow \\
+Roundabout & 4/4 & 4-8 & 2-8 & Exit cut-in, entry merge, circulation, flow \\
+Y-intersection, 120 deg & 3/3 & 4-6 & 2-6 & Turn-crossing, merge-like conflict, flow \\
+Asymmetric Y-intersection & 2/2 & 4 & 2 & Turn collision, oblique close crossing \\
+Overall & 29/29 & 2-8 & 0-8 & Nine road-map configurations \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+Total actors include every actor instantiated in a case. In background-only flow cases there is no core ego-risk pair, so the background-actor count can equal the total actor count; it never exceeds it within an individual case.
+
+\subsection{Semantic, trajectory, and risk validity}
+
+All 182 frozen structured fields match their author-defined labels, including road type, vehicle count, background count, collision expectation, directionality, and explicit map constraints. This is an internal specification-consistency result, not evidence of perfect parsing for arbitrary text. In the full benchmark, 29/29 cases pass the combined map, direction, trajectory, risk, background, and visualization gates. Thirteen target primitives have execution-confirmed outputs. Among 21 cases with a core interaction, all satisfy the configured arrival order, time window, primitive risk phase, and collision expectation. Detailed interaction-level timing and risk statistics are reported in the supplementary material.
+
+\subsection{Background scaling and component analysis}
+
+A controlled density experiment adds 0, 2, 4, and 6 background actors to a fixed core interaction. The core minimum distance (1.27 m) and TTC (1.06 s) remain unchanged in all four settings, and no unintended collision is introduced. This tests the intended function of resource protection under a controlled layout; it does not establish invariance for arbitrary traffic density. Internal baselines and strict ablations quantify how often the complete predefined constraint set remains satisfied when a major component is removed.
+
+\begin{table}[t]
+\caption{Internal baseline and ablation results on the same 29-case specification.}
+\label{tab:3}
+\centering
+\scriptsize
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+Variant & Passed & Rate & Primary missing capability \\
+\midrule
+Random map/route & 1/29 & 3.45\% & Map and route grounding \\
+Direct plan without InteractionGraph & 7/29 & 24.14\% & Interaction decomposition \\
+Scenario-specific skill upper bound & 9/29 & 31.03\% & Reusable coverage \\
+No timing alignment & 0/29 & 0.00\% & Temporal risk formation \\
+No ResourceAllocator & 10/29 & 34.48\% & Background protection \\
+No interaction refinement & 22/29 & 75.86\% & Local risk reachability \\
+RoadSceneAgent & 29/29 & 100.00\% & Full constrained pipeline \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+The scenario-specific skill row is a coverage-constrained upper bound rather than a complete external reimplementation; all other listed variants are evaluated within the project pipeline. Consequently, these results support component necessity for the internal constraint chain but should not be interpreted as state-of-the-art comparison.
+
+\subsection{Live-LLM robustness}
+
+Across 71 saved historical end-to-end live-LLM trials, 54 succeed (76.06\%). Failures include map retrieval mismatch, unsupported planning, schema/API errors, and other pipeline faults. The mean latency is 119.10 s and the median is 115.50 s. Schema normalization, hard map constraints, executable-skill checks, and rule fallback limit error propagation, but the historical record shows that model-side uncertainty remains.
+
+\section{Qualitative Analysis}
+
+\noindent Figure 2 uses one frozen four-way-intersection near-miss to expose the generation chain without changing the map, initial actors, route bindings, paths, or risk semantics between panels. Map grounding assigns legal incoming approaches and roles. Interaction planning marks the ego-left-turn/risk-straight dangerous edge while keeping three background actors independent. Primitive execution produces the turn-left and fast-approach paths. Timing then creates a non-collision near-miss with a minimum center distance of 1.166 m, arrival difference of 0.359 s, and highlighted risk-moment TTC* of 1.036 s. The displayed vehicle rectangles are non-intersecting; `collision=false` is preserved.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure2.png}
+\caption{Progressive generation for the same frozen scenario: (a) map grounding, (b) interaction planning, (c) primitive spatial paths, and (d) timed near-miss validation. The candidate was selected for qualitative readability under predefined legality and non-collision criteria; benchmark conclusions are reported separately in Table 2.}
+\label{fig:2}
+\end{figure}
+
+Historical failures clarify why each guardrail is needed. Early Y-intersection requests were matched to geometrically different T-junctions until branch angles became hard constraints. Other runs produced files and images but failed collision expectation, direction, or timing checks. Background planners also overused straight routes before maneuver diversity and reserved-region checks were introduced. A scenario is therefore accepted only when its full evidence chain passes, not when a trajectory image merely appears plausible.
+
+\section{Traffic-Control-Aware Supplementary Experiments}
+
+\noindent The 29-case main benchmark assumes unsignalized priority control or a pre-specified right-of-way. We therefore conduct three additional deterministic experiments to isolate movement-level traffic-control semantics without changing the scope of the main benchmark. A fixed-window SignalControlPlan binds signal states to route movements and applies stop, hold, release, permissive-yield, or planned-violation behavior to the generated TimedTrajectory. These experiments use no live LLM call. The permissive-left and protected-left cases share the same map, actors, route bindings, spatial paths, and uncontrolled timed trajectory; only the signal plan and compliance behavior differ.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/figure3.png}
+\caption{Traffic-control-aware supplementary cases: (a) red-light-running crossing near-miss, (b) permissive-left unsafe-gap near-miss, and (c) protected-left negative control. Detailed metrics are reported in Table 4.}
+\label{fig:3}
+\end{figure}
+
+\begin{table}[t]
+\caption{Traffic-control-aware supplementary results. TTC* is the projected TTC when a closing actor pair first enters the 10 m risk range.}
+\label{tab:4}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{%
+>{\raggedright\arraybackslash}p{0.20\textwidth}
+>{\raggedright\arraybackslash}p{0.30\textwidth}
+>{\raggedright\arraybackslash}X
+>{\centering\arraybackslash}p{0.07\textwidth}}
+\toprule
+Experiment & Signal and right-of-way setting & Observed result & Status \\
+\midrule
+S1: red-light-running near-miss & ego green; risk actor red with planned violation & $d_{\min}=1.147$ m; TTC$^*=0.969$ s; $\Delta t=-0.237$ s; one red violation; collision=false & PASS \\
+S2: permissive-left near-miss & ego permissive green with unsafe gap acceptance; opposing through has green priority & unsafe gap acceptance; $d_{\min}=1.060$ m; TTC$^*=0.864$ s; PET=0.570 s; zero red violations; collision=false & PASS \\
+S3: protected-left negative control & ego protected left arrow; opposing through stopped on red & no conflict-zone overlap; PET=2.430 s; $d_{\min}=6.402$ m; zero red violations; collision=false & PASS \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+S1 detects exactly the planned red-light violation while preserving a non-collision crossing near-miss. S2 separates unsafe gap acceptance under a permissive phase from red-light running: the intended near-miss is retained with zero red violations. In S3, active stop-hold-release control prevents conflict-zone overlap and increases PET to 2.430 s, suppressing the core risk. The five source hashes for the S2/S3 map, composition plan, XYPath, route bindings, and pre-control TimedTrajectory are identical, supporting the counterfactual comparison. All three supplementary cases pass, and the unchanged main pipeline retains 29/29 passes with signal control disabled by default. The two result sets are reported separately: the original 29 cases are not described as signal-controlled experiments.
+
+\section{Limitations and Conclusion}
+
+\noindent RoadSceneAgent's strongest evidence concerns a transparent, structure-constrained trajectory-generation chain. The benchmark is author-curated, and its 29/29 result does not prove generalization to independent prompts. Collision is currently evaluated with a trajectory-level approximation, and conventional minimum TTC is less informative for some crossing and roundabout interactions. The traffic-control supplement supports fixed-window, movement-level signal plans, but it does not model adaptive signal controllers, network-wide phase coordination, or perception uncertainty. The system also does not learn a human-driving distribution or execute a high-fidelity perception-planning-control loop. Future evaluation should freeze an independent request set, use oriented vehicle boxes and PET where appropriate, and track selected trajectories with a kinematic bicycle model before simulator export.
+
+This paper introduced RoadSceneAgent, which uses InteractionGraphs to organize multi-agent semantics, SceneFragments as the unit of skill reuse, map-bound primitives to generate paths, and interaction-aware timing and validation to form executable risk interactions. The evaluated pipeline transforms natural-language requests into inspectable TimedTrajectories while keeping LLM uncertainty outside the geometric and safety-critical execution layer. The results indicate that fragment-level reuse and deterministic guardrails are a practical basis for constructing trajectory-level scenario assets for downstream automated-driving simulation and testing.
+
+\begin{thebibliography}{99}
+\bibitem{ref1}
+Xu C, Ding W, Lyu W, et al. SafeBench: A benchmarking platform for safety evaluation of autonomous vehicles. Advances in Neural Information Processing Systems. 2022;35:25667-25682.
+
+\bibitem{ref2}
+Dosovitskiy A, Ros G, Codevilla F, Lopez A, Koltun V. CARLA: An open urban driving simulator. Proc. CoRL. 2017:1-16.
+
+\bibitem{ref3}
+Fremont DJ, Kim E, Dreossi T, et al. Scenic: A language for scenario specification and data generation. Machine Learning. 2023;112:3805-3849.
+
+\bibitem{ref4}
+Wang J, Pun A, Tu J, et al. AdvSim: Generating safety-critical scenarios for self-driving vehicles. Proc. CVPR. 2021:9909-9918.
+
+\bibitem{ref5}
+Ding W, Chen B, Xu M, Zhao D. Learning to Collide: An adaptive safety-critical scenarios generating method. Proc. IEEE/RSJ IROS. 2020:2243-2250.
+
+\bibitem{ref6}
+Tan S, Wong K, Wang S, Manivasagam S, Ren M, Urtasun R. SceneGen: Learning to generate realistic traffic scenes. Proc. CVPR. 2021.
+
+\bibitem{ref7}
+Feng L, Li Q, Peng Z, Tan S, Zhou B. TrafficGen: Learning to generate diverse and realistic traffic scenarios. Proc. IEEE ICRA. 2023.
+
+\bibitem{ref8}
+Ding W, Cao Y, Zhao D, Xiao C, Pavone M. RealGen: Retrieval augmented generation for controllable traffic scenarios. Proc. ECCV. 2024:93-110.
+
+\bibitem{ref9}
+Tan S, Ivanovic B, Chen Y, et al. Promptable closed-loop traffic simulation. arXiv:2409.05863. 2024.
+
+\bibitem{ref10}
+Zhang J, Xu C, Li B. ChatScene: Knowledge-enabled safety-critical scenario generation for autonomous vehicles. Proc. CVPR. 2024:15459-15469.
+
+\bibitem{ref11}
+Cai X, Bai X, Cui Z, et al. Text2Scenario: Text-driven scenario generation for autonomous driving test. arXiv:2503.02911. 2025.
+
+\bibitem{ref12}
+Tan S, Ivanovic B, Weng X, Pavone M, Krahenbuhl P. Language conditioned traffic generation. arXiv:2307.07947. 2023.
+
+\bibitem{ref13}
+Zhong Z, Rempe D, Chen Y, et al. Language-guided traffic simulation via scene-level diffusion. arXiv:2306.06344. 2023.
+
+\bibitem{ref14}
+Alvarez Lopez P, Behrisch M, Bieker-Walz L, et al. Microscopic traffic simulation using SUMO. Proc. IEEE ITSC. 2018:2575-2582.
+
+\bibitem{ref15}
+ASAM e.V. ASAM OpenSCENARIO: User guide and standard specification. Association for Standardization of Automation and Measuring Systems. 2022.
+
+\bibitem{ref16}
+Althoff M, Koschi M, Manzinger S. CommonRoad: Composable benchmarks for motion planning on roads. Proc. IEEE Intelligent Vehicles Symposium. 2017.
+
+\bibitem{ref17}
+Lu Q, Wang X, Jiang Y, et al. OmniTester: Multimodal large language model driven scenario testing for autonomous vehicles. Automotive Innovation. 2025;8:838-852.
+
+\bibitem{ref18}
+Nguyen TH, Vuong TG, Duong HN, et al. Generating critical scenarios for testing automated driving systems. arXiv:2412.02574. 2024.
+
+\end{thebibliography}
+\end{document}

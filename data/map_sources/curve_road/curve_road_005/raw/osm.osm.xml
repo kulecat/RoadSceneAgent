@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T10:41:00Z"/>
+
+  <node id="15419901" lat="51.6395399" lon="-0.0462786"/>
+  <node id="15419903" lat="51.6391056" lon="-0.0441054"/>
+  <node id="15419905" lat="51.6387300" lon="-0.0419535"/>
+  <node id="15419906" lat="51.6382057" lon="-0.0388325"/>
+  <node id="15419907" lat="51.6379608" lon="-0.0385997"/>
+  <node id="15419908" lat="51.6374181" lon="-0.0388531"/>
+  <node id="15419909" lat="51.6372362" lon="-0.0394862"/>
+  <node id="15420162" lat="51.6383848" lon="-0.0398616">
+    <tag k="direction" v="both"/>
+    <tag k="traffic_calming" v="table"/>
+  </node>
+  <node id="26917766" lat="51.6395488" lon="-0.0444381"/>
+  <node id="26917767" lat="51.6393243" lon="-0.0432952">
+    <tag k="created_by" v="YahooApplet 1.0"/>
+  </node>
+  <node id="26917768" lat="51.6391445" lon="-0.0422546">
+    <tag k="created_by" v="YahooApplet 1.0"/>
+  </node>
+  <node id="26917769" lat="51.6390113" lon="-0.0414499">
+    <tag k="created_by" v="YahooApplet 1.0"/>
+  </node>
+  <node id="26917770" lat="51.6388449" lon="-0.0404843">
+    <tag k="created_by" v="YahooApplet 1.0"/>
+  </node>
+  <node id="26917771" lat="51.6387119" lon="-0.0397080"/>
+  <node id="26917777" lat="51.6385985" lon="-0.0391110">
+    <tag k="created_by" v="YahooApplet 1.0"/>
+  </node>
+  <node id="251869099" lat="51.6381090" lon="-0.0386442"/>
+  <node id="251869100" lat="51.6380295" lon="-0.0386005"/>
+  <node id="1457513524" lat="51.6386456" lon="-0.0414666"/>
+  <node id="1460476210" lat="51.6392069" lon="-0.0446080"/>
+  <node id="1460476266" lat="51.6392144" lon="-0.0446524"/>
+  <node id="1860567461" lat="51.6364745" lon="-0.0386073"/>
+  <node id="1860567463" lat="51.6371657" lon="-0.0388519"/>
+  <node id="1860567464" lat="51.6365395" lon="-0.0385899"/>
+  <node id="1860567466" lat="51.6376973" lon="-0.0380607"/>
+  <node id="1860567478" lat="51.6364271" lon="-0.0386770"/>
+  <node id="1860567480" lat="51.6381832" lon="-0.0378618"/>
+  <node id="1860567481" lat="51.6363356" lon="-0.0390939">
+    <tag k="ref:GB:tflcid" v="RWG145561"/>
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="1860567484" lat="51.6371017" lon="-0.0383718"/>
+  <node id="2984949116" lat="51.6387595" lon="-0.0396851"/>
+  <node id="3130721694" lat="51.6397045" lon="-0.0471398">
+    <tag k="junction" v="turning_circle"/>
+  </node>
+  <node id="4053846337" lat="51.6372978" lon="-0.0390999"/>
+  <node id="4053862511" lat="51.6387792" lon="-0.0398202"/>
+  <node id="4053862523" lat="51.6392387" lon="-0.0425078"/>
+  <node id="4053862539" lat="51.6387276" lon="-0.0395868"/>
+  <node id="4053862540" lat="51.6391837" lon="-0.0420598"/>
+  <node id="4053862542" lat="51.6384530" lon="-0.0379909"/>
+  <node id="4053862573" lat="51.6392104" lon="-0.0423039"/>
+  <node id="4053863503" lat="51.6388375" lon="-0.0401476"/>
+  <node id="4053863504" lat="51.6392986" lon="-0.0428269"/>
+  <node id="4053863511" lat="51.6391624" lon="-0.0419232"/>
+  <node id="4219344001" lat="51.6394484" lon="-0.0437737"/>
+  <node id="4219344003" lat="51.6394863" lon="-0.0441198"/>
+  <node id="4219344004" lat="51.6393985" lon="-0.0433714"/>
+  <node id="7875982901" lat="51.6393477" lon="-0.0453012">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982904" lat="51.6391761" lon="-0.0444490">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982913" lat="51.6390397" lon="-0.0437472">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982915" lat="51.6385559" lon="-0.0409085">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982923" lat="51.6382645" lon="-0.0391551">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982931" lat="51.6378173" lon="-0.0386686">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982932" lat="51.6388694" lon="-0.0427564">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7883424395" lat="51.6381558" lon="-0.0387070"/>
+  <node id="7883424396" lat="51.6373334" lon="-0.0389417"/>
+  <node id="7883424397" lat="51.6373551" lon="-0.0389041"/>
+  <node id="7883424398" lat="51.6373817" lon="-0.0388733"/>
+  <node id="7883424399" lat="51.6373201" lon="-0.0389940">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7883424400" lat="51.6370995" lon="-0.0384595"/>
+  <node id="12840912212" lat="51.6384416" lon="-0.0382081"/>
+  <node id="12840912215" lat="51.6383831" lon="-0.0380447"/>
+  <node id="12840912216" lat="51.6371354" lon="-0.0383231"/>
+  <node id="12840912217" lat="51.6364483" lon="-0.0386342"/>
+  <node id="12840912218" lat="51.6365021" lon="-0.0385976"/>
+  <node id="12840912219" lat="51.6365786" lon="-0.0386005"/>
+  <way id="3755024">
+    <nd ref="3130721694"/>
+    <nd ref="15419901"/>
+    <nd ref="7875982901"/>
+    <nd ref="1460476266"/>
+    <nd ref="1460476210"/>
+    <nd ref="7875982904"/>
+    <nd ref="15419903"/>
+    <nd ref="7875982913"/>
+    <nd ref="7875982932"/>
+    <nd ref="15419905"/>
+    <nd ref="1457513524"/>
+    <nd ref="7875982915"/>
+    <nd ref="15420162"/>
+    <nd ref="7875982923"/>
+    <nd ref="15419906"/>
+    <nd ref="7883424395"/>
+    <nd ref="251869099"/>
+    <nd ref="251869100"/>
+    <nd ref="15419907"/>
+    <nd ref="7875982931"/>
+    <nd ref="15419908"/>
+    <nd ref="7883424398"/>
+    <nd ref="7883424397"/>
+    <nd ref="7883424396"/>
+    <nd ref="7883424399"/>
+    <nd ref="4053846337"/>
+    <nd ref="15419909"/>
+    <tag k="highway" v="residential"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Sandhurst Road"/>
+  </way>
+  <way id="402993441">
+    <nd ref="4053862542"/>
+    <nd ref="4053862539"/>
+    <nd ref="2984949116"/>
+    <nd ref="4053862511"/>
+    <nd ref="4053863503"/>
+    <nd ref="4053863511"/>
+    <nd ref="4053862540"/>
+    <nd ref="4053862573"/>
+    <nd ref="4053862523"/>
+    <nd ref="4053863504"/>
+    <nd ref="4219344004"/>
+    <nd ref="4219344001"/>
+    <nd ref="4219344003"/>
+    <tag k="highway" v="path"/>
+    <tag k="surface" v="dirt"/>
+    <tag k="width" v="0.3 m"/>
+  </way>
+  <way id="424706776">
+    <nd ref="26917766"/>
+    <nd ref="4219344003"/>
+    <nd ref="26917767"/>
+    <nd ref="26917768"/>
+    <nd ref="26917769"/>
+    <nd ref="26917770"/>
+    <nd ref="26917771"/>
+    <nd ref="26917777"/>
+    <nd ref="12840912212"/>
+    <nd ref="12840912215"/>
+    <nd ref="1860567480"/>
+    <nd ref="1860567466"/>
+    <nd ref="12840912216"/>
+    <nd ref="1860567484"/>
+    <nd ref="7883424400"/>
+    <nd ref="1860567463"/>
+    <nd ref="12840912219"/>
+    <nd ref="1860567464"/>
+    <nd ref="12840912218"/>
+    <nd ref="1860567461"/>
+    <nd ref="12840912217"/>
+    <nd ref="1860567478"/>
+    <nd ref="1860567481"/>
+    <tag k="bicycle" v="permissive"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="width" v="1.5 m"/>
+  </way>
+
+</osm>

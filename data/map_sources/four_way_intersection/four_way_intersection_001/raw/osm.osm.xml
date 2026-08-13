@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T10:38:56Z"/>
+
+  <node id="438170563" lat="51.5152372" lon="-0.1241795"/>
+  <node id="438170585" lat="51.5152180" lon="-0.1242274"/>
+  <node id="438170606" lat="51.5145923" lon="-0.1254010"/>
+  <node id="1115431348" lat="51.5152321" lon="-0.1257453"/>
+  <node id="1616122219" lat="51.5146226" lon="-0.1246835"/>
+  <node id="1616122237" lat="51.5148259" lon="-0.1249822">
+    <tag k="ref:GB:tflcid" v="RWG065058"/>
+    <tag k="traffic_calming" v="table"/>
+  </node>
+  <node id="1616122241" lat="51.5148610" lon="-0.1250506">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="flush"/>
+    <tag k="source" v="photo"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="1616122244" lat="51.5149405" lon="-0.1252164"/>
+  <node id="1616122245" lat="51.5150709" lon="-0.1254803"/>
+  <node id="1616122247" lat="51.5151403" lon="-0.1256114">
+    <tag k="sidewalk:both" v="separate"/>
+  </node>
+  <node id="5413338283" lat="51.5148260" lon="-0.1250529">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="5413338285" lat="51.5148520" lon="-0.1250640">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="5413338305" lat="51.5150563" lon="-0.1244831">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="5413338306" lat="51.5150745" lon="-0.1245104"/>
+  <node id="5413338307" lat="51.5148704" lon="-0.1249059"/>
+  <node id="5420170453" lat="51.5146793" lon="-0.1252384"/>
+  <node id="5420170454" lat="51.5146534" lon="-0.1253007"/>
+  <node id="7223638135" lat="51.5150870" lon="-0.1255122"/>
+  <node id="9450319838" lat="51.5148119" lon="-0.1250066"/>
+  <node id="9450319839" lat="51.5147941" lon="-0.1250377"/>
+  <node id="9450319840" lat="51.5148498" lon="-0.1249424"/>
+  <node id="9450319841" lat="51.5145988" lon="-0.1246270"/>
+  <node id="9523147941" lat="51.5144537" lon="-0.1256692"/>
+  <node id="12437486147" lat="51.5142910" lon="-0.1243090"/>
+  <node id="12437486148" lat="51.5145388" lon="-0.1246300"/>
+  <node id="12437486149" lat="51.5145045" lon="-0.1246367"/>
+  <node id="12437486153" lat="51.5142785" lon="-0.1243092"/>
+  <node id="12437486154" lat="51.5142649" lon="-0.1243172"/>
+  <node id="12437486155" lat="51.5140469" lon="-0.1247448"/>
+  <node id="12437486161" lat="51.5145689" lon="-0.1246155"/>
+  <node id="12437486162" lat="51.5145915" lon="-0.1246736"/>
+  <node id="12437486163" lat="51.5146708" lon="-0.1248508"/>
+  <node id="12437486164" lat="51.5147018" lon="-0.1248442"/>
+  <node id="12437486165" lat="51.5145849" lon="-0.1247229"/>
+  <node id="12437486166" lat="51.5143382" lon="-0.1244079"/>
+  <node id="12437486167" lat="51.5143338" lon="-0.1243684"/>
+  <node id="12437486169" lat="51.5146245" lon="-0.1245780"/>
+  <node id="12437488341" lat="51.5147276" lon="-0.1247391"/>
+  <node id="12437488342" lat="51.5148307" lon="-0.1248972"/>
+  <node id="12437488343" lat="51.5148463" lon="-0.1248905"/>
+  <node id="12437488344" lat="51.5148616" lon="-0.1248628"/>
+  <node id="12437488345" lat="51.5148913" lon="-0.1249516"/>
+  <node id="12437488346" lat="51.5148920" lon="-0.1249832"/>
+  <node id="12437488348" lat="51.5148771" lon="-0.1249518">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12437488349" lat="51.5148853" lon="-0.1249608"/>
+  <node id="12437488350" lat="51.5148494" lon="-0.1249017">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12437488351" lat="51.5148596" lon="-0.1249250">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12437488352" lat="51.5147204" lon="-0.1248689"/>
+  <node id="12437488353" lat="51.5147921" lon="-0.1249758"/>
+  <node id="12437488354" lat="51.5147966" lon="-0.1249678">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="12437488355" lat="51.5148190" lon="-0.1249208">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="12437488356" lat="51.5148047" lon="-0.1249510">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12437702498" lat="51.5144530" lon="-0.1257400"/>
+  <node id="12437719142" lat="51.5149553" lon="-0.1248188"/>
+  <node id="12437719143" lat="51.5149889" lon="-0.1248171"/>
+  <node id="12437719144" lat="51.5151519" lon="-0.1244802"/>
+  <node id="12437719146" lat="51.5152407" lon="-0.1242939">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="12437752903" lat="51.5151459" lon="-0.1243084">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="12437754449" lat="51.5149297" lon="-0.1250656"/>
+  <node id="12437754450" lat="51.5149555" lon="-0.1251086"/>
+  <node id="12437754451" lat="51.5149923" lon="-0.1251473"/>
+  <node id="12437754452" lat="51.5151281" lon="-0.1254348">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12437754458" lat="51.5148992" lon="-0.1249990"/>
+  <node id="12437754459" lat="51.5148860" lon="-0.1250131">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12437754460" lat="51.5148420" lon="-0.1250698"/>
+  <node id="12437754461" lat="51.5148192" lon="-0.1250807"/>
+  <node id="12437754462" lat="51.5148034" lon="-0.1250920"/>
+  <node id="12437754463" lat="51.5147835" lon="-0.1251229"/>
+  <node id="12437754464" lat="51.5147025" lon="-0.1252734"/>
+  <node id="12437754465" lat="51.5147901" lon="-0.1249855"/>
+  <node id="12437754466" lat="51.5147375" lon="-0.1250811"/>
+  <node id="12437754467" lat="51.5147206" lon="-0.1251116"/>
+  <node id="12437754468" lat="51.5148367" lon="-0.1250723"/>
+  <node id="12437754469" lat="51.5148632" lon="-0.1251268"/>
+  <node id="12437754470" lat="51.5148823" lon="-0.1251929"/>
+  <node id="12437754471" lat="51.5149138" lon="-0.1252670"/>
+  <node id="12437754472" lat="51.5150491" lon="-0.1255367">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="12437754480" lat="51.5147934" lon="-0.1249958">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="12437754481" lat="51.5148057" lon="-0.1250174">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12437784177" lat="51.5146486" lon="-0.1253748"/>
+  <node id="12437784178" lat="51.5145883" lon="-0.1254902"/>
+  <node id="12437784179" lat="51.5144917" lon="-0.1256560"/>
+  <node id="12437784180" lat="51.5144576" lon="-0.1257269"/>
+  <node id="12437784181" lat="51.5144568" lon="-0.1257488"/>
+  <node id="12437784182" lat="51.5144935" lon="-0.1257938"/>
+  <node id="12437784183" lat="51.5146006" lon="-0.1259356"/>
+  <node id="12437784184" lat="51.5147795" lon="-0.1261856"/>
+  <node id="12437784185" lat="51.5149473" lon="-0.1264055"/>
+  <node id="12437784186" lat="51.5149966" lon="-0.1264798"/>
+  <node id="12437784187" lat="51.5150563" lon="-0.1265649"/>
+  <node id="12437784188" lat="51.5151473" lon="-0.1266961"/>
+  <node id="12437784189" lat="51.5151641" lon="-0.1267394"/>
+  <node id="12437784190" lat="51.5146531" lon="-0.1252248"/>
+  <node id="12437784191" lat="51.5145850" lon="-0.1253485">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <way id="4254070">
+    <nd ref="438170563"/>
+    <nd ref="438170585"/>
+    <nd ref="5413338306"/>
+    <nd ref="5413338307"/>
+    <tag k="alt_name" v="Shorts Gardens"/>
+    <tag k="cycleway" v="opposite"/>
+    <tag k="disused:oneway" v="yes"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Short's Gardens"/>
+    <tag k="note" v="3 street signs surveyed, include apostrophe"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:name" v="survey"/>
+    <tag k="source_ref:name" v="survey - street sign"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q67187477"/>
+  </way>
+  <way id="148519534">
+    <nd ref="1115431348"/>
+    <nd ref="1616122247"/>
+    <nd ref="7223638135"/>
+    <nd ref="1616122245"/>
+    <nd ref="1616122244"/>
+    <nd ref="1616122241"/>
+    <nd ref="1616122237"/>
+    <tag k="cycleway" v="opposite"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Endell Street"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="ref" v="B401"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source" v="Bing;survey"/>
+    <tag k="source:oneway:bicycle" v="https://www.wecanmove.co.uk/documents/20142/4207163/2020+No.+103+-+published+17+December+2020+%281%29.pdf/399a552d-c110-af01-db82-4f432ba56862?t=1608218509145"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q18159855"/>
+  </way>
+  <way id="438301430">
+    <nd ref="9523147941"/>
+    <nd ref="438170606"/>
+    <nd ref="5420170454"/>
+    <nd ref="5420170453"/>
+    <nd ref="9450319839"/>
+    <tag k="alt_name" v="Shorts Gardens"/>
+    <tag k="cycleway" v="opposite"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Short's Gardens"/>
+    <tag k="note" v="3 street signs surveyed, include apostrophe"/>
+    <tag k="note2" v="Signed as &quot;Unsuitable for HGVs&quot; (blue advisory sign)"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:name" v="survey"/>
+    <tag k="source_ref:name" v="survey - street sign"/>
+    <tag k="surface" v="paving_stones"/>
+    <tag k="traffic_calming" v="choker"/>
+    <tag k="wikidata" v="Q67187477"/>
+  </way>
+  <way id="438301431">
+    <nd ref="1616122237"/>
+    <nd ref="12437488356"/>
+    <nd ref="1616122219"/>
+    <nd ref="9450319841"/>
+    <tag k="cycleway" v="opposite"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Endell Street"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="ref" v="B401"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source" v="Bing;survey"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q18159855"/>
+  </way>
+  <way id="1024897974">
+    <nd ref="9450319839"/>
+    <nd ref="12437754481"/>
+    <nd ref="9450319838"/>
+    <tag k="alt_name" v="Shorts Gardens"/>
+    <tag k="cycleway:right" v="lane"/>
+    <tag k="cycleway:right:oneway" v="-1"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Short's Gardens"/>
+    <tag k="note" v="3 street signs surveyed, include apostrophe"/>
+    <tag k="note2" v="Signed as &quot;Unsuitable for HGVs&quot; (blue advisory sign)"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:name" v="survey"/>
+    <tag k="source_ref:name" v="survey - street sign"/>
+    <tag k="surface" v="paving_stones"/>
+    <tag k="traffic_calming" v="choker"/>
+    <tag k="wikidata" v="Q67187477"/>
+  </way>
+  <way id="1024897975">
+    <nd ref="9450319838"/>
+    <nd ref="1616122237"/>
+    <tag k="alt_name" v="Shorts Gardens"/>
+    <tag k="cycleway:both" v="no"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Short's Gardens"/>
+    <tag k="note" v="3 street signs surveyed, include apostrophe"/>
+    <tag k="note2" v="Signed as &quot;Unsuitable for HGVs&quot; (blue advisory sign)"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:name" v="survey"/>
+    <tag k="source_ref:name" v="survey - street sign"/>
+    <tag k="surface" v="paving_stones"/>
+    <tag k="traffic_calming" v="choker"/>
+    <tag k="wikidata" v="Q67187477"/>
+  </way>
+  <way id="1024897976">
+    <nd ref="9450319840"/>
+    <nd ref="1616122237"/>
+    <tag k="alt_name" v="Shorts Gardens"/>
+    <tag k="cycleway" v="opposite"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Short's Gardens"/>
+    <tag k="note" v="3 street signs surveyed, include apostrophe"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:name" v="survey"/>
+    <tag k="source_ref:name" v="survey - street sign"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q67187477"/>
+  </way>
+  <way id="1024897977">
+    <nd ref="5413338307"/>
+    <nd ref="12437488351"/>
+    <nd ref="9450319840"/>
+    <tag k="alt_name" v="Shorts Gardens"/>
+    <tag k="cycleway:right" v="lane"/>
+    <tag k="cycleway:right:oneway" v="-1"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Short's Gardens"/>
+    <tag k="note" v="3 street signs surveyed, include apostrophe"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:name" v="survey"/>
+    <tag k="source_ref:name" v="survey - street sign"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q67187477"/>
+  </way>
+  <way id="1278351626">
+    <nd ref="12437754452"/>
+    <nd ref="12437754451"/>
+    <nd ref="12437754450"/>
+    <nd ref="12437754449"/>
+    <nd ref="12437754458"/>
+    <nd ref="12437488346"/>
+    <nd ref="12437488349"/>
+    <nd ref="12437488345"/>
+    <nd ref="12437719142"/>
+    <nd ref="12437719143"/>
+    <nd ref="12437719144"/>
+    <nd ref="12437719146"/>
+    <tag k="bicycle" v="dismount"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344403252">
+    <nd ref="12437486169"/>
+    <nd ref="12437488341"/>
+    <nd ref="12437488342"/>
+    <nd ref="12437488343"/>
+    <nd ref="12437488344"/>
+    <nd ref="5413338305"/>
+    <nd ref="12437752903"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344403253">
+    <nd ref="12437488348"/>
+    <nd ref="12437488349"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344403254">
+    <nd ref="12437488343"/>
+    <nd ref="12437488350"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1344403255">
+    <nd ref="12437488350"/>
+    <nd ref="12437488351"/>
+    <nd ref="12437488348"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1344403256">
+    <nd ref="12437486155"/>
+    <nd ref="12437486154"/>
+    <nd ref="12437486153"/>
+    <nd ref="12437486147"/>
+    <nd ref="12437486167"/>
+    <nd ref="12437486166"/>
+    <nd ref="12437486149"/>
+    <nd ref="12437486148"/>
+    <nd ref="12437486161"/>
+    <nd ref="12437486162"/>
+    <nd ref="12437486165"/>
+    <nd ref="12437486163"/>
+    <nd ref="12437486164"/>
+    <nd ref="12437488352"/>
+    <nd ref="12437488353"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344403257">
+    <nd ref="12437488353"/>
+    <nd ref="12437488354"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344403258">
+    <nd ref="12437488342"/>
+    <nd ref="12437488355"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344403259">
+    <nd ref="12437488355"/>
+    <nd ref="12437488356"/>
+    <nd ref="12437488354"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1344442158">
+    <nd ref="12437754458"/>
+    <nd ref="12437754459"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344442159">
+    <nd ref="12437754459"/>
+    <nd ref="1616122241"/>
+    <nd ref="5413338285"/>
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1344442160">
+    <nd ref="12437784189"/>
+    <nd ref="12437784188"/>
+    <nd ref="12437784187"/>
+    <nd ref="12437784186"/>
+    <nd ref="12437784185"/>
+    <nd ref="12437784184"/>
+    <nd ref="12437784183"/>
+    <nd ref="12437784182"/>
+    <nd ref="12437784181"/>
+    <nd ref="12437702498"/>
+    <nd ref="12437784180"/>
+    <nd ref="12437784179"/>
+    <nd ref="12437784178"/>
+    <nd ref="12437784177"/>
+    <nd ref="12437754464"/>
+    <nd ref="12437754463"/>
+    <nd ref="12437754462"/>
+    <nd ref="12437754461"/>
+    <nd ref="12437754468"/>
+    <nd ref="12437754460"/>
+    <nd ref="5413338285"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344442161">
+    <nd ref="12437488353"/>
+    <nd ref="12437754465"/>
+    <nd ref="12437754466"/>
+    <nd ref="12437754467"/>
+    <nd ref="12437784190"/>
+    <nd ref="12437784191"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344442162">
+    <nd ref="12437754468"/>
+    <nd ref="12437754469"/>
+    <nd ref="12437754470"/>
+    <nd ref="12437754471"/>
+    <nd ref="12437754472"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344442166">
+    <nd ref="12437754468"/>
+    <nd ref="5413338283"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1344442167">
+    <nd ref="5413338283"/>
+    <nd ref="12437754481"/>
+    <nd ref="12437754480"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1344442168">
+    <nd ref="12437754480"/>
+    <nd ref="12437754465"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+
+</osm>

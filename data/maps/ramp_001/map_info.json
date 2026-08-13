@@ -1,0 +1,98 @@
+{
+  "map_id": "ramp_001",
+  "source": {
+    "type": "manual",
+    "region": "synthetic_mvp",
+    "osm_bbox": null
+  },
+  "files": {
+    "bev_image": "data/maps/ramp_001/bev.png",
+    "map_info": "data/maps/ramp_001/map_info.json",
+    "sumo_net": null,
+    "sumo_node": null,
+    "sumo_edge": null
+  },
+  "coordinate_system": "bev_pixel",
+  "scale": 0.1,
+  "road_type": "freeway_ramp",
+  "description": "A freeway mainline with a curved on-ramp merging from the lower side into the right lane. The layout supports same-direction merge conflict scenarios near the taper.",
+  "tags": [
+    "freeway",
+    "ramp",
+    "merge",
+    "same_direction",
+    "lane_merge"
+  ],
+  "topology": {
+    "intersection_type": null,
+    "has_crosswalk": false,
+    "has_left_turn_lane": false,
+    "has_opposite_straight_lane": false,
+    "has_adjacent_lane": true,
+    "has_merge_area": true,
+    "has_ramp": true
+  },
+  "retrieval_features": {
+    "supported_scenario_types": [
+      "merge_conflict"
+    ],
+    "available_maneuvers": [
+      "straight",
+      "merge"
+    ],
+    "conflict_patterns": [
+      "ramp_merge_close_gap"
+    ],
+    "min_lane_length_m": 32.0,
+    "max_curve_complexity": "medium"
+  },
+  "lanes": [
+    {
+      "lane_id": "mainline_right",
+      "lane_type": "straight",
+      "centerline": [[10, 85], [80, 85], [155, 85], [250, 85]],
+      "boundary_left": [[10, 78], [80, 78], [155, 78], [250, 78]],
+      "boundary_right": [[10, 92], [80, 92], [155, 92], [250, 92]],
+      "successors": [],
+      "predecessors": [],
+      "tags": ["straight", "mainline"]
+    },
+    {
+      "lane_id": "ramp_merge",
+      "lane_type": "merge",
+      "centerline": [[35, 160], [80, 140], [120, 112], [155, 85]],
+      "boundary_left": [[31, 153], [76, 133], [116, 105], [151, 78]],
+      "boundary_right": [[39, 167], [84, 147], [124, 119], [159, 92]],
+      "successors": ["mainline_right"],
+      "predecessors": [],
+      "tags": ["ramp", "merge"]
+    }
+  ],
+  "lane_graph": {
+    "nodes": [
+      "mainline_right",
+      "ramp_merge"
+    ],
+    "edges": [
+      ["ramp_merge", "mainline_right"]
+    ]
+  },
+  "route_templates": [
+    {
+      "name": "ego_mainline_straight",
+      "maneuver": "straight",
+      "lane_sequence": ["mainline_right"],
+      "actor_role": "ego",
+      "relation": null,
+      "tags": ["mainline"]
+    },
+    {
+      "name": "npc_ramp_merge",
+      "maneuver": "merge",
+      "lane_sequence": ["ramp_merge", "mainline_right"],
+      "actor_role": "npc",
+      "relation": "same_direction",
+      "tags": ["ramp_merge"]
+    }
+  ]
+}

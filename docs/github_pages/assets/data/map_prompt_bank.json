@@ -1,0 +1,556 @@
+{
+  "multi_lane_straight": [
+    {
+      "slot": 1,
+      "title": "One-way lane-change corridor",
+      "prompt": "A long one-way multi-lane straight road for lane-change and overtake interactions.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "lanes": 3
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Four-lane same-direction corridor",
+      "prompt": "A wider same-direction straight road with four lanes and mild alignment variation.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "lanes": 4
+      }
+    },
+    {
+      "slot": 3,
+      "title": "Undivided bidirectional road",
+      "prompt": "A bidirectional road with opposite traffic and no physical median.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "bidirectional": true
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Divided straight with median",
+      "prompt": "A divided bidirectional straight road with a visible central median.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "median": true
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Gentle curved straight corridor",
+      "prompt": "A mostly straight multilane corridor with a gentle natural bend.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "naturalness": 0.35
+      }
+    }
+  ],
+  "freeway_mainline": [
+    {
+      "slot": 1,
+      "title": "Long mild freeway bend",
+      "prompt": "A long freeway mainline with a mild bend and three lanes.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline",
+        "lanes": 3
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Nearly straight high-speed mainline",
+      "prompt": "A nearly straight high-speed freeway mainline for cut-in scenes.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      }
+    },
+    {
+      "slot": 3,
+      "title": "Offset freeway corridor",
+      "prompt": "A freeway mainline with slight lateral offset between start and end.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Wide gentle arc",
+      "prompt": "A freeway mainline with a wide gradual arc.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Curved real-source mainline",
+      "prompt": "A larger freeway segment with pronounced curvature.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      }
+    }
+  ],
+  "freeway_ramp": [
+    {
+      "slot": 1,
+      "title": "Right-side merge ramp",
+      "prompt": "A right-side freeway merge ramp with a compact acceleration lane.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Longer merge taper",
+      "prompt": "A freeway ramp with a longer acceleration taper before merging.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      }
+    },
+    {
+      "slot": 3,
+      "title": "Complex interchange fragment",
+      "prompt": "A more complex ramp/intersection fragment for routing stress cases.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Asymmetric ramp network",
+      "prompt": "An asymmetric ramp network with multiple branch approaches.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Curved ramp corridor",
+      "prompt": "A curved ramp corridor with a long approach and exit.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      }
+    }
+  ],
+  "four_way_intersection": [
+    {
+      "slot": 1,
+      "title": "Orthogonal city crossroad",
+      "prompt": "A standard orthogonal four-way intersection with balanced approaches.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          0,
+          90,
+          180,
+          270
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.02
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Skewed four-way intersection",
+      "prompt": "A lightly skewed four-way intersection with non-right-angle approaches.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          0,
+          82,
+          178,
+          265
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.08
+      }
+    },
+    {
+      "slot": 3,
+      "title": "Offset urban crossroad",
+      "prompt": "A four-way urban intersection with all arms shifted away from perfect symmetry.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          5,
+          96,
+          185,
+          278
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.14
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Wide-main skew crossroad",
+      "prompt": "A skewed crossroad with a wider main road and compact side-road geometry.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          0,
+          76,
+          190,
+          285
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.18
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Rotated asymmetric crossroad",
+      "prompt": "A rotated asymmetric four-way intersection with an enlarged central region.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          12,
+          104,
+          198,
+          286
+        ],
+        "lanes_per_direction": 1,
+        "naturalness": 0.22
+      }
+    }
+  ],
+  "t_intersection": [
+    {
+      "slot": 1,
+      "title": "Standard T-intersection",
+      "prompt": "A standard T-intersection with a perpendicular side branch.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          180,
+          0,
+          90
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.03
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Obtuse angled T",
+      "prompt": "A T-intersection where the side branch enters at an obtuse angle.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          185,
+          5,
+          112
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.1
+      }
+    },
+    {
+      "slot": 3,
+      "title": "Acute skew T",
+      "prompt": "A skewed T-intersection with one acute branch.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          170,
+          350,
+          72
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.12
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Rotated three-way junction",
+      "prompt": "A rotated three-way junction for cross-traffic conflicts.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          95,
+          205
+        ],
+        "lanes_per_direction": 1,
+        "naturalness": 0.16
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Wide skewed T",
+      "prompt": "A wider skewed T-intersection with a large angle spread.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          15,
+          180,
+          285
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.18
+      }
+    }
+  ],
+  "curve_road": [
+    {
+      "slot": 1,
+      "title": "Left curve",
+      "prompt": "A left-bending road segment for curve-following interaction.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Right curve",
+      "prompt": "A right-bending road segment for curve-following interaction.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      }
+    },
+    {
+      "slot": 3,
+      "title": "S-curve",
+      "prompt": "An S-shaped road segment with two curvature directions.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Bidirectional curve",
+      "prompt": "A bidirectional curve with opposite-direction traffic.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Divided curve",
+      "prompt": "A divided curve with a visible central median.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      }
+    }
+  ],
+  "roundabout": [
+    {
+      "slot": 1,
+      "title": "Four-arm circular roundabout",
+      "prompt": "A circular roundabout with four approach arms.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Five-arm roundabout",
+      "prompt": "A roundabout with five approach arms for dense traffic flow.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      }
+    },
+    {
+      "slot": 3,
+      "title": "Three-arm compact roundabout",
+      "prompt": "A compact three-arm roundabout.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Offset approach roundabout",
+      "prompt": "A roundabout with unevenly spaced approach arms.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Asymmetric multi-arm roundabout",
+      "prompt": "A multi-arm roundabout with asymmetric approach bearings.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      }
+    }
+  ],
+  "y_intersection_120": [
+    {
+      "slot": 1,
+      "title": "Equal Y at 0/120/240",
+      "prompt": "A standard equal-angle Y-intersection with three 120-degree branches.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          120,
+          240
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.03
+      }
+    },
+    {
+      "slot": 2,
+      "title": "Rotated equal Y",
+      "prompt": "A rotated equal-angle Y-intersection preserving 120-degree separation.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          20,
+          140,
+          260
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.09
+      }
+    },
+    {
+      "slot": 3,
+      "title": "Wide equal Y",
+      "prompt": "A wider equal-angle Y-intersection with a large center region.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          40,
+          160,
+          280
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.12
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Compact rotated Y",
+      "prompt": "A compact equal-angle Y-intersection rotated around the center.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          60,
+          180,
+          300
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.16
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Vertical equal Y",
+      "prompt": "A vertical equal-angle Y-intersection with mild natural curvature.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          90,
+          210,
+          330
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.2
+      }
+    }
+  ],
+  "y_intersection_asymmetric": [
+    {
+      "slot": 1,
+      "title": "150/150/60 asymmetric Y",
+      "prompt": "An asymmetric Y-intersection with explicit 150,150,60 degree branch gaps.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          150,
+          300
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.04
+      }
+    },
+    {
+      "slot": 2,
+      "title": "140/160/60 asymmetric Y",
+      "prompt": "An asymmetric Y-intersection with 140,160,60 degree branch gaps.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          140,
+          300
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.08
+      }
+    },
+    {
+      "slot": 3,
+      "title": "130/160/70 asymmetric Y",
+      "prompt": "An asymmetric Y-intersection with a sharper side branch.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          130,
+          290
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.12
+      }
+    },
+    {
+      "slot": 4,
+      "title": "Oblique asymmetric Y",
+      "prompt": "An oblique asymmetric Y-intersection suitable for crossing near-miss scenes.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          10,
+          155,
+          292
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.16
+      }
+    },
+    {
+      "slot": 5,
+      "title": "Skewed merge-like Y",
+      "prompt": "A skewed merge-like Y-intersection with a shallow branch approach.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          350,
+          120,
+          285
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.2
+      }
+    }
+  ]
+}

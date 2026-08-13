@@ -1,0 +1,38 @@
+road_type: curve_road
+id_prefix: curve_road
+defaults:
+  enabled: false
+  expected_tags:
+    - curve
+ 
+items:
+  - bbox_wsen: [-0.1027553610422838, 51.61566862430316, -0.10238270950819307, 51.61602636753587]
+    expected_tags:
+      - curve
+      - urban
+      - local_road
+      - same_direction
+  - bbox_wsen: [-0.0968454583567775, 51.61314452937418, -0.09606468090727961, 51.61351311859349]
+    expected_tags:
+      - curve
+      - urban
+      - tertiary_road
+      - same_direction
+  - bbox_wsen: [-0.10122799060379829, 51.61553838508981, -0.09997398010251903, 51.61606217491488]
+    expected_tags:
+      - curve
+      - urban
+      - tertiary_road
+      - same_direction
+  - bbox_wsen: [-0.08473638310008803, 51.62952291474426, -0.08264944098940409, 51.63015892685364]
+    expected_tags:
+      - curve
+      - urban
+      - local_road
+      - same_direction
+  - bbox_wsen: [-0.03951967959263448, 51.6374907366076, -0.03802955760132765, 51.63849452294616]
+    expected_tags:
+      - curve
+      - urban
+      - arterial
+      - same_direction

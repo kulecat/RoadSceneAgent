@@ -1,0 +1,59 @@
+# Compact OSM candidates for freeway ramp / merge areas.
+# Fill only bbox_wsen and optional expected_tags. IDs are generated as
+# freeway_ramp_001, freeway_ramp_002, ...
+road_type: freeway_ramp
+id_prefix: freeway_ramp
+defaults:
+  enabled: false
+  expected_tags:
+    - freeway
+    - ramp
+    - merge
+    - same_direction
+items:
+  
+  - bbox_wsen: [-0.16450385582397867, 51.52073714523063, -0.16378630457785762, 51.5211101550391]
+    expected_tags:
+      - ramp
+      - merge
+      - highway
+      - freeway
+      - multi_lane
+      - merge_conflict
+      - same_direction
+  - bbox_wsen: [-0.16143407807773796, 51.51225305924593, -0.16032385995246481, 51.51268539693881]
+    expected_tags:
+      - ramp
+      - merge
+      - highway
+      - freeway
+      - multi_lane
+      - merge_conflict
+      - same_direction
+  - bbox_wsen: [-0.15629636342227385, 51.508897712186155, -0.15532402588713803, 51.50920654798766]
+    expected_tags:
+      - ramp
+      - merge
+      - highway
+      - freeway
+      - multi_lane
+      - merge_conflict
+      - same_direction
+  - bbox_wsen: [-0.14884653549455343, 51.497759861276876, -0.14813306141435723, 51.49805708407408]
+    expected_tags:
+      - ramp
+      - merge
+      - highway
+      - freeway
+      - multi_lane
+      - merge_conflict
+      - same_direction
+  - bbox_wsen: [-0.14596043471478917, 51.49798344710225, -0.14511473421239354, 51.49843278427459]
+    expected_tags:
+      - ramp
+      - merge
+      - highway
+      - freeway
+      - multi_lane
+      - merge_conflict
+      - same_direction

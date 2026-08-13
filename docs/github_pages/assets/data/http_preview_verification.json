@@ -1,0 +1,36 @@
+{
+  "served_root": "E:\\RoadSceneAgent\\docs\\github_pages",
+  "checks": {
+    "/": {
+      "status": 200,
+      "sample_bytes": 2048,
+      "content_type": "text/html"
+    },
+    "/assets/css/style.css": {
+      "status": 200,
+      "sample_bytes": 2048,
+      "content_type": "text/css"
+    },
+    "/assets/js/site-data.js": {
+      "status": 200,
+      "sample_bytes": 2048,
+      "content_type": "application/javascript"
+    },
+    "/assets/js/main.js": {
+      "status": 200,
+      "sample_bytes": 2048,
+      "content_type": "application/javascript"
+    },
+    "/assets/figures/framework.png": {
+      "status": 200,
+      "sample_bytes": 2048,
+      "content_type": "image/png"
+    },
+    "/assets/videos/collision/four_way_intersection.mp4": {
+      "status": 200,
+      "sample_bytes": 2048,
+      "content_type": "video/mp4"
+    }
+  },
+  "errors": []
+}

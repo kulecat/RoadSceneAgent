@@ -1,0 +1,33 @@
+.env
+configs/llm_config.json
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local scratch and rendered previews
+tmp/
+outputs/
+docs/paper/icite/rendered*/
+docs/paper/icite/*.docx
+docs/paper/icite/*.pdf
+docs/paper/icite/*.zip
+docs/paper/word_soffice/
+docs/paper/__pycache__/
+docs/paper/icite/__pycache__/
+docs/paper/figures/__pycache__/
+
+# Local/editor files
+.vscode/
+.idea/
+*.log
+*.swp
+Thumbs.db
+
+# Local credentials and generated environment files
+configs/llm_config.json
+*.secret
+*.token

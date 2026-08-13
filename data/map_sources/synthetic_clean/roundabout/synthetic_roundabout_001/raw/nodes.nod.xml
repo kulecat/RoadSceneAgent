@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="r0" x="28" y="0" type="priority" />
+  <node id="r1" x="19.799" y="19.799" type="priority" />
+  <node id="r2" x="0" y="28" type="priority" />
+  <node id="r3" x="-19.799" y="19.799" type="priority" />
+  <node id="r4" x="-28" y="0" type="priority" />
+  <node id="r5" x="-19.799" y="-19.799" type="priority" />
+  <node id="r6" x="-0" y="-28" type="priority" />
+  <node id="r7" x="19.799" y="-19.799" type="priority" />
+  <node id="west" x="-85" y="0" type="priority" />
+  <node id="east" x="85" y="0" type="priority" />
+  <node id="south" x="0" y="-85" type="priority" />
+  <node id="north" x="0" y="85" type="priority" />
+</nodes>

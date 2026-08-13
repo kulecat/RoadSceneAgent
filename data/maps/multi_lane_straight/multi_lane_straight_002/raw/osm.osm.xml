@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:08:22Z"/>
+
+  <node id="108311" lat="51.4965923" lon="-0.1429256"/>
+  <node id="49288280" lat="51.4966451" lon="-0.1434915">
+    <tag k="bus" v="yes"/>
+    <tag k="local_ref" v="G"/>
+    <tag k="name" v="Victoria Station"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="49288670" lat="51.4965656" lon="-0.1436975"/>
+  <node id="169454966" lat="51.4965421" lon="-0.1438618">
+    <tag k="check_date:wheelchair" v="2026-03-30"/>
+    <tag k="entrance" v="yes"/>
+    <tag k="entrance_marker:subway" v="yes"/>
+    <tag k="railway" v="subway_entrance"/>
+    <tag k="wheelchair" v="no"/>
+  </node>
+  <node id="1231977745" lat="51.4966378" lon="-0.1427906"/>
+  <node id="1231977769" lat="51.4966342" lon="-0.1448331">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="1231977778" lat="51.4966207" lon="-0.1444523"/>
+  <node id="1231977789" lat="51.4966318" lon="-0.1426945"/>
+  <node id="1231977850" lat="51.4964874" lon="-0.1430728"/>
+  <node id="1231977854" lat="51.4966068" lon="-0.1443169"/>
+  <node id="1231977956" lat="51.4966240" lon="-0.1447226"/>
+  <node id="1537558028" lat="51.4965217" lon="-0.1431544"/>
+  <node id="4733548047" lat="51.4966009" lon="-0.1442183"/>
+  <node id="4956890434" lat="51.4967499" lon="-0.1442220"/>
+  <node id="4956890438" lat="51.4966677" lon="-0.1431090"/>
+  <node id="5442194799" lat="51.4965746" lon="-0.1438615"/>
+  <node id="6893964286" lat="51.4966442" lon="-0.1428790">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="8416053377" lat="51.4967010" lon="-0.1442021">
+    <tag k="bus" v="yes"/>
+    <tag k="local_ref" v="JA"/>
+    <tag k="name" v="Victoria Station"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="9210528876" lat="51.4966496" lon="-0.1429211"/>
+  <node id="9597688945" lat="51.4966566" lon="-0.1429931"/>
+  <node id="11916910230" lat="51.4966323" lon="-0.1445983"/>
+  <way id="3997146">
+    <nd ref="108311"/>
+    <nd ref="49288280"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="cycleway:left" v="share_busway"/>
+    <tag k="cycleway:right" v="no"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lane_markings" v="yes"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Victoria Street"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A302"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q65969902"/>
+  </way>
+  <way id="564955925">
+    <nd ref="169454966"/>
+    <nd ref="5442194799"/>
+    <tag k="handrail" v="yes"/>
+    <tag k="highway" v="steps"/>
+    <tag k="incline" v="up"/>
+    <tag k="lit" v="yes"/>
+    <tag k="step_count" v="18"/>
+    <tag k="surface" v="paving_stones"/>
+    <tag k="tactile_paving" v="yes"/>
+  </way>
+  <way id="639064665">
+    <nd ref="49288280"/>
+    <nd ref="8416053377"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="cycleway:left" v="share_busway"/>
+    <tag k="cycleway:right" v="no"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lane_markings" v="yes"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Victoria Street"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A302"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q65969902"/>
+  </way>
+  <way id="776650109">
+    <nd ref="1231977769"/>
+    <nd ref="1231977956"/>
+    <nd ref="11916910230"/>
+    <nd ref="1231977778"/>
+    <nd ref="1231977854"/>
+    <nd ref="4733548047"/>
+    <nd ref="5442194799"/>
+    <nd ref="49288670"/>
+    <nd ref="1537558028"/>
+    <nd ref="1231977850"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Victoria Street"/>
+    <tag k="street:name" v="Victoria Street"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="827027122">
+    <nd ref="4956890434"/>
+    <nd ref="4956890438"/>
+    <nd ref="9597688945"/>
+    <nd ref="9210528876"/>
+    <nd ref="6893964286"/>
+    <nd ref="1231977745"/>
+    <nd ref="1231977789"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+
+</osm>

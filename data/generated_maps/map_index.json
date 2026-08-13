@@ -1,0 +1,1347 @@
+[
+  {
+    "map_id": "generated_bidirectional_left_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "left_curve",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated undivided bidirectional left-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_bidirectional_left_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_left_curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "left_curve",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated undivided bidirectional left-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_bidirectional_left_curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_right_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "opposite_direction",
+      "osm",
+      "right_curve",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated undivided bidirectional right-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_bidirectional_right_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_right_curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "opposite_direction",
+      "osm",
+      "right_curve",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated undivided bidirectional right-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_bidirectional_right_curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_left_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "divided",
+      "lane_keep",
+      "left_curve",
+      "median",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional left-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_divided_left_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_left_curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "divided",
+      "lane_keep",
+      "left_curve",
+      "median",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional left-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_divided_left_curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_right_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "divided",
+      "lane_keep",
+      "median",
+      "opposite_direction",
+      "osm",
+      "right_curve",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional right-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_divided_right_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_right_curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "curve",
+      "curve_road",
+      "divided",
+      "lane_keep",
+      "median",
+      "opposite_direction",
+      "osm",
+      "right_curve",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional right-curve road with 2 lane(s) in each direction.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_divided_right_curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_left_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "left_curve",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 2-lane road with a 40-degree left curve.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_left_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_left_curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "left_curve",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 2-lane road with a 40-degree left curve.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_left_curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_right_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "osm",
+      "right_curve",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 2-lane road with a 40-degree right curve.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_right_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_right_curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "osm",
+      "right_curve",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 2-lane road with a 40-degree right curve.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_right_curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_s_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "osm",
+      "s_curve",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 2-lane S-curve road with alternating left and right curvature.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_s_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_s_curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "osm",
+      "s_curve",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 2-lane S-curve road with alternating left and right curvature.",
+    "map_info_path": "data\\generated_maps\\curve_road\\generated_s_curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_four_way_intersection_001",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic four-way signalized intersection with 3 lane(s) per directed approach.",
+    "map_info_path": "data\\generated_maps\\four_way_intersection\\generated_four_way_intersection_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_four_way_intersection_002",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic four-way signalized intersection with 3 lane(s) per directed approach.",
+    "map_info_path": "data\\generated_maps\\four_way_intersection\\generated_four_way_intersection_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_four_way_intersection_003",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic four-way signalized intersection with 3 lane(s) per directed approach.",
+    "map_info_path": "data\\generated_maps\\four_way_intersection\\generated_four_way_intersection_003\\map_info.json"
+  },
+  {
+    "map_id": "generated_four_way_intersection_004",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic four-way signalized intersection with arm bearings 179.8,359.8,270.2,89.4 and 2 lane(s) per directed approach.",
+    "map_info_path": "data\\generated_maps\\four_way_intersection\\generated_four_way_intersection_004\\map_info.json"
+  },
+  {
+    "map_id": "generated_four_way_intersection_005",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "clean",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic four-way signalized intersection with arm bearings 180.2,359.3,270.5,90.5 and 1 lane(s) per directed approach.",
+    "map_info_path": "data\\generated_maps\\four_way_intersection\\generated_four_way_intersection_005\\map_info.json"
+  },
+  {
+    "map_id": "generated_freeway_mainline_001",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "freeway",
+      "freeway_mainline",
+      "lane_change",
+      "mainline",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+    "map_info_path": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_freeway_mainline_002",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "freeway",
+      "freeway_mainline",
+      "lane_change",
+      "mainline",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+    "map_info_path": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_freeway_mainline_003",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "freeway",
+      "freeway_mainline",
+      "lane_change",
+      "mainline",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+    "map_info_path": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_003\\map_info.json"
+  },
+  {
+    "map_id": "generated_freeway_mainline_004",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "freeway",
+      "freeway_mainline",
+      "lane_change",
+      "mainline",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+    "map_info_path": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_004\\map_info.json"
+  },
+  {
+    "map_id": "generated_freeway_merge_001",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "freeway",
+      "freeway_ramp",
+      "merge",
+      "osm",
+      "ramp",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic freeway merge with a three-lane mainline and one-lane on-ramp.",
+    "map_info_path": "data\\generated_maps\\freeway_ramp\\generated_freeway_merge_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_freeway_merge_002",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "freeway",
+      "freeway_ramp",
+      "merge",
+      "osm",
+      "ramp",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic freeway merge with a three-lane mainline and one-lane on-ramp.",
+    "map_info_path": "data\\generated_maps\\freeway_ramp\\generated_freeway_merge_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_straight_001",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_straight_002",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_straight_003",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_003\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_straight_004",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_004\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_straight_005",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_005\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_straight_006",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_006\\map_info.json"
+  },
+  {
+    "map_id": "generated_bidirectional_straight_007",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "bidirectional",
+      "clean",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "straight",
+      "synthetic",
+      "undivided"
+    ],
+    "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_007\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_straight_001",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "divided",
+      "median",
+      "multi_lane",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_straight_002",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "divided",
+      "median",
+      "multi_lane",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_straight_003",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "divided",
+      "median",
+      "multi_lane",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_003\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_straight_004",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "divided",
+      "median",
+      "multi_lane",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_004\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_straight_005",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "divided",
+      "median",
+      "multi_lane",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_005\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_straight_006",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "divided",
+      "median",
+      "multi_lane",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_006\\map_info.json"
+  },
+  {
+    "map_id": "generated_divided_straight_007",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "bidirectional",
+      "clean",
+      "divided",
+      "median",
+      "multi_lane",
+      "multi_lane_straight",
+      "opposite_direction",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_007\\map_info.json"
+  },
+  {
+    "map_id": "generated_multi_lane_straight_001",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 3-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_multi_lane_straight_002",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 4-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_multi_lane_straight_003",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 3-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_003\\map_info.json"
+  },
+  {
+    "map_id": "generated_multi_lane_straight_004",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 4-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_004\\map_info.json"
+  },
+  {
+    "map_id": "generated_multi_lane_straight_005",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 3-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_005\\map_info.json"
+  },
+  {
+    "map_id": "generated_multi_lane_straight_006",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 4-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_006\\map_info.json"
+  },
+  {
+    "map_id": "generated_multi_lane_straight_007",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean generated 3-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+    "map_info_path": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_007\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_001",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "intersection",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 23.2,95.9,203.0,303.8.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_002",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "intersection",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 351.4,72.5,150.9,232.6,303.0.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_003",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 23.4,136.9,258.3.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_003\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_004",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 19.8,97.8,204.2,307.7.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_004\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_005",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 347.7,72.8,153.0,234.9,301.9.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_005\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_006",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 23.4,136.8,256.8.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_006\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_007",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 19.5,94.8,203.7,307.5.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_007\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_008",
+    "road_type": "roundabout",
+    "tags": [
+      "2_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 2-lane circle roundabout with approach bearings 350.1,74.5,155.5,232.3,304.1.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_008\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_009",
+    "road_type": "roundabout",
+    "tags": [
+      "3_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 3-lane circle roundabout with approach bearings 0.0,150.0,300.0.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_009\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_010",
+    "road_type": "roundabout",
+    "tags": [
+      "6_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 6-lane circle roundabout with approach bearings 0.0,150.0,300.0.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_010\\map_info.json"
+  },
+  {
+    "map_id": "generated_roundabout_011",
+    "road_type": "roundabout",
+    "tags": [
+      "4_lane_roundabout",
+      "adjacent_lane",
+      "circle",
+      "clean",
+      "cut_in",
+      "exit",
+      "intersection",
+      "lane_change",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean generated 4-lane circle roundabout with approach bearings 0.0,150.0,300.0.",
+    "map_info_path": "data\\generated_maps\\roundabout\\generated_roundabout_011\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_001",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 178.2,-1.4,88.6 and 3 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_001\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_002",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 183.6,0.3,91.6 and 3 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_002\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_003",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 0.0,120.0,240.0 and 2 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_003\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_004",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 0.0,150.0,300.0 and 3 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_004\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_005",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 0.0,150.0,300.0 and 2 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_005\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_006",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 0.0,90.0,150.0 and 2 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_006\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_007",
+    "road_type": "t_intersection",
+    "tags": [
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 177.3,2.1,87.2 and 1 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_007\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_008",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 0.0,150.0,300.0 and 2 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_008\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_009",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 0.0,120.0,240.0 and 3 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_009\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_010",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 0.0,150.0,300.0 and 2 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_010\\map_info.json"
+  },
+  {
+    "map_id": "generated_t_intersection_011",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection",
+      "three_way"
+    ],
+    "description": "A clean generated three-way intersection with arm bearings 180.0,-0.4,111.2 and 3 lane(s) per directed arm.",
+    "map_info_path": "data\\generated_maps\\t_intersection\\generated_t_intersection_011\\map_info.json"
+  }
+]

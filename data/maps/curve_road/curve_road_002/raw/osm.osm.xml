@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T10:41:00Z"/>
+
+  <node id="25591126" lat="51.6132787" lon="-0.0959738"/>
+  <node id="25591183" lat="51.6117932" lon="-0.1012493"/>
+  <node id="25591184" lat="51.6118386" lon="-0.1011232"/>
+  <node id="25591185" lat="51.6123558" lon="-0.1001958"/>
+  <node id="25591186" lat="51.6124118" lon="-0.1000367"/>
+  <node id="25591190" lat="51.6134061" lon="-0.0965415"/>
+  <node id="448913671" lat="51.6132111" lon="-0.0958117"/>
+  <node id="613187041" lat="51.6132199" lon="-0.0972063"/>
+  <node id="613187085" lat="51.6124964" lon="-0.0997307"/>
+  <node id="7875982694" lat="51.6125874" lon="-0.0994088">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982699" lat="51.6128297" lon="-0.0985532">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982703" lat="51.6132959" lon="-0.0969454">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7875982708" lat="51.6130499" lon="-0.0978034">
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="7924086200" lat="51.6134144" lon="-0.0964412"/>
+  <node id="7924113856" lat="51.6135843" lon="-0.0961056"/>
+  <node id="7924113857" lat="51.6132282" lon="-0.0958527"/>
+  <node id="7924113858" lat="51.6132687" lon="-0.0972382"/>
+  <node id="8035349599" lat="51.6134765" lon="-0.0964683"/>
+  <node id="8035349600" lat="51.6133932" lon="-0.0963222"/>
+  <way id="25076180">
+    <nd ref="25591183"/>
+    <nd ref="25591184"/>
+    <nd ref="25591185"/>
+    <nd ref="25591186"/>
+    <nd ref="613187085"/>
+    <nd ref="7875982694"/>
+    <nd ref="7875982699"/>
+    <nd ref="7875982708"/>
+    <nd ref="613187041"/>
+    <nd ref="7875982703"/>
+    <nd ref="25591190"/>
+    <nd ref="7924086200"/>
+    <nd ref="8035349600"/>
+    <nd ref="25591126"/>
+    <nd ref="7924113857"/>
+    <nd ref="448913671"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Princes Avenue"/>
+    <tag k="sidewalk" v="both"/>
+  </way>
+  <way id="849329936">
+    <nd ref="7924113858"/>
+    <nd ref="8035349599"/>
+    <nd ref="7924113856"/>
+    <nd ref="7924113857"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

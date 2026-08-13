@@ -1,0 +1,64 @@
+# Compact OSM candidates for four-way intersections.
+# Fill only bbox_wsen and optional expected_tags. IDs are generated as
+# four_way_intersection_001, four_way_intersection_002, ...
+road_type: four_way_intersection
+id_prefix: four_way_intersection
+defaults:
+  enabled: false
+  expected_tags:
+    - intersection
+    - left_turn
+    - opposite_straight
+    - urban
+items:
+ 
+  - bbox_wsen: [-0.12539088542546706, 51.51465673467097, -0.12457611160398763, 51.51496553479922]
+    expected_tags:
+      - intersection
+      - four_way
+      - traffic_signal
+      - multi_lane
+      - urban
+      - arterial
+  - bbox_wsen: [-0.12459530279573142, 51.514160155070854, -0.12378052897425199, 51.5144689551991]
+    expected_tags:
+      - intersection
+      - traffic_signal
+      - multi_lane
+      - urban
+      - arterial
+      - left_turn
+      - right_turn
+      - straight_movement
+  - bbox_wsen: [-0.1274076453207518, 51.51665469949878, -0.12640177405768951, 51.51716377341332]
+    expected_tags:
+      - intersection
+      - four_way
+      - traffic_signal
+      - multi_lane
+      - urban
+      - arterial
+  - bbox_wsen: [-0.12101324706204067, 51.51737406965722, -0.11979007897264585, 51.51790984850975]
+    expected_tags:
+      - intersection
+      - four_way
+      - traffic_signal
+      - multi_lane
+      - urban
+      - arterial
+  - bbox_wsen: [-0.11660199554039744, 51.524126665723685, -0.11523569305168958, 51.52464566899077]
+    expected_tags:
+      - intersection
+      - four_way
+      - traffic_signal
+      - multi_lane
+      - urban
+      - arterial
+  - bbox_wsen: [-0.1146315168846135, 51.523605993626276, -0.11326521439590564, 51.52412499689336]
+    expected_tags:
+      - intersection
+      - four_way
+      - traffic_signal
+      - multi_lane
+      - urban
+      - arterial

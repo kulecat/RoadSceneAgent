@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="r0" x="27.842" y="0" type="priority" />
+  <node id="r1" x="26.894" y="7.206" type="priority" />
+  <node id="r2" x="24.112" y="13.921" type="priority" />
+  <node id="r3" x="19.688" y="19.688" type="priority" />
+  <node id="r4" x="13.921" y="24.112" type="priority" />
+  <node id="r5" x="7.206" y="26.894" type="priority" />
+  <node id="r6" x="0" y="27.842" type="priority" />
+  <node id="r7" x="-7.206" y="26.894" type="priority" />
+  <node id="r8" x="-13.921" y="24.112" type="priority" />
+  <node id="r9" x="-19.688" y="19.688" type="priority" />
+  <node id="r10" x="-24.112" y="13.921" type="priority" />
+  <node id="r11" x="-26.894" y="7.206" type="priority" />
+  <node id="r12" x="-27.842" y="0" type="priority" />
+  <node id="r13" x="-26.894" y="-7.206" type="priority" />
+  <node id="r14" x="-24.112" y="-13.921" type="priority" />
+  <node id="r15" x="-19.688" y="-19.688" type="priority" />
+  <node id="r16" x="-13.921" y="-24.112" type="priority" />
+  <node id="r17" x="-7.206" y="-26.894" type="priority" />
+  <node id="r18" x="-0" y="-27.842" type="priority" />
+  <node id="r19" x="7.206" y="-26.894" type="priority" />
+  <node id="r20" x="13.921" y="-24.112" type="priority" />
+  <node id="r21" x="19.688" y="-19.688" type="priority" />
+  <node id="r22" x="24.112" y="-13.921" type="priority" />
+  <node id="r23" x="26.894" y="-7.206" type="priority" />
+  <node id="approach_1" x="77.588" y="0" type="priority" />
+  <node id="approach_2" x="-67.193" y="38.794" type="priority" />
+  <node id="approach_3" x="38.794" y="-67.193" type="priority" />
+</nodes>

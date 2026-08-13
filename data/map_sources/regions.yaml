@@ -1,0 +1,18 @@
+# OSM collection targets for RoadSceneAgent.
+#
+# BBox order here is west, south, east, north (WSEN), matching SUMO osmGet.py.
+# Keep early regions small: one junction or a few hundred meters of road.
+regions:
+  - region_id: demo_intersection_replace_me
+    enabled: false
+    bbox_wsen: [116.3910, 39.9040, 116.3970, 39.9090]
+    target_road_type: four_way_intersection
+    expected_tags:
+      - intersection
+      - left_turn
+      - opposite_straight
+      - urban
+    description_hint: >
+      Replace this bbox with a small OSM area containing a clear four-way
+      intersection. Use sumo-gui to inspect the converted network before
+      committing it into data/maps.

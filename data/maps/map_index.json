@@ -1,0 +1,892 @@
+[
+  {
+    "map_id": "curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "curve",
+      "curve_road",
+      "left_turn",
+      "local_road",
+      "merge",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "urban"
+    ],
+    "description": "An OSM-derived curve_road road structure with tags: curve, curve_road, left_turn, local_road, merge, osm, right_turn, same_direction.",
+    "map_info_path": "data\\maps\\curve_road\\curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "curve_road_002",
+    "road_type": "curve_road",
+    "tags": [
+      "curve",
+      "curve_road",
+      "merge",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "tertiary_road",
+      "urban"
+    ],
+    "description": "An OSM-derived curve_road road structure with tags: curve, curve_road, merge, osm, right_turn, same_direction, straight, tertiary_road.",
+    "map_info_path": "data\\maps\\curve_road\\curve_road_002\\map_info.json"
+  },
+  {
+    "map_id": "curve_road_003",
+    "road_type": "curve_road",
+    "tags": [
+      "curve",
+      "curve_road",
+      "left_turn",
+      "merge",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "tertiary_road",
+      "urban"
+    ],
+    "description": "An OSM-derived curve_road road structure with tags: curve, curve_road, left_turn, merge, osm, right_turn, same_direction, straight.",
+    "map_info_path": "data\\maps\\curve_road\\curve_road_003\\map_info.json"
+  },
+  {
+    "map_id": "curve_road_004",
+    "road_type": "curve_road",
+    "tags": [
+      "curve",
+      "curve_road",
+      "left_turn",
+      "local_road",
+      "merge",
+      "osm",
+      "same_direction",
+      "straight",
+      "urban"
+    ],
+    "description": "An OSM-derived curve_road road structure with tags: curve, curve_road, left_turn, local_road, merge, osm, same_direction, straight.",
+    "map_info_path": "data\\maps\\curve_road\\curve_road_004\\map_info.json"
+  },
+  {
+    "map_id": "curve_road_005",
+    "road_type": "curve_road",
+    "tags": [
+      "arterial",
+      "curve",
+      "curve_road",
+      "left_turn",
+      "merge",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "urban"
+    ],
+    "description": "An OSM-derived curve_road road structure with tags: arterial, curve, curve_road, left_turn, merge, osm, right_turn, same_direction.",
+    "map_info_path": "data\\maps\\curve_road\\curve_road_005\\map_info.json"
+  },
+  {
+    "map_id": "synthetic_curve_road_001",
+    "road_type": "curve_road",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "curve",
+      "curve_road",
+      "lane_keep",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic two-lane curved road with a moderate bend.",
+    "map_info_path": "data\\maps\\curve_road\\synthetic_curve_road_001\\map_info.json"
+  },
+  {
+    "map_id": "four_way_intersection_001",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "arterial",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "traffic_signal",
+      "urban"
+    ],
+    "description": "An OSM-derived four_way road structure with tags: arterial, four_way, four_way_intersection, intersection, left_turn, merge, multi_lane, opposite_straight.",
+    "map_info_path": "data\\maps\\four_way_intersection\\four_way_intersection_001\\map_info.json"
+  },
+  {
+    "map_id": "four_way_intersection_002",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "arterial",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "straight_movement",
+      "traffic_signal",
+      "urban"
+    ],
+    "description": "An OSM-derived four_way road structure with tags: arterial, four_way_intersection, intersection, left_turn, merge, multi_lane, opposite_straight, osm.",
+    "map_info_path": "data\\maps\\four_way_intersection\\four_way_intersection_002\\map_info.json"
+  },
+  {
+    "map_id": "four_way_intersection_003",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "adjacent_lane",
+      "arterial",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "traffic_signal",
+      "urban"
+    ],
+    "description": "An OSM-derived four_way road structure with tags: adjacent_lane, arterial, four_way, four_way_intersection, intersection, left_turn, merge, multi_lane.",
+    "map_info_path": "data\\maps\\four_way_intersection\\four_way_intersection_003\\map_info.json"
+  },
+  {
+    "map_id": "four_way_intersection_004",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "adjacent_lane",
+      "arterial",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "traffic_signal",
+      "urban"
+    ],
+    "description": "An OSM-derived four_way road structure with tags: adjacent_lane, arterial, four_way, four_way_intersection, intersection, left_turn, merge, multi_lane.",
+    "map_info_path": "data\\maps\\four_way_intersection\\four_way_intersection_004\\map_info.json"
+  },
+  {
+    "map_id": "four_way_intersection_005",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "arterial",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "traffic_signal",
+      "urban"
+    ],
+    "description": "An OSM-derived four_way road structure with tags: arterial, four_way, four_way_intersection, intersection, left_turn, merge, multi_lane, opposite_straight.",
+    "map_info_path": "data\\maps\\four_way_intersection\\four_way_intersection_005\\map_info.json"
+  },
+  {
+    "map_id": "four_way_intersection_006",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "arterial",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "traffic_signal",
+      "urban"
+    ],
+    "description": "An OSM-derived four_way road structure with tags: arterial, four_way, four_way_intersection, intersection, left_turn, merge, multi_lane, opposite_straight.",
+    "map_info_path": "data\\maps\\four_way_intersection\\four_way_intersection_006\\map_info.json"
+  },
+  {
+    "map_id": "synthetic_four_way_intersection_001",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "four_way",
+      "four_way_intersection",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic four-way signalized intersection with two lanes on each approach.",
+    "map_info_path": "data\\maps\\four_way_intersection\\synthetic_four_way_intersection_001\\map_info.json"
+  },
+  {
+    "map_id": "freeway_mainline_001",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "dual_carriageway",
+      "expressway",
+      "freeway",
+      "freeway_mainline",
+      "high_speed",
+      "highway",
+      "highway_mainline",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_mainline road structure with tags: adjacent_lane, dual_carriageway, expressway, freeway, freeway_mainline, high_speed, highway, highway_mainline.",
+    "map_info_path": "data\\maps\\freeway_mainline\\freeway_mainline_001\\map_info.json"
+  },
+  {
+    "map_id": "freeway_mainline_002",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_mainline",
+      "highway",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_mainline road structure with tags: adjacent_lane, freeway, freeway_mainline, highway, multi_lane, osm, same_direction, straight.",
+    "map_info_path": "data\\maps\\freeway_mainline\\freeway_mainline_002\\map_info.json"
+  },
+  {
+    "map_id": "freeway_mainline_003",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_mainline",
+      "highway",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_mainline road structure with tags: adjacent_lane, freeway, freeway_mainline, highway, merge, multi_lane, osm, right_turn.",
+    "map_info_path": "data\\maps\\freeway_mainline\\freeway_mainline_003\\map_info.json"
+  },
+  {
+    "map_id": "freeway_mainline_004",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_mainline",
+      "highway",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_mainline road structure with tags: adjacent_lane, freeway, freeway_mainline, highway, left_turn, merge, multi_lane, osm.",
+    "map_info_path": "data\\maps\\freeway_mainline\\freeway_mainline_004\\map_info.json"
+  },
+  {
+    "map_id": "freeway_mainline_005",
+    "road_type": "freeway_mainline",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_mainline",
+      "highway",
+      "multi_lane",
+      "osm",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_mainline road structure with tags: adjacent_lane, freeway, freeway_mainline, highway, multi_lane, osm, same_direction, straight.",
+    "map_info_path": "data\\maps\\freeway_mainline\\freeway_mainline_005\\map_info.json"
+  },
+  {
+    "map_id": "freeway_ramp_001",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_ramp",
+      "highway",
+      "left_turn",
+      "merge",
+      "merge_conflict",
+      "multi_lane",
+      "osm",
+      "ramp",
+      "right_turn",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_ramp road structure with tags: adjacent_lane, freeway, freeway_ramp, highway, left_turn, merge, merge_conflict, multi_lane.",
+    "map_info_path": "data\\maps\\freeway_ramp\\freeway_ramp_001\\map_info.json"
+  },
+  {
+    "map_id": "freeway_ramp_002",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_ramp",
+      "highway",
+      "left_turn",
+      "merge",
+      "merge_conflict",
+      "multi_lane",
+      "osm",
+      "ramp",
+      "right_turn",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_ramp road structure with tags: adjacent_lane, freeway, freeway_ramp, highway, left_turn, merge, merge_conflict, multi_lane.",
+    "map_info_path": "data\\maps\\freeway_ramp\\freeway_ramp_002\\map_info.json"
+  },
+  {
+    "map_id": "freeway_ramp_003",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "freeway",
+      "freeway_ramp",
+      "highway",
+      "left_turn",
+      "merge",
+      "merge_conflict",
+      "multi_lane",
+      "osm",
+      "ramp",
+      "right_turn",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_ramp road structure with tags: freeway, freeway_ramp, highway, left_turn, merge, merge_conflict, multi_lane, osm.",
+    "map_info_path": "data\\maps\\freeway_ramp\\freeway_ramp_003\\map_info.json"
+  },
+  {
+    "map_id": "freeway_ramp_004",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_ramp",
+      "highway",
+      "left_turn",
+      "merge",
+      "merge_conflict",
+      "multi_lane",
+      "osm",
+      "ramp",
+      "right_turn",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_ramp road structure with tags: adjacent_lane, freeway, freeway_ramp, highway, left_turn, merge, merge_conflict, multi_lane.",
+    "map_info_path": "data\\maps\\freeway_ramp\\freeway_ramp_004\\map_info.json"
+  },
+  {
+    "map_id": "freeway_ramp_005",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "adjacent_lane",
+      "freeway",
+      "freeway_ramp",
+      "highway",
+      "merge",
+      "merge_conflict",
+      "multi_lane",
+      "osm",
+      "ramp",
+      "right_turn",
+      "same_direction",
+      "straight"
+    ],
+    "description": "An OSM-derived freeway_ramp road structure with tags: adjacent_lane, freeway, freeway_ramp, highway, merge, merge_conflict, multi_lane, osm.",
+    "map_info_path": "data\\maps\\freeway_ramp\\freeway_ramp_005\\map_info.json"
+  },
+  {
+    "map_id": "synthetic_freeway_merge_001",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "freeway",
+      "freeway_ramp",
+      "merge",
+      "osm",
+      "ramp",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic freeway merge with a three-lane mainline and one-lane on-ramp.",
+    "map_info_path": "data\\maps\\freeway_ramp\\synthetic_freeway_merge_001\\map_info.json"
+  },
+  {
+    "map_id": "intersection_001",
+    "road_type": "four_way_intersection",
+    "tags": [
+      "intersection",
+      "four_way",
+      "left_turn",
+      "opposite_straight",
+      "straight_conflict",
+      "crosswalk",
+      "urban"
+    ],
+    "description": "A compact four-way urban intersection with an unprotected west-to-north left-turn route crossing an east-to-west opposite through route near the center. Crosswalks are available on the intersection approaches.",
+    "map_info_path": "data\\maps\\intersection_001\\map_info.json"
+  },
+  {
+    "map_id": "multi_lane_straight_001",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "arterial",
+      "cut_in",
+      "lane_change",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "straight_movement",
+      "urban"
+    ],
+    "description": "An OSM-derived multi_lane_straight road structure with tags: adjacent_lane, arterial, cut_in, lane_change, left_turn, merge, multi_lane, multi_lane_straight.",
+    "map_info_path": "data\\maps\\multi_lane_straight\\multi_lane_straight_001\\map_info.json"
+  },
+  {
+    "map_id": "multi_lane_straight_002",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "arterial",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "straight_movement",
+      "urban"
+    ],
+    "description": "An OSM-derived multi_lane_straight road structure with tags: adjacent_lane, arterial, cut_in, lane_change, multi_lane, multi_lane_straight, osm, same_direction.",
+    "map_info_path": "data\\maps\\multi_lane_straight\\multi_lane_straight_002\\map_info.json"
+  },
+  {
+    "map_id": "multi_lane_straight_003",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "arterial",
+      "cut_in",
+      "lane_change",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "straight_movement",
+      "urban"
+    ],
+    "description": "An OSM-derived multi_lane_straight road structure with tags: arterial, cut_in, lane_change, left_turn, merge, multi_lane, multi_lane_straight, osm.",
+    "map_info_path": "data\\maps\\multi_lane_straight\\multi_lane_straight_003\\map_info.json"
+  },
+  {
+    "map_id": "multi_lane_straight_004",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "arterial",
+      "cut_in",
+      "lane_change",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "straight_movement",
+      "urban"
+    ],
+    "description": "An OSM-derived multi_lane_straight road structure with tags: arterial, cut_in, lane_change, left_turn, merge, multi_lane, multi_lane_straight, osm.",
+    "map_info_path": "data\\maps\\multi_lane_straight\\multi_lane_straight_004\\map_info.json"
+  },
+  {
+    "map_id": "multi_lane_straight_005",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "arterial",
+      "cut_in",
+      "lane_change",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "right_turn",
+      "same_direction",
+      "straight",
+      "straight_movement",
+      "urban"
+    ],
+    "description": "An OSM-derived multi_lane_straight road structure with tags: arterial, cut_in, lane_change, left_turn, merge, multi_lane, multi_lane_straight, osm.",
+    "map_info_path": "data\\maps\\multi_lane_straight\\multi_lane_straight_005\\map_info.json"
+  },
+  {
+    "map_id": "synthetic_multi_lane_straight_001",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "cut_in",
+      "lane_change",
+      "multi_lane",
+      "multi_lane_straight",
+      "osm",
+      "same_direction",
+      "straight",
+      "synthetic"
+    ],
+    "description": "A clean synthetic three-lane straight road for lane change and cut-in scenarios.",
+    "map_info_path": "data\\maps\\multi_lane_straight\\synthetic_multi_lane_straight_001\\map_info.json"
+  },
+  {
+    "map_id": "ramp_001",
+    "road_type": "freeway_ramp",
+    "tags": [
+      "freeway",
+      "ramp",
+      "merge",
+      "same_direction",
+      "lane_merge"
+    ],
+    "description": "A freeway mainline with a curved on-ramp merging from the lower side into the right lane. The layout supports same-direction merge conflict scenarios near the taper.",
+    "map_info_path": "data\\maps\\ramp_001\\map_info.json"
+  },
+  {
+    "map_id": "roundabout_001",
+    "road_type": "roundabout",
+    "tags": [
+      "adjacent_lane",
+      "highway",
+      "intersection",
+      "left_turn",
+      "merge",
+      "multi_lane",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "straight_movement"
+    ],
+    "description": "An OSM-derived roundabout road structure with tags: adjacent_lane, highway, intersection, left_turn, merge, multi_lane, osm, right_turn.",
+    "map_info_path": "data\\maps\\roundabout\\roundabout_001\\map_info.json"
+  },
+  {
+    "map_id": "roundabout_002",
+    "road_type": "roundabout",
+    "tags": [
+      "adjacent_lane",
+      "highway",
+      "intersection",
+      "left_turn",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "straight_movement"
+    ],
+    "description": "An OSM-derived roundabout road structure with tags: adjacent_lane, highway, intersection, left_turn, merge, osm, right_turn, roundabout.",
+    "map_info_path": "data\\maps\\roundabout\\roundabout_002\\map_info.json"
+  },
+  {
+    "map_id": "roundabout_003",
+    "road_type": "roundabout",
+    "tags": [
+      "adjacent_lane",
+      "highway",
+      "intersection",
+      "left_turn",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "straight",
+      "straight_movement"
+    ],
+    "description": "An OSM-derived roundabout road structure with tags: adjacent_lane, highway, intersection, left_turn, merge, osm, right_turn, roundabout.",
+    "map_info_path": "data\\maps\\roundabout\\roundabout_003\\map_info.json"
+  },
+  {
+    "map_id": "roundabout_004",
+    "road_type": "roundabout",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "single_lane",
+      "straight",
+      "straight_movement",
+      "urban"
+    ],
+    "description": "An OSM-derived roundabout road structure with tags: intersection, left_turn, local_road, merge, osm, right_turn, roundabout, same_direction.",
+    "map_info_path": "data\\maps\\roundabout\\roundabout_004\\map_info.json"
+  },
+  {
+    "map_id": "roundabout_005",
+    "road_type": "roundabout",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "low_speed",
+      "merge",
+      "one_way_circulation",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "single_lane",
+      "straight",
+      "urban"
+    ],
+    "description": "An OSM-derived roundabout road structure with tags: intersection, left_turn, local_road, low_speed, merge, one_way_circulation, osm, right_turn.",
+    "map_info_path": "data\\maps\\roundabout\\roundabout_005\\map_info.json"
+  },
+  {
+    "map_id": "roundabout_006",
+    "road_type": "roundabout",
+    "tags": [
+      "adjacent_lane",
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "same_direction",
+      "single_lane",
+      "straight",
+      "urban"
+    ],
+    "description": "An OSM-derived roundabout road structure with tags: adjacent_lane, intersection, left_turn, local_road, merge, osm, right_turn, roundabout.",
+    "map_info_path": "data\\maps\\roundabout\\roundabout_006\\map_info.json"
+  },
+  {
+    "map_id": "roundabout_007",
+    "road_type": "roundabout",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "straight",
+      "urban"
+    ],
+    "description": "An OSM-derived roundabout road structure with tags: intersection, left_turn, local_road, merge, osm, right_turn, roundabout, straight.",
+    "map_info_path": "data\\maps\\roundabout\\roundabout_007\\map_info.json"
+  },
+  {
+    "map_id": "synthetic_roundabout_001",
+    "road_type": "roundabout",
+    "tags": [
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "osm",
+      "right_turn",
+      "roundabout",
+      "straight",
+      "synthetic",
+      "yield"
+    ],
+    "description": "A clean synthetic single-lane roundabout with four approaches.",
+    "map_info_path": "data\\maps\\roundabout\\synthetic_roundabout_001\\map_info.json"
+  },
+  {
+    "map_id": "straight_001",
+    "road_type": "multi_lane_straight",
+    "tags": [
+      "straight",
+      "multi_lane",
+      "adjacent_lane",
+      "lane_change",
+      "cut_in",
+      "urban"
+    ],
+    "description": "A two-lane same-direction straight urban road segment suitable for lane-change and cut-in interactions. The adjacent lanes run eastbound with enough longitudinal distance for speed and gap manipulation.",
+    "map_info_path": "data\\maps\\straight_001\\map_info.json"
+  },
+  {
+    "map_id": "synthetic_t_intersection_001",
+    "road_type": "t_intersection",
+    "tags": [
+      "adjacent_lane",
+      "clean",
+      "intersection",
+      "left_turn",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "synthetic",
+      "t_intersection"
+    ],
+    "description": "A clean synthetic T-intersection with a two-lane main road and one side approach.",
+    "map_info_path": "data\\maps\\t_intersection\\synthetic_t_intersection_001\\map_info.json"
+  },
+  {
+    "map_id": "t_intersection_001",
+    "road_type": "t_intersection",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "t_intersection",
+      "urban"
+    ],
+    "description": "An OSM-derived t_intersection road structure with tags: intersection, left_turn, local_road, merge, opposite_straight, osm, right_turn, straight.",
+    "map_info_path": "data\\maps\\t_intersection\\t_intersection_001\\map_info.json"
+  },
+  {
+    "map_id": "t_intersection_002",
+    "road_type": "t_intersection",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "t_intersection",
+      "urban"
+    ],
+    "description": "An OSM-derived t_intersection road structure with tags: intersection, left_turn, local_road, merge, opposite_straight, osm, right_turn, straight.",
+    "map_info_path": "data\\maps\\t_intersection\\t_intersection_002\\map_info.json"
+  },
+  {
+    "map_id": "t_intersection_003",
+    "road_type": "t_intersection",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "t_intersection",
+      "urban"
+    ],
+    "description": "An OSM-derived t_intersection road structure with tags: intersection, left_turn, local_road, merge, opposite_straight, osm, right_turn, straight.",
+    "map_info_path": "data\\maps\\t_intersection\\t_intersection_003\\map_info.json"
+  },
+  {
+    "map_id": "t_intersection_004",
+    "road_type": "t_intersection",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "t_intersection",
+      "urban"
+    ],
+    "description": "An OSM-derived t_intersection road structure with tags: intersection, left_turn, local_road, merge, opposite_straight, osm, right_turn, straight.",
+    "map_info_path": "data\\maps\\t_intersection\\t_intersection_004\\map_info.json"
+  },
+  {
+    "map_id": "t_intersection_005",
+    "road_type": "t_intersection",
+    "tags": [
+      "intersection",
+      "left_turn",
+      "local_road",
+      "merge",
+      "opposite_straight",
+      "osm",
+      "right_turn",
+      "straight",
+      "t_intersection",
+      "urban"
+    ],
+    "description": "An OSM-derived t_intersection road structure with tags: intersection, left_turn, local_road, merge, opposite_straight, osm, right_turn, straight.",
+    "map_info_path": "data\\maps\\t_intersection\\t_intersection_005\\map_info.json"
+  }
+]

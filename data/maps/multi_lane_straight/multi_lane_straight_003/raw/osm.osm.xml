@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:11:30Z"/>
+
+  <node id="108287" lat="51.5021822" lon="-0.1419397">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+  </node>
+  <node id="33493019" lat="51.5016963" lon="-0.1436927"/>
+  <node id="33493020" lat="51.5019276" lon="-0.1448963"/>
+  <node id="33493021" lat="51.5021201" lon="-0.1457087"/>
+  <node id="78594239" lat="51.5025940" lon="-0.1492341"/>
+  <node id="78594243" lat="51.5023317" lon="-0.1419121"/>
+  <node id="260278460" lat="51.5026625" lon="-0.1488825"/>
+  <node id="260278463" lat="51.5026289" lon="-0.1481779"/>
+  <node id="260278467" lat="51.5024301" lon="-0.1425662"/>
+  <node id="812264825" lat="51.5024689" lon="-0.1437871"/>
+  <node id="1130845644" lat="51.5023269" lon="-0.1422007"/>
+  <node id="1130845645" lat="51.5025798" lon="-0.1488420"/>
+  <node id="1489231681" lat="51.5018999" lon="-0.1447084"/>
+  <node id="1489231688" lat="51.5017957" lon="-0.1439497"/>
+  <node id="1489231699" lat="51.5020605" lon="-0.1454168"/>
+  <node id="1489231701" lat="51.5019947" lon="-0.1451461"/>
+  <node id="1489231730" lat="51.5018586" lon="-0.1443004"/>
+  <node id="1489231732" lat="51.5021456" lon="-0.1460909"/>
+  <node id="1489231758" lat="51.5017604" lon="-0.1438214"/>
+  <node id="1489231759" lat="51.5014362" lon="-0.1434280"/>
+  <node id="1489231768" lat="51.5021350" lon="-0.1463661"/>
+  <node id="1489231790" lat="51.5020759" lon="-0.1466002"/>
+  <node id="1607421000" lat="51.5024631" lon="-0.1489109"/>
+  <node id="2921613883" lat="51.5021073" lon="-0.1419459"/>
+  <node id="2921635494" lat="51.5024213" lon="-0.1421219"/>
+  <node id="4487890200" lat="51.5021776" lon="-0.1418422">
+    <tag k="crossing" v="no"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="pedestrian_crossing"/>
+    <tag k="traffic_signals:direction" v="backward"/>
+  </node>
+  <node id="4969430022" lat="51.5026548" lon="-0.1488418"/>
+  <node id="6366384685" lat="51.5021869" lon="-0.1420720">
+    <tag k="crossing" v="no"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="pedestrian_crossing"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="12071526820" lat="51.5022322" lon="-0.1428317"/>
+  <node id="12254000724" lat="51.5023534" lon="-0.1482709"/>
+  <node id="13721039049" lat="51.5023176" lon="-0.1471889"/>
+  <node id="13721039050" lat="51.5022734" lon="-0.1460022"/>
+  <node id="13721039051" lat="51.5022206" lon="-0.1439838"/>
+  <node id="13721039052" lat="51.5021505" lon="-0.1426428"/>
+  <node id="13721039053" lat="51.5021312" lon="-0.1421673"/>
+  <node id="13721039054" lat="51.5021187" lon="-0.1420340"/>
+  <node id="13728056332" lat="51.5024420" lon="-0.1429406"/>
+  <way id="5022026">
+    <nd ref="1489231759"/>
+    <nd ref="33493019"/>
+    <nd ref="1489231758"/>
+    <nd ref="1489231688"/>
+    <nd ref="1489231730"/>
+    <nd ref="1489231681"/>
+    <nd ref="33493020"/>
+    <nd ref="1489231701"/>
+    <nd ref="1489231699"/>
+    <nd ref="33493021"/>
+    <nd ref="1489231732"/>
+    <nd ref="1489231768"/>
+    <nd ref="1489231790"/>
+    <tag k="access" v="private"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="48049630">
+    <nd ref="1607421000"/>
+    <nd ref="12071526820"/>
+    <nd ref="6366384685"/>
+    <nd ref="108287"/>
+    <nd ref="4487890200"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="cycleway:left:oneway" v="no"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="Constitution Hill"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q2689806"/>
+  </way>
+  <way id="71799580">
+    <nd ref="260278460"/>
+    <nd ref="4969430022"/>
+    <nd ref="260278463"/>
+    <nd ref="812264825"/>
+    <nd ref="13728056332"/>
+    <nd ref="260278467"/>
+    <nd ref="2921635494"/>
+    <nd ref="78594243"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="no"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="451984384">
+    <nd ref="1130845644"/>
+    <nd ref="1130845645"/>
+    <nd ref="78594239"/>
+    <tag k="cycleway:surface" v="asphalt"/>
+    <tag k="cycleway:width" v="5.2"/>
+    <tag k="est_width" v="6"/>
+    <tag k="foot" v="yes"/>
+    <tag k="footway:surface" v="asphalt"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="historic:highway" v="bridleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Constitution Hill"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="yes"/>
+    <tag k="source:cycleway:width" v="ARCore"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="width" v="5"/>
+  </way>
+  <way id="1498235164">
+    <nd ref="12254000724"/>
+    <nd ref="13721039049"/>
+    <nd ref="13721039050"/>
+    <nd ref="13721039051"/>
+    <nd ref="13721039052"/>
+    <nd ref="13721039053"/>
+    <nd ref="13721039054"/>
+    <nd ref="2921613883"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

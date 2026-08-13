@@ -1,0 +1,17 @@
+road_type: t_intersection
+id_prefix: t_intersection
+defaults:
+  enabled: false
+  expected_tags:
+    - intersection
+    - left_turn
+    - right_turn
+    - opposite_straight
+items:
+  - bbox_wsen: [-0.31160461812864654, 52.182740952335834, -0.3110598097514906, 52.18304108774957]
+    expected_tags:
+      - intersection
+      - t_intersection
+      - urban
+      - local_road
+  

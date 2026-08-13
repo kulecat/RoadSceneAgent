@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:44:11Z"/>
+
+  <node id="240018754" lat="52.0395133" lon="-0.1367426"/>
+  <node id="240018759" lat="52.0390967" lon="-0.1354436"/>
+  <node id="240018761" lat="52.0383298" lon="-0.1335768"/>
+  <node id="240018763" lat="52.0377313" lon="-0.1321990">
+    <tag k="created_by" v="JOSM"/>
+  </node>
+  <node id="240018771" lat="52.0372726" lon="-0.1311211"/>
+  <node id="240018775" lat="52.0367432" lon="-0.1298207"/>
+  <node id="240018777" lat="52.0357942" lon="-0.1269500"/>
+  <node id="240018780" lat="52.0355142" lon="-0.1262358"/>
+  <node id="240018782" lat="52.0354085" lon="-0.1260203"/>
+  <node id="240018786" lat="52.0349819" lon="-0.1251367"/>
+  <node id="240018789" lat="52.0348522" lon="-0.1248087"/>
+  <node id="275942762" lat="52.0401556" lon="-0.1391990"/>
+  <node id="275942788" lat="52.0376253" lon="-0.1295064"/>
+  <node id="275942793" lat="52.0377528" lon="-0.1297633"/>
+  <node id="275942798" lat="52.0365159" lon="-0.1291215"/>
+  <node id="883484016" lat="52.0349328" lon="-0.1250265"/>
+  <node id="883484026" lat="52.0356159" lon="-0.1264462"/>
+  <node id="883484027" lat="52.0352982" lon="-0.1257912"/>
+  <node id="1432171516" lat="52.0376793" lon="-0.1295044"/>
+  <node id="1432171532" lat="52.0374100" lon="-0.1308737"/>
+  <node id="1520117579" lat="52.0399129" lon="-0.1383010"/>
+  <node id="1520117630" lat="52.0393691" lon="-0.1362771"/>
+  <node id="1520117789" lat="52.0364900" lon="-0.1290371"/>
+  <node id="1520118281" lat="52.0387959" lon="-0.1346580"/>
+  <node id="12163498954" lat="52.0361490" lon="-0.1279937"/>
+  <node id="13527646048" lat="52.0373254" lon="-0.1310581"/>
+  <node id="13527646049" lat="52.0373498" lon="-0.1310138"/>
+  <node id="13527646050" lat="52.0373807" lon="-0.1309562"/>
+  <node id="13527646051" lat="52.0377519" lon="-0.1296117"/>
+  <node id="13527646052" lat="52.0377598" lon="-0.1296660"/>
+  <node id="13527646053" lat="52.0377598" lon="-0.1297157"/>
+  <node id="13527646054" lat="52.0377354" lon="-0.1295728"/>
+  <node id="13527646055" lat="52.0377099" lon="-0.1295326"/>
+  <way id="25328236">
+    <nd ref="275942762"/>
+    <nd ref="1520117579"/>
+    <nd ref="240018754"/>
+    <nd ref="1520117630"/>
+    <nd ref="240018759"/>
+    <nd ref="1520118281"/>
+    <nd ref="240018761"/>
+    <nd ref="240018763"/>
+    <nd ref="240018771"/>
+    <nd ref="240018775"/>
+    <nd ref="275942798"/>
+    <nd ref="1520117789"/>
+    <nd ref="12163498954"/>
+    <nd ref="240018777"/>
+    <nd ref="883484026"/>
+    <nd ref="240018780"/>
+    <nd ref="240018782"/>
+    <nd ref="883484027"/>
+    <nd ref="240018786"/>
+    <nd ref="883484016"/>
+    <nd ref="240018789"/>
+    <tag k="highway" v="tertiary"/>
+    <tag k="highway_authority_ref" v="C8"/>
+    <tag k="maxspeed" v="40 mph"/>
+    <tag k="source:official_ref" v="Official gazetteer of Hertfordshire roads"/>
+  </way>
+  <way id="74804132">
+    <nd ref="275942788"/>
+    <nd ref="1432171516"/>
+    <nd ref="13527646055"/>
+    <nd ref="13527646054"/>
+    <nd ref="13527646051"/>
+    <nd ref="13527646052"/>
+    <nd ref="13527646053"/>
+    <nd ref="275942793"/>
+    <nd ref="1432171532"/>
+    <nd ref="13527646050"/>
+    <nd ref="13527646049"/>
+    <nd ref="13527646048"/>
+    <nd ref="240018771"/>
+    <tag k="highway" v="residential"/>
+    <tag k="name" v="Village Way"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Park Homes"/>
+    <tag k="source:name" v="dictaphone"/>
+  </way>
+
+</osm>

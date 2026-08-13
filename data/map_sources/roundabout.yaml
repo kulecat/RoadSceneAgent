@@ -1,0 +1,17 @@
+road_type: roundabout
+id_prefix: roundabout
+defaults:
+  enabled: false
+  expected_tags:
+    - intersection
+    - left_turn
+    - right_turn
+    - roundabout
+    - merge
+items:
+  - bbox_wsen: [-0.31319869592188804, 52.18534096230115, -0.3125580388959382, 52.185860617158575]
+    expected_tags:
+      - intersection
+      - roundabout
+      - urban
+      - local_road

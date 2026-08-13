@@ -1,0 +1,146 @@
+{
+  "map_id": "intersection_001",
+  "source": {
+    "type": "manual",
+    "region": "synthetic_mvp",
+    "osm_bbox": null
+  },
+  "files": {
+    "bev_image": "data/maps/intersection_001/bev.png",
+    "map_info": "data/maps/intersection_001/map_info.json",
+    "sumo_net": null,
+    "sumo_node": null,
+    "sumo_edge": null
+  },
+  "coordinate_system": "bev_pixel",
+  "scale": 0.1,
+  "road_type": "four_way_intersection",
+  "description": "A compact four-way urban intersection with an unprotected west-to-north left-turn route crossing an east-to-west opposite through route near the center. Crosswalks are available on the intersection approaches.",
+  "tags": [
+    "intersection",
+    "four_way",
+    "left_turn",
+    "opposite_straight",
+    "straight_conflict",
+    "crosswalk",
+    "urban"
+  ],
+  "topology": {
+    "intersection_type": "four_way",
+    "has_crosswalk": true,
+    "has_left_turn_lane": true,
+    "has_opposite_straight_lane": true,
+    "has_adjacent_lane": false,
+    "has_merge_area": false,
+    "has_ramp": false
+  },
+  "retrieval_features": {
+    "supported_scenario_types": [
+      "left_turn_conflict",
+      "pedestrian_crossing"
+    ],
+    "available_maneuvers": [
+      "left_turn",
+      "straight",
+      "right_turn",
+      "crossing"
+    ],
+    "conflict_patterns": [
+      "left_turn_vs_opposite_straight",
+      "vehicle_vs_pedestrian_crosswalk"
+    ],
+    "min_lane_length_m": 18.0,
+    "max_curve_complexity": "medium"
+  },
+  "lanes": [
+    {
+      "lane_id": "lane_west_left_in",
+      "lane_type": "left_turn",
+      "centerline": [[10, 110], [60, 110], [95, 100]],
+      "boundary_left": [[10, 116], [60, 116], [98, 106]],
+      "boundary_right": [[10, 104], [60, 104], [92, 94]],
+      "successors": ["lane_north_out"],
+      "predecessors": [],
+      "tags": ["left_turn", "entry"]
+    },
+    {
+      "lane_id": "lane_north_out",
+      "lane_type": "exit",
+      "centerline": [[95, 100], [100, 70], [105, 20]],
+      "boundary_left": [[101, 102], [106, 71], [111, 20]],
+      "boundary_right": [[89, 98], [94, 69], [99, 20]],
+      "successors": [],
+      "predecessors": ["lane_west_left_in"],
+      "tags": ["left_turn", "exit"]
+    },
+    {
+      "lane_id": "lane_east_straight_in",
+      "lane_type": "straight",
+      "centerline": [[190, 95], [140, 95], [95, 100]],
+      "boundary_left": [[190, 89], [140, 89], [92, 94]],
+      "boundary_right": [[190, 101], [140, 101], [98, 106]],
+      "successors": ["lane_west_out"],
+      "predecessors": [],
+      "tags": ["straight", "opposite_straight", "entry"]
+    },
+    {
+      "lane_id": "lane_west_out",
+      "lane_type": "exit",
+      "centerline": [[95, 100], [60, 105], [10, 105]],
+      "boundary_left": [[98, 106], [60, 111], [10, 111]],
+      "boundary_right": [[92, 94], [60, 99], [10, 99]],
+      "successors": [],
+      "predecessors": ["lane_east_straight_in"],
+      "tags": ["straight", "opposite_straight", "exit"]
+    },
+    {
+      "lane_id": "crosswalk_south",
+      "lane_type": "crosswalk",
+      "centerline": [[82, 126], [118, 126]],
+      "boundary_left": [[82, 121], [118, 121]],
+      "boundary_right": [[82, 131], [118, 131]],
+      "successors": [],
+      "predecessors": [],
+      "tags": ["crosswalk", "pedestrian"]
+    }
+  ],
+  "lane_graph": {
+    "nodes": [
+      "lane_west_left_in",
+      "lane_north_out",
+      "lane_east_straight_in",
+      "lane_west_out",
+      "crosswalk_south"
+    ],
+    "edges": [
+      ["lane_west_left_in", "lane_north_out"],
+      ["lane_east_straight_in", "lane_west_out"]
+    ]
+  },
+  "route_templates": [
+    {
+      "name": "ego_left_turn",
+      "maneuver": "left_turn",
+      "lane_sequence": ["lane_west_left_in", "lane_north_out"],
+      "actor_role": "ego",
+      "relation": null,
+      "tags": ["unprotected_left_turn"]
+    },
+    {
+      "name": "npc_opposite_straight",
+      "maneuver": "straight",
+      "lane_sequence": ["lane_east_straight_in", "lane_west_out"],
+      "actor_role": "npc",
+      "relation": "opposite_direction",
+      "tags": ["opposite_straight_fast_approach"]
+    },
+    {
+      "name": "pedestrian_crossing_south",
+      "maneuver": "crossing",
+      "lane_sequence": ["crosswalk_south"],
+      "actor_role": "pedestrian",
+      "relation": null,
+      "tags": ["crosswalk"]
+    }
+  ]
+}

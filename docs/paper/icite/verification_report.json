@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "docx": "E:\\RoadSceneAgent\\docs\\paper\\icite\\RoadSceneAgent_ICITE_2026_initial_draft.docx",
+  "pdf": "E:\\RoadSceneAgent\\docs\\paper\\icite\\rendered\\RoadSceneAgent_ICITE_2026_initial_draft.pdf",
+  "page_count": 8,
+  "page_range_requirement": [
+    6,
+    10
+  ],
+  "page_count_passed": true,
+  "word_count_word_com": 2576,
+  "docx_structure": {
+    "paragraphs": 79,
+    "tables": 4,
+    "inline_drawings": 2,
+    "sections": 1
+  },
+  "page_nonempty": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "required_evidence_occurrences": {
+    "29/29": 4,
+    "182/182": 1,
+    "13/13": 1,
+    "21/21": 1,
+    "54/71": 2,
+    "76.06%": 2,
+    "RESULT PENDING": 3,
+    "collision=false": 1
+  },
+  "traffic_control_placeholders": {
+    "red_light_running": true,
+    "permissive_left_turn": true,
+    "protected_left_negative_control": true,
+    "pending_marker_count": 3,
+    "excluded_from_claims_statement": true
+  },
+  "prohibited_content_present": {
+    "human-like realism claim": false,
+    "high-fidelity closed-loop validation claim": false,
+    "all conditions 100 percent claim": false,
+    "authors background form": false,
+    "template sample abstract": false
+  },
+  "reference_numbering": {
+    "expected": "[1]-[7]",
+    "bibliography_entries": 7,
+    "unexpected_8": 0
+  },
+  "figure_verification": {
+    "showcase_source_sha256": "57e9de6cb5f49eb1fdb21b81f4b0c41f47e9f724262fcaf18e2b5837928f90a5",
+    "showcase_embedded_exactly": true,
+    "embedded_media_sha256": {
+      "word/media/image1.emf": "68e4d497b0f362c107cf42f1073909d2c705219349ae6b52013eabd352e9d17d",
+      "word/media/image2.wmf": "0c309f7c780de665c410615c6a0e427a092c59112dfd7e96f2b8bdd8047e67ab",
+      "word/media/image3.png": "81b644947f8e0c2169002d13f64ce5ae5050d68946b59eb91d9090033aa616c1",
+      "word/media/image4.png": "57e9de6cb5f49eb1fdb21b81f4b0c41f47e9f724262fcaf18e2b5837928f90a5"
+    }
+  },
+  "source_files": {
+    "template": "D:\\roadscnenagent\\IOS-TEMPLATE.docx",
+    "template_sha256": "56bab16bd00f122653188a0d9aa0b4934eac8200982ab48e4551cf34a2a57080",
+    "template_size": 26475,
+    "showcase": "E:\\RoadSceneAgent\\outputs\\paper_showcase\\four_way_near_miss_v3\\showcase_figure_300dpi.png"
+  },
+  "visual_review": {
+    "pages_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "table_split_detected": false,
+    "figure_clipping_detected": false,
+    "text_overlap_detected": false,
+    "blank_page_detected": false,
+    "notes": "All eight rendered pages inspected at 1.7x raster scale after the final equation and pagination update."
+  }
+}

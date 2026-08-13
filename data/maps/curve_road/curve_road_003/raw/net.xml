@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-30T18:42:15.050332+08:00 by Eclipse SUMO netconvert 1.27.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="data\map_sources\curve_road\curve_road_003\raw\osm.osm.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\map_sources\curve_road\curve_road_003\raw\net.xml"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <processing>
+        <geometry.remove value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.discard-simple value="true"/>
+        <tls.join value="true"/>
+        <tls.guess-signals value="true"/>
+    </tls_building>
+
+    <ramp_guessing>
+        <ramps.guess value="true"/>
+    </ramp_guessing>
+
+    <junctions>
+        <junctions.join value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="-700684.54,-5722258.86" convBoundary="0.00,0.00,81.44,75.46" origBoundary="-0.101163,51.615502,-0.100031,51.616209" projParameter="+proj=utm +zone=30 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <type id="highway.residential" priority="3" numLanes="1" speed="13.89" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" oneway="0"/>
+
+    <edge id=":25696938_0" function="internal">
+        <lane id=":25696938_0_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="3.65" length="4.67" shape="1.60,75.56 0.73,76.71 -0.10,77.06 -0.87,76.61 -1.60,75.36"/>
+    </edge>
+    <edge id=":8130254033_0" function="internal">
+        <lane id=":8130254033_0_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="3.65" length="4.67" shape="79.87,-0.31 80.89,-1.33 81.75,-1.57 82.46,-1.02 83.01,0.31"/>
+    </edge>
+
+    <edge id="-4278916" from="8130254033" to="25696938" priority="3" type="highway.residential" shape="81.44,0.00 78.93,12.74 77.93,15.44 75.60,18.02 72.19,19.51 37.66,23.74 14.92,28.68 6.96,34.53 3.39,40.26 2.03,46.28 1.24,54.76 0.00,75.46">
+        <lane id="-4278916_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="13.89" length="132.96" shape="83.01,0.31 80.47,13.18 79.32,16.28 76.56,19.35 72.62,21.07 37.93,25.32 15.59,30.17 8.16,35.64 4.89,40.88 3.61,46.53 2.84,54.88 1.60,75.56"/>
+    </edge>
+    <edge id="4278916" from="25696938" to="8130254033" priority="3" type="highway.residential" shape="0.00,75.46 1.24,54.76 2.03,46.28 3.39,40.26 6.96,34.53 14.92,28.68 37.66,23.74 72.19,19.51 75.60,18.02 77.93,15.44 78.93,12.74 81.44,0.00">
+        <lane id="4278916_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="13.89" length="133.39" shape="-1.60,75.36 -0.36,54.64 0.45,46.03 1.89,39.64 5.76,33.42 14.25,27.19 37.39,22.16 71.76,17.95 74.64,16.69 76.54,14.60 77.39,12.30 79.87,-0.31"/>
+    </edge>
+
+    <junction id="25696938" type="priority" x="0.00" y="75.46" incLanes="-4278916_0" intLanes=":25696938_0_0" shape="0.00,75.46 3.19,75.65 0.00,75.46">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="8130254033" type="priority" x="81.44" y="0.00" incLanes="4278916_0" intLanes=":8130254033_0_0" shape="81.44,0.00 78.30,-0.62 81.44,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+
+    <connection from="-4278916" to="4278916" fromLane="0" toLane="0" via=":25696938_0_0" dir="t" state="M"/>
+    <connection from="4278916" to="-4278916" fromLane="0" toLane="0" via=":8130254033_0_0" dir="t" state="M"/>
+
+    <connection from=":25696938_0" to="4278916" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":8130254033_0" to="-4278916" fromLane="0" toLane="0" dir="t" state="M"/>
+
+</net>

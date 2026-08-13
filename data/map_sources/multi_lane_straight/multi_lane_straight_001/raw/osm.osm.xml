@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:08:22Z"/>
+
+  <node id="108289" lat="51.4994913" lon="-0.1427649">
+    <tag k="bus" v="yes"/>
+    <tag k="name" v="Buckingham Palace"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="108290" lat="51.4991555" lon="-0.1431749"/>
+  <node id="25524224" lat="51.4997407" lon="-0.1420949"/>
+  <node id="983839041" lat="51.4994006" lon="-0.1429437"/>
+  <node id="983839073" lat="51.4983150" lon="-0.1467821">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="983839075" lat="51.4993135" lon="-0.1446729"/>
+  <node id="983839077" lat="51.4992088" lon="-0.1441786"/>
+  <node id="983839078" lat="51.4991983" lon="-0.1440048"/>
+  <node id="983839080" lat="51.4992151" lon="-0.1438708"/>
+  <node id="983839082" lat="51.4993228" lon="-0.1436734"/>
+  <node id="983839084" lat="51.4996069" lon="-0.1434372"/>
+  <node id="983839086" lat="51.4994566" lon="-0.1430584">
+    <tag k="access" v="private"/>
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="1016037831" lat="51.4982315" lon="-0.1468727"/>
+  <node id="1161207515" lat="51.4991662" lon="-0.1450046"/>
+  <node id="2527750334" lat="51.5001758" lon="-0.1409912"/>
+  <node id="2527750340" lat="51.5001612" lon="-0.1410444">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="yes"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="2527750343" lat="51.5001180" lon="-0.1411710">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="5393917732" lat="51.5001068" lon="-0.1411961"/>
+  <node id="5393917733" lat="51.5000089" lon="-0.1414364"/>
+  <node id="5998966285" lat="51.4996645" lon="-0.1422867">
+    <tag k="bus" v="yes"/>
+    <tag k="name" v="Buckingham Palace"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="6226835484" lat="51.4995973" lon="-0.1435566"/>
+  <node id="6226836085" lat="51.4996026" lon="-0.1435184"/>
+  <node id="6302553334" lat="51.4996002" lon="-0.1433048"/>
+  <node id="6302553335" lat="51.4995866" lon="-0.1435726"/>
+  <node id="7203617869" lat="51.4992273" lon="-0.1431171">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:island" v="yes"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="7203617875" lat="51.4993486" lon="-0.1430078"/>
+  <node id="7203617876" lat="51.4992732" lon="-0.1430795">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+    <tag k="traffic_signals:direction" v="backward"/>
+  </node>
+  <node id="7203617877" lat="51.4994564" lon="-0.1428456"/>
+  <node id="7246509567" lat="51.4994318" lon="-0.1428985">
+    <tag k="traffic_calming" v="island"/>
+  </node>
+  <node id="9155284361" lat="51.4992673" lon="-0.1448119"/>
+  <node id="9155284391" lat="51.4996061" lon="-0.1433809"/>
+  <node id="9155310537" lat="51.4992995" lon="-0.1447474"/>
+  <node id="9155395984" lat="51.4999120" lon="-0.1416743"/>
+  <node id="9650524570" lat="51.5001387" lon="-0.1411240">
+    <tag k="cycleway" v="asl"/>
+    <tag k="direction" v="forward"/>
+  </node>
+  <node id="13169125143" lat="51.4987253" lon="-0.1435691"/>
+  <node id="13169125144" lat="51.4989548" lon="-0.1434506"/>
+  <node id="13169125145" lat="51.4991171" lon="-0.1433351"/>
+  <node id="13169125146" lat="51.4994117" lon="-0.1430607"/>
+  <node id="13169125147" lat="51.4994417" lon="-0.1430278">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13169125148" lat="51.4994942" lon="-0.1429403"/>
+  <node id="13169125149" lat="51.4996755" lon="-0.1425173"/>
+  <node id="13169125150" lat="51.4999287" lon="-0.1418735"/>
+  <node id="13169125155" lat="51.4992289" lon="-0.1429765"/>
+  <node id="13169125156" lat="51.4993272" lon="-0.1428641"/>
+  <node id="13169125157" lat="51.4994072" lon="-0.1426977"/>
+  <node id="13169125158" lat="51.4996711" lon="-0.1420882"/>
+  <node id="13169125162" lat="51.4991753" lon="-0.1430099">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="flush"/>
+    <tag k="wheelchair" v="yes"/>
+  </node>
+  <node id="13169125164" lat="51.4992557" lon="-0.1432052"/>
+  <node id="13169125167" lat="51.4993021" lon="-0.1428995"/>
+  <node id="13196362294" lat="51.4991902" lon="-0.1429985"/>
+  <node id="13196362297" lat="51.4991116" lon="-0.1433390"/>
+  <node id="13721039055" lat="51.4983069" lon="-0.1467909"/>
+  <way id="32620484">
+    <nd ref="108290"/>
+    <nd ref="7203617869"/>
+    <nd ref="7203617876"/>
+    <nd ref="7203617875"/>
+    <nd ref="983839041"/>
+    <nd ref="7246509567"/>
+    <nd ref="7203617877"/>
+    <nd ref="108289"/>
+    <nd ref="5998966285"/>
+    <nd ref="25524224"/>
+    <nd ref="9155395984"/>
+    <nd ref="5393917733"/>
+    <nd ref="5393917732"/>
+    <nd ref="2527750343"/>
+    <nd ref="9650524570"/>
+    <nd ref="2527750340"/>
+    <nd ref="2527750334"/>
+    <tag k="cycleway:both" v="no"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:backward" v="1"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="Buckingham Gate"/>
+    <tag k="ref" v="A3214"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:ref" v="OS OpenData StreetView"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q4983212"/>
+  </way>
+  <way id="87370749">
+    <nd ref="1016037831"/>
+    <nd ref="13721039055"/>
+    <nd ref="983839073"/>
+    <nd ref="1161207515"/>
+    <nd ref="9155284361"/>
+    <nd ref="9155310537"/>
+    <nd ref="983839075"/>
+    <nd ref="983839077"/>
+    <nd ref="983839078"/>
+    <nd ref="983839080"/>
+    <nd ref="983839082"/>
+    <nd ref="6302553335"/>
+    <nd ref="6226835484"/>
+    <nd ref="6226836085"/>
+    <nd ref="983839084"/>
+    <nd ref="9155284391"/>
+    <nd ref="6302553334"/>
+    <nd ref="983839086"/>
+    <nd ref="13169125147"/>
+    <nd ref="983839041"/>
+    <tag k="access" v="private"/>
+    <tag k="foot" v="private"/>
+    <tag k="highway" v="track"/>
+    <tag k="horse" v="private"/>
+    <tag k="layer" v="-1"/>
+    <tag k="motorcar" v="private"/>
+    <tag k="tracktype" v="grade2"/>
+  </way>
+  <way id="1432732592">
+    <nd ref="13169125143"/>
+    <nd ref="13169125144"/>
+    <nd ref="13196362297"/>
+    <nd ref="13169125145"/>
+    <nd ref="13169125164"/>
+    <nd ref="13169125146"/>
+    <nd ref="13169125147"/>
+    <nd ref="13169125148"/>
+    <nd ref="13169125149"/>
+    <nd ref="13169125150"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1432732599">
+    <nd ref="13169125162"/>
+    <nd ref="13196362294"/>
+    <nd ref="13169125155"/>
+    <nd ref="13169125167"/>
+    <nd ref="13169125156"/>
+    <nd ref="13169125157"/>
+    <nd ref="13169125158"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

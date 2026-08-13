@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T10:38:56Z"/>
+
+  <node id="104309" lat="51.5234828" lon="-0.1149355"/>
+  <node id="110122" lat="51.5238952" lon="-0.1139599">
+    <tag k="traffic_calming" v="table"/>
+  </node>
+  <node id="11510326" lat="51.5247141" lon="-0.1148437"/>
+  <node id="6943750678" lat="51.5235190" lon="-0.1148513"/>
+  <node id="9409040408" lat="51.5234493" lon="-0.1135079"/>
+  <node id="9670036939" lat="51.5240628" lon="-0.1135766"/>
+  <node id="9670036944" lat="51.5238790" lon="-0.1134473"/>
+  <node id="11135225991" lat="51.5241853" lon="-0.1132771">
+    <tag k="barrier" v="bollard"/>
+    <tag k="bollard" v="removable"/>
+    <tag k="foot" v="yes"/>
+  </node>
+  <node id="11135225992" lat="51.5239274" lon="-0.1138863">
+    <tag k="barrier" v="bollard"/>
+    <tag k="bollard" v="removable"/>
+    <tag k="foot" v="yes"/>
+  </node>
+  <node id="11135225995" lat="51.5243477" lon="-0.1134938">
+    <tag k="barrier" v="bollard"/>
+    <tag k="foot" v="yes"/>
+  </node>
+  <node id="11135225997" lat="51.5243926" lon="-0.1133985"/>
+  <node id="11135225998" lat="51.5242732" lon="-0.1136712"/>
+  <node id="11135225999" lat="51.5241016" lon="-0.1134817"/>
+  <node id="13246508325" lat="51.5238669" lon="-0.1140270">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13246508326" lat="51.5239327" lon="-0.1140004">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13842060020" lat="51.5242204" lon="-0.1143923"/>
+  <node id="13842060021" lat="51.5240798" lon="-0.1142356"/>
+  <node id="13842060029" lat="51.5236390" lon="-0.1146633"/>
+  <node id="13842060030" lat="51.5237513" lon="-0.1144055"/>
+  <node id="13842060031" lat="51.5236824" lon="-0.1145699"/>
+  <node id="13842060032" lat="51.5238847" lon="-0.1140979"/>
+  <node id="13842060033" lat="51.5239007" lon="-0.1140617"/>
+  <node id="13842060034" lat="51.5239159" lon="-0.1140611"/>
+  <node id="13842060035" lat="51.5239196" lon="-0.1140450"/>
+  <node id="13842060040" lat="51.5235874" lon="-0.1145836"/>
+  <node id="13842060041" lat="51.5236372" lon="-0.1144637"/>
+  <node id="13842060042" lat="51.5236552" lon="-0.1144189"/>
+  <node id="13842060043" lat="51.5238264" lon="-0.1139811"/>
+  <node id="13842060044" lat="51.5238092" lon="-0.1139526"/>
+  <node id="13842060045" lat="51.5234329" lon="-0.1135478"/>
+  <node id="13842060051" lat="51.5235283" lon="-0.1148258">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13842060057" lat="51.5238855" lon="-0.1140462"/>
+  <node id="13842060058" lat="51.5238407" lon="-0.1139983"/>
+  <node id="13844007920" lat="51.5232606" lon="-0.1132482"/>
+  <node id="13844007921" lat="51.5243638" lon="-0.1134597"/>
+  <node id="13844007942" lat="51.5242223" lon="-0.1142865"/>
+  <node id="13844007943" lat="51.5239034" lon="-0.1139411"/>
+  <node id="13844007944" lat="51.5237637" lon="-0.1138040"/>
+  <node id="13844007945" lat="51.5233698" lon="-0.1133905"/>
+  <way id="2587700">
+    <nd ref="11510326"/>
+    <nd ref="13246508326"/>
+    <nd ref="110122"/>
+    <nd ref="9409040408"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="mapillary" v="214916350081956"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gough Street"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="cobblestone"/>
+  </way>
+  <way id="2631259">
+    <nd ref="104309"/>
+    <nd ref="6943750678"/>
+    <nd ref="13842060051"/>
+    <nd ref="13246508325"/>
+    <nd ref="110122"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Coley Street"/>
+    <tag k="name:etymology:wikidata" v="Q18528469"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1052231290">
+    <nd ref="11135225992"/>
+    <nd ref="9670036939"/>
+    <nd ref="11135225999"/>
+    <nd ref="11135225991"/>
+    <tag k="highway" v="pedestrian"/>
+    <tag k="name" v="Jubilee Walk"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1200972815">
+    <nd ref="9670036944"/>
+    <nd ref="9670036939"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1200972817">
+    <nd ref="110122"/>
+    <nd ref="13844007943"/>
+    <nd ref="11135225992"/>
+    <tag k="highway" v="pedestrian"/>
+    <tag k="name" v="Jubilee Walk"/>
+    <tag k="surface" v="paved"/>
+  </way>
+  <way id="1200972818">
+    <nd ref="11135225997"/>
+    <nd ref="13844007921"/>
+    <nd ref="11135225995"/>
+    <nd ref="11135225998"/>
+    <nd ref="11135225999"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720962">
+    <nd ref="13842060020"/>
+    <nd ref="13842060021"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720969">
+    <nd ref="13842060030"/>
+    <nd ref="13842060031"/>
+    <nd ref="13842060029"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720970">
+    <nd ref="13842060032"/>
+    <nd ref="13842060030"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720971">
+    <nd ref="13842060033"/>
+    <nd ref="13842060032"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720972">
+    <nd ref="13842060034"/>
+    <nd ref="13842060035"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720973">
+    <nd ref="13842060034"/>
+    <nd ref="13842060033"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720974">
+    <nd ref="13842060035"/>
+    <nd ref="13246508326"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720975">
+    <nd ref="13842060034"/>
+    <nd ref="13842060021"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720979">
+    <nd ref="13842060041"/>
+    <nd ref="13842060040"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720980">
+    <nd ref="13842060041"/>
+    <nd ref="13842060042"/>
+    <nd ref="13842060043"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720981">
+    <nd ref="13842060043"/>
+    <nd ref="13842060044"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720982">
+    <nd ref="13842060045"/>
+    <nd ref="13842060044"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720990">
+    <nd ref="13842060033"/>
+    <nd ref="13842060057"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720991">
+    <nd ref="13842060057"/>
+    <nd ref="13246508325"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720992">
+    <nd ref="13842060043"/>
+    <nd ref="13842060058"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720993">
+    <nd ref="13842060058"/>
+    <nd ref="13246508325"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1516078937">
+    <nd ref="13844007942"/>
+    <nd ref="13844007943"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1516078938">
+    <nd ref="13844007943"/>
+    <nd ref="13844007944"/>
+    <nd ref="13844007945"/>
+    <nd ref="13844007920"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

@@ -1,0 +1,11 @@
+{
+  "source_docx": "D:\\roadscnenagent\\RoadSceneAgent_ICITE_2026_literature_revised_draft.docx",
+  "output_dir": "docs\\paper\\icite\\latex\\roadsceneagent_icite_2026",
+  "main_tex": "docs\\paper\\icite\\latex\\roadsceneagent_icite_2026\\main.tex",
+  "zip": "docs\\paper\\icite\\latex\\RoadSceneAgent_ICITE_2026_latex.zip",
+  "paragraphs": 104,
+  "tables": 4,
+  "figures": 3,
+  "references": 18,
+  "body_sections_detected": 8
+}

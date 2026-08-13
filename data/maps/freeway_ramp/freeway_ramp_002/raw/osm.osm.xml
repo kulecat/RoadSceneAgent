@@ -1,0 +1,718 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:08:22Z"/>
+
+  <node id="102051" lat="51.5125482" lon="-0.1595552"/>
+  <node id="102057" lat="51.5124109" lon="-0.1606330"/>
+  <node id="13349588" lat="51.5122938" lon="-0.1609705">
+    <tag k="bicycle" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing_ref" v="toucan"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13349589" lat="51.5128251" lon="-0.1613956"/>
+  <node id="135755524" lat="51.5125562" lon="-0.1611125"/>
+  <node id="235362521" lat="51.5123215" lon="-0.1612806">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="235478694" lat="51.5125026" lon="-0.1599102"/>
+  <node id="247393227" lat="51.5123830" lon="-0.1598822"/>
+  <node id="519998354" lat="51.5124315" lon="-0.1609486">
+    <tag k="bicycle" v="yes"/>
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="toucan"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="no"/>
+  </node>
+  <node id="731782839" lat="51.5122356" lon="-0.1611836"/>
+  <node id="731782846" lat="51.5121457" lon="-0.1619767"/>
+  <node id="814102042" lat="51.5123261" lon="-0.1595281"/>
+  <node id="814102047" lat="51.5123141" lon="-0.1598566"/>
+  <node id="814102058" lat="51.5121832" lon="-0.1608770"/>
+  <node id="815606612" lat="51.5129724" lon="-0.1609784"/>
+  <node id="815606614" lat="51.5124919" lon="-0.1608888">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="1958820430" lat="51.5122401" lon="-0.1613898">
+    <tag k="barrier" v="gate"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+  </node>
+  <node id="1958820434" lat="51.5123064" lon="-0.1614103">
+    <tag k="barrier" v="gate"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="place" v="locality"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+  </node>
+  <node id="1958820436" lat="51.5123039" lon="-0.1608856">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="1958820438" lat="51.5123194" lon="-0.1608253"/>
+  <node id="1958820440" lat="51.5123997" lon="-0.1607353"/>
+  <node id="1958820444" lat="51.5124109" lon="-0.1611378"/>
+  <node id="2440439021" lat="51.5124116" lon="-0.1608959">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="2440439023" lat="51.5123761" lon="-0.1611722">
+    <tag k="bicycle" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="toucan"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="2558339901" lat="51.5124299" lon="-0.1594385"/>
+  <node id="2558339902" lat="51.5124566" lon="-0.1590393"/>
+  <node id="3287720055" lat="51.5122932" lon="-0.1615580"/>
+  <node id="3287721168" lat="51.5123085" lon="-0.1623451"/>
+  <node id="3287721182" lat="51.5123386" lon="-0.1612276">
+    <tag k="cycleway" v="asl"/>
+    <tag k="direction" v="forward"/>
+  </node>
+  <node id="3287721187" lat="51.5123405" lon="-0.1610460"/>
+  <node id="3287721195" lat="51.5124492" lon="-0.1611204"/>
+  <node id="3287721196" lat="51.5124542" lon="-0.1609854"/>
+  <node id="4392878896" lat="51.5122029" lon="-0.1607789"/>
+  <node id="4392878902" lat="51.5122027" lon="-0.1608820">
+    <tag k="barrier" v="bollard"/>
+    <tag k="foot" v="yes"/>
+  </node>
+  <node id="4392878907" lat="51.5122752" lon="-0.1609635"/>
+  <node id="4392878912" lat="51.5122743" lon="-0.1610598"/>
+  <node id="4874622154" lat="51.5125487" lon="-0.1608855"/>
+  <node id="4874622159" lat="51.5123080" lon="-0.1613907"/>
+  <node id="5973481937" lat="51.5123711" lon="-0.1610019">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="5973481938" lat="51.5123593" lon="-0.1611292">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="5973481940" lat="51.5123948" lon="-0.1612200">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+  </node>
+  <node id="5973481945" lat="51.5123150" lon="-0.1609783">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="6371357403" lat="51.5122672" lon="-0.1612253"/>
+  <node id="6371357420" lat="51.5122754" lon="-0.1611620"/>
+  <node id="6482566194" lat="51.5125630" lon="-0.1607173"/>
+  <node id="6482566196" lat="51.5122792" lon="-0.1606153"/>
+  <node id="6878122476" lat="51.5122121" lon="-0.1607029">
+    <tag k="brand" v="Santander Cycles"/>
+    <tag k="brand:wikidata" v="Q807961"/>
+    <tag k="capacity" v="26"/>
+    <tag k="local" v="Hyde Park"/>
+    <tag k="name" v="Speakers' Corner 2"/>
+    <tag k="official_name" v="Speakers' Corner 2, Hyde Park"/>
+    <tag k="operator" v="tfl"/>
+    <tag k="was:amenity" v="bicycle_rental"/>
+    <tag k="was:bicycle_rental" v="docking_station"/>
+    <tag k="was:network" v="tfl_cycle_hire"/>
+    <tag k="was:official_ref" v="406"/>
+  </node>
+  <node id="6924553545" lat="51.5123582" lon="-0.1611957"/>
+  <node id="6924553547" lat="51.5123693" lon="-0.1612978">
+    <tag k="surface" v="asphalt"/>
+  </node>
+  <node id="6924553550" lat="51.5122882" lon="-0.1607395"/>
+  <node id="6924553551" lat="51.5124172" lon="-0.1605848"/>
+  <node id="7561210385" lat="51.5123193" lon="-0.1607406"/>
+  <node id="7561210386" lat="51.5123050" lon="-0.1607697"/>
+  <node id="7561210389" lat="51.5123391" lon="-0.1605923"/>
+  <node id="7561210390" lat="51.5124974" lon="-0.1591720"/>
+  <node id="7567793523" lat="51.5122745" lon="-0.1608162"/>
+  <node id="7567793525" lat="51.5122545" lon="-0.1608941"/>
+  <node id="7567853627" lat="51.5123623" lon="-0.1603886"/>
+  <node id="9371363616" lat="51.5125111" lon="-0.1589859"/>
+  <node id="9371376017" lat="51.5125172" lon="-0.1588926"/>
+  <node id="9371376018" lat="51.5125164" lon="-0.1588238">
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="backward"/>
+  </node>
+  <node id="9371376020" lat="51.5124873" lon="-0.1587317">
+    <tag k="bicycle" v="yes"/>
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="toucan"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="9807488334" lat="51.5124019" lon="-0.1612462"/>
+  <node id="9807488336" lat="51.5123251" lon="-0.1609856"/>
+  <node id="9807488337" lat="51.5122649" lon="-0.1609586"/>
+  <node id="9821308777" lat="51.5122984" lon="-0.1611210"/>
+  <node id="9943877409" lat="51.5129426" lon="-0.1616891">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="9943877410" lat="51.5124316" lon="-0.1612156"/>
+  <node id="9943877411" lat="51.5124616" lon="-0.1612116"/>
+  <node id="9943877412" lat="51.5125042" lon="-0.1612317"/>
+  <node id="9943877413" lat="51.5129349" lon="-0.1617065"/>
+  <node id="11980645981" lat="51.5123041" lon="-0.1620861"/>
+  <node id="11980645982" lat="51.5123245" lon="-0.1617167"/>
+  <node id="11980645983" lat="51.5123314" lon="-0.1616259"/>
+  <node id="11980645984" lat="51.5123510" lon="-0.1614242">
+    <tag k="barrier" v="gate"/>
+    <tag k="name" v="Cumberland Gate"/>
+  </node>
+  <node id="12373401099" lat="51.5123504" lon="-0.1607639"/>
+  <node id="12373401100" lat="51.5123794" lon="-0.1607072"/>
+  <node id="12373401101" lat="51.5124012" lon="-0.1608165"/>
+  <node id="12373401102" lat="51.5124943" lon="-0.1611054"/>
+  <node id="12373401103" lat="51.5125211" lon="-0.1611049"/>
+  <node id="12373401104" lat="51.5124814" lon="-0.1610234"/>
+  <node id="12373401105" lat="51.5124198" lon="-0.1609237"/>
+  <node id="12373401106" lat="51.5125220" lon="-0.1608835"/>
+  <node id="12373401107" lat="51.5128657" lon="-0.1609723"/>
+  <node id="12917855489" lat="51.5125193" lon="-0.1588612"/>
+  <node id="12917855490" lat="51.5125029" lon="-0.1587615"/>
+  <node id="12917855491" lat="51.5125119" lon="-0.1587909"/>
+  <node id="13728715132" lat="51.5123069" lon="-0.1622533">
+    <tag k="bicycle" v="yes"/>
+    <tag k="information" v="guidepost"/>
+    <tag k="tourism" v="information"/>
+  </node>
+  <node id="13817447721" lat="51.5125001" lon="-0.1608871"/>
+  <node id="13817447722" lat="51.5124868" lon="-0.1604772"/>
+  <node id="13817447723" lat="51.5125904" lon="-0.1598010"/>
+  <node id="13817447748" lat="51.5125720" lon="-0.1598469"/>
+  <node id="13817447750" lat="51.5125817" lon="-0.1598135"/>
+  <node id="13817447751" lat="51.5124670" lon="-0.1606828"/>
+  <node id="13817447752" lat="51.5124670" lon="-0.1607261"/>
+  <node id="13817447753" lat="51.5124700" lon="-0.1607633"/>
+  <node id="13817447754" lat="51.5124747" lon="-0.1608046"/>
+  <node id="13817447755" lat="51.5124831" lon="-0.1608406"/>
+  <way id="21840165">
+    <nd ref="102057"/>
+    <nd ref="12373401100"/>
+    <nd ref="12373401099"/>
+    <nd ref="1958820438"/>
+    <nd ref="1958820436"/>
+    <nd ref="13349588"/>
+    <tag k="bus" v="no"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="cycleway:left:oneway" v="no"/>
+    <tag k="goods" v="delivery"/>
+    <tag k="hgv" v="no"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="note" v="Also, no advertising vehicles."/>
+    <tag k="oneway" v="yes"/>
+    <tag k="opening_hours" v="05:00-00:00"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="42709091">
+    <nd ref="102051"/>
+    <nd ref="235478694"/>
+    <nd ref="6924553551"/>
+    <nd ref="102057"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="cycleway:left:oneway" v="no"/>
+    <tag k="dual_carriageway" v="no"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="name:etymology:wikidata" v="Q378088"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A40"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="67412049">
+    <nd ref="814102058"/>
+    <nd ref="4392878896"/>
+    <nd ref="6878122476"/>
+    <nd ref="814102047"/>
+    <nd ref="814102042"/>
+    <tag k="highway" v="footway"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="192834978">
+    <nd ref="135755524"/>
+    <nd ref="13349589"/>
+    <tag k="dual_carriageway" v="no"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="name:etymology:wikidata" v="Q378088"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A40"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="322007794">
+    <nd ref="3287720055"/>
+    <nd ref="1958820434"/>
+    <nd ref="4874622159"/>
+    <tag k="bus" v="no"/>
+    <tag k="goods" v="delivery"/>
+    <tag k="hgv" v="no"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="note" v="Also, no advertising vehicles."/>
+    <tag k="oneway" v="yes"/>
+    <tag k="oneway:bicycle" v="no"/>
+    <tag k="opening_hours" v="05:00-00:00"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="322007798">
+    <nd ref="2440439023"/>
+    <nd ref="1958820444"/>
+    <nd ref="3287721195"/>
+    <nd ref="12373401102"/>
+    <nd ref="12373401103"/>
+    <nd ref="135755524"/>
+    <tag k="bus" v="no"/>
+    <tag k="goods" v="delivery"/>
+    <tag k="hgv" v="no"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="note" v="Also, no advertising vehicles."/>
+    <tag k="oneway" v="yes"/>
+    <tag k="opening_hours" v="05:00-00:00"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="322007811">
+    <nd ref="3287721187"/>
+    <nd ref="9807488336"/>
+    <nd ref="5973481945"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="designated"/>
+    <tag k="footway" v="traffic_island"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="322007812">
+    <nd ref="815606614"/>
+    <nd ref="519998354"/>
+    <nd ref="5973481937"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="cycleway" v="crossing"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="441541245">
+    <nd ref="4392878912"/>
+    <nd ref="6371357420"/>
+    <tag k="highway" v="service"/>
+    <tag k="note" v="Road will be removed when cycle track is built"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="441541248">
+    <nd ref="4392878912"/>
+    <nd ref="731782839"/>
+    <nd ref="731782846"/>
+    <tag k="access" v="no"/>
+    <tag k="highway" v="service"/>
+    <tag k="maxspeed" v="5 mph"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="service" v="parking_aisle"/>
+    <tag k="source" v="survey"/>
+  </way>
+  <way id="495729298">
+    <nd ref="4874622159"/>
+    <nd ref="235362521"/>
+    <nd ref="3287721182"/>
+    <nd ref="6924553545"/>
+    <nd ref="2440439023"/>
+    <tag k="bus" v="no"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="goods" v="delivery"/>
+    <tag k="hgv" v="no"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="note" v="Also, no advertising vehicles."/>
+    <tag k="oneway" v="yes"/>
+    <tag k="opening_hours" v="05:00-00:00"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="sidewalk:right" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="495729302">
+    <nd ref="7567793525"/>
+    <nd ref="4392878902"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="632669851">
+    <nd ref="5973481937"/>
+    <nd ref="3287721187"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="designated"/>
+    <tag k="footway" v="traffic_island"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="632669852">
+    <nd ref="4874622159"/>
+    <nd ref="6924553547"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="yes"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="632669854">
+    <nd ref="5973481945"/>
+    <nd ref="13349588"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="cycleway" v="crossing"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="632669856">
+    <nd ref="5973481938"/>
+    <nd ref="2440439023"/>
+    <nd ref="5973481940"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="cycleway" v="crossing"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="segregated" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="680465973">
+    <nd ref="6371357420"/>
+    <nd ref="6371357403"/>
+    <nd ref="1958820430"/>
+    <tag k="highway" v="service"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="oneway" v="yes"/>
+  </way>
+  <way id="680465975">
+    <nd ref="731782839"/>
+    <nd ref="6371357403"/>
+    <tag k="highway" v="proposed"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="proposed" v="cycleway"/>
+    <tag k="source" v="https://consultations.tfl.gov.uk/cycling/4511e7c2/user_uploads/section-a.pdf"/>
+  </way>
+  <way id="680465977">
+    <nd ref="9821308777"/>
+    <nd ref="3287721187"/>
+    <tag k="highway" v="proposed"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="proposed" v="cycleway"/>
+    <tag k="source" v="https://consultations.tfl.gov.uk/cycling/4511e7c2/user_uploads/section-a.pdf"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="690914462">
+    <nd ref="6482566194"/>
+    <nd ref="13817447751"/>
+    <nd ref="6482566196"/>
+    <tag k="highway" v="path"/>
+    <tag k="layer" v="-1"/>
+    <tag k="source" v="OS-OpenData_StreetView"/>
+    <tag k="tunnel" v="yes"/>
+  </way>
+  <way id="720444221">
+    <nd ref="3287721187"/>
+    <nd ref="5973481938"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="designated"/>
+    <tag k="footway" v="traffic_island"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="segregated" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="720444222">
+    <nd ref="815606612"/>
+    <nd ref="12373401107"/>
+    <nd ref="4874622154"/>
+    <nd ref="12373401106"/>
+    <nd ref="13817447721"/>
+    <nd ref="815606614"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="739544795">
+    <nd ref="7567793523"/>
+    <nd ref="6924553550"/>
+    <nd ref="247393227"/>
+    <nd ref="2558339901"/>
+    <nd ref="2558339902"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="segregated" v="no"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="808613234">
+    <nd ref="9371376020"/>
+    <nd ref="12917855490"/>
+    <nd ref="12917855491"/>
+    <nd ref="9371376018"/>
+    <nd ref="12917855489"/>
+    <nd ref="9371376017"/>
+    <nd ref="9371363616"/>
+    <nd ref="7561210390"/>
+    <nd ref="7567853627"/>
+    <nd ref="7561210389"/>
+    <nd ref="7561210385"/>
+    <nd ref="7561210386"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="name:etymology:wikidata" v="Q378088"/>
+    <tag k="oneway" v="no"/>
+    <tag k="smoothness" v="good"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="809376732">
+    <nd ref="13349588"/>
+    <nd ref="4392878912"/>
+    <tag k="bus" v="no"/>
+    <tag k="goods" v="delivery"/>
+    <tag k="hgv" v="no"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="note" v="Also, no advertising vehicles."/>
+    <tag k="oneway" v="yes"/>
+    <tag k="opening_hours" v="05:00-00:00"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="809376733">
+    <nd ref="102057"/>
+    <nd ref="1958820440"/>
+    <nd ref="12373401101"/>
+    <nd ref="2440439021"/>
+    <nd ref="12373401105"/>
+    <nd ref="519998354"/>
+    <nd ref="3287721196"/>
+    <nd ref="12373401104"/>
+    <nd ref="135755524"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="cycleway:left:oneway" v="no"/>
+    <tag k="dual_carriageway" v="no"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="name:etymology:wikidata" v="Q378088"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A40"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="809406176">
+    <nd ref="4392878907"/>
+    <nd ref="9807488337"/>
+    <nd ref="7567793525"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1068350214">
+    <nd ref="7567793523"/>
+    <nd ref="7567793525"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="name:etymology:wikidata" v="Q378088"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1068350215">
+    <nd ref="6924553547"/>
+    <nd ref="9807488334"/>
+    <nd ref="5973481940"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="segregated" v="no"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1070104157">
+    <nd ref="6371357420"/>
+    <nd ref="9821308777"/>
+    <tag k="highway" v="proposed"/>
+    <tag k="name" v="North Carriage Drive"/>
+    <tag k="proposed" v="cycleway"/>
+    <tag k="source" v="https://consultations.tfl.gov.uk/cycling/4511e7c2/user_uploads/section-a.pdf"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1082567587">
+    <nd ref="13349588"/>
+    <nd ref="4392878907"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="cycleway" v="crossing"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="no"/>
+    <tag k="source" v="Survey of 2015-01-14"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1085231045">
+    <nd ref="9807488334"/>
+    <nd ref="9943877410"/>
+    <nd ref="9943877411"/>
+    <nd ref="9943877412"/>
+    <nd ref="9943877413"/>
+    <nd ref="9943877409"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1292348449">
+    <nd ref="7561210386"/>
+    <nd ref="7567793523"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="name" v="Cumberland Gate"/>
+    <tag k="name:etymology:wikidata" v="Q378088"/>
+    <tag k="oneway" v="no"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1292348450">
+    <nd ref="3287721168"/>
+    <nd ref="13728715132"/>
+    <nd ref="11980645981"/>
+    <nd ref="11980645982"/>
+    <nd ref="11980645983"/>
+    <nd ref="11980645984"/>
+    <nd ref="6924553547"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1511983026">
+    <nd ref="13817447721"/>
+    <nd ref="13817447755"/>
+    <nd ref="13817447754"/>
+    <nd ref="13817447753"/>
+    <nd ref="13817447752"/>
+    <nd ref="13817447751"/>
+    <nd ref="13817447722"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1511983027">
+    <nd ref="13817447723"/>
+    <nd ref="13817447750"/>
+    <nd ref="13817447748"/>
+    <nd ref="13817447722"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

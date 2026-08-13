@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:07:21Z"/>
+
+  <node id="196618" lat="51.5803371" lon="-0.2128147"/>
+  <node id="196619" lat="51.5797947" lon="-0.2133155"/>
+  <node id="196620" lat="51.5790750" lon="-0.2140853"/>
+  <node id="196621" lat="51.5783760" lon="-0.2147665"/>
+  <node id="196623" lat="51.5778057" lon="-0.2162376"/>
+  <node id="196631" lat="51.5803017" lon="-0.2126225"/>
+  <node id="196632" lat="51.5797647" lon="-0.2131264"/>
+  <node id="196633" lat="51.5789690" lon="-0.2139822"/>
+  <node id="196634" lat="51.5786045" lon="-0.2144693"/>
+  <node id="196635" lat="51.5781015" lon="-0.2152850"/>
+  <node id="196637" lat="51.5777879" lon="-0.2159043">
+    <tag k="highway" v="motorway_junction"/>
+    <tag k="name" v="Brent Cross Interchange"/>
+  </node>
+  <node id="196641" lat="51.5787919" lon="-0.2144236"/>
+  <node id="196642" lat="51.5784245" lon="-0.2149355"/>
+  <node id="450948489" lat="51.5782032" lon="-0.2153275"/>
+  <node id="623899491" lat="51.5805319" lon="-0.2123889"/>
+  <node id="1678369048" lat="51.5809001" lon="-0.2122270">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals" v="signal"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="2111550783" lat="51.5794924" lon="-0.2136246"/>
+  <node id="5222600363" lat="51.5802706" lon="-0.2126517"/>
+  <node id="5421258455" lat="51.5778617" lon="-0.2157586"/>
+  <node id="9190536783" lat="51.5809881" lon="-0.2119260"/>
+  <node id="9377090659" lat="51.5799730" lon="-0.2131509"/>
+  <node id="9377090662" lat="51.5803243" lon="-0.2128265"/>
+  <node id="9998715243" lat="51.5810475" lon="-0.2120778"/>
+  <node id="12020137190" lat="51.5780341" lon="-0.2156794"/>
+  <node id="12020137191" lat="51.5779710" lon="-0.2158336"/>
+  <node id="12046164171" lat="51.5780951" lon="-0.2157041"/>
+  <node id="12046164172" lat="51.5781642" lon="-0.2155975"/>
+  <node id="12046164173" lat="51.5782387" lon="-0.2154521"/>
+  <node id="12046164174" lat="51.5784711" lon="-0.2150359"/>
+  <node id="12046164175" lat="51.5785985" lon="-0.2147989"/>
+  <node id="12046164176" lat="51.5788066" lon="-0.2145492"/>
+  <node id="12046164177" lat="51.5790166" lon="-0.2143027"/>
+  <node id="12046164178" lat="51.5793896" lon="-0.2138823"/>
+  <node id="12046164179" lat="51.5795507" lon="-0.2137077"/>
+  <way id="51249378">
+    <nd ref="196623"/>
+    <nd ref="12020137191"/>
+    <nd ref="12020137190"/>
+    <nd ref="450948489"/>
+    <nd ref="196642"/>
+    <nd ref="196641"/>
+    <nd ref="196620"/>
+    <nd ref="2111550783"/>
+    <nd ref="196619"/>
+    <nd ref="9377090659"/>
+    <nd ref="9377090662"/>
+    <nd ref="196618"/>
+    <nd ref="1678369048"/>
+    <nd ref="9998715243"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="expressway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="40 mph"/>
+    <tag k="maxspeed:enforcement" v="average"/>
+    <tag k="name" v="North Circular Road"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A406"/>
+    <tag k="sidewalk:left" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="655499195">
+    <nd ref="9190536783"/>
+    <nd ref="623899491"/>
+    <nd ref="196631"/>
+    <nd ref="5222600363"/>
+    <nd ref="196632"/>
+    <nd ref="196633"/>
+    <nd ref="196634"/>
+    <nd ref="196621"/>
+    <nd ref="196635"/>
+    <nd ref="5421258455"/>
+    <nd ref="196637"/>
+    <tag k="dual_carriageway" v="yes"/>
+    <tag k="expressway" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="40 mph"/>
+    <tag k="maxspeed:enforcement" v="average"/>
+    <tag k="name" v="North Circular Road"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A406"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1300546525">
+    <nd ref="12046164171"/>
+    <nd ref="12046164172"/>
+    <nd ref="12046164173"/>
+    <nd ref="12046164174"/>
+    <nd ref="12046164175"/>
+    <nd ref="12046164176"/>
+    <nd ref="12046164177"/>
+    <nd ref="12046164178"/>
+    <nd ref="12046164179"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

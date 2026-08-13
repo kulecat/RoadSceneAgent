@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="center" x="0" y="0" type="priority" />
+  <node id="arm_1" x="-24.15" y="1.156" type="priority" />
+  <node id="arm_2" x="26.287" y="0.971" type="priority" />
+  <node id="arm_3" x="1.159" y="24.085" type="priority" />
+</nodes>

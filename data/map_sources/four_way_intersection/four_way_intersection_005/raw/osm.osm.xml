@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T10:38:56Z"/>
+
+  <node id="108909" lat="51.5243731" lon="-0.1159117"/>
+  <node id="10703295" lat="51.5248090" lon="-0.1149315">
+    <tag k="bicycle" v="yes"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing_ref" v="parallel"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="12443172" lat="51.5242771" lon="-0.1162323"/>
+  <node id="14776839" lat="51.5247982" lon="-0.1163795"/>
+  <node id="948810056" lat="51.5242275" lon="-0.1161978"/>
+  <node id="948810149" lat="51.5241551" lon="-0.1161519">
+    <tag k="barrier" v="bollard"/>
+    <tag k="bollard" v="removable"/>
+    <tag k="foot" v="yes"/>
+  </node>
+  <node id="948810170" lat="51.5241125" lon="-0.1161236"/>
+  <node id="1684437696" lat="51.5245240" lon="-0.1155583"/>
+  <node id="1684437697" lat="51.5246781" lon="-0.1152217">
+    <tag k="ref:GB:tflcid" v="RWG108691"/>
+    <tag k="traffic_calming" v="hump"/>
+  </node>
+  <node id="3360127822" lat="51.5243234" lon="-0.1160689">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="source" v="Bing;photographic_survey"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+    <tag k="traffic_signals:vibration" v="yes"/>
+  </node>
+  <node id="5619570538" lat="51.5239695" lon="-0.1154722">
+    <tag k="bus" v="yes"/>
+    <tag k="local_ref" v="HD"/>
+    <tag k="name" v="Guilford Street"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="5619570539" lat="51.5246661" lon="-0.1162306">
+    <tag k="bus" v="yes"/>
+    <tag k="local_ref" v="HC"/>
+    <tag k="name" v="Guilford Street"/>
+    <tag k="public_transport" v="stop_position"/>
+  </node>
+  <node id="6335504263" lat="51.5242648" lon="-0.1157937">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="backward"/>
+  </node>
+  <node id="6335504264" lat="51.5242883" lon="-0.1161870">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="6335504265" lat="51.5244407" lon="-0.1159838">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+    <tag k="traffic_signals:vibration" v="yes"/>
+  </node>
+  <node id="6335504266" lat="51.5244286" lon="-0.1157745">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="yes"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_signals:sound" v="yes"/>
+    <tag k="traffic_signals:vibration" v="yes"/>
+  </node>
+  <node id="6335504267" lat="51.5244505" lon="-0.1157199">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="backward"/>
+  </node>
+  <node id="6335504269" lat="51.5243059" lon="-0.1158387">
+    <tag k="button_operated" v="yes"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="crossing_ref" v="pelican"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="6943650957" lat="51.5244660" lon="-0.1160128"/>
+  <node id="6943750649" lat="51.5230247" lon="-0.1146317"/>
+  <node id="6943750652" lat="51.5233698" lon="-0.1149178"/>
+  <node id="6943750654" lat="51.5234703" lon="-0.1150075"/>
+  <node id="6943750657" lat="51.5238214" lon="-0.1152002"/>
+  <node id="6943750665" lat="51.5242535" lon="-0.1158785"/>
+  <node id="6943750681" lat="51.5236595" lon="-0.1150025"/>
+  <node id="6943758090" lat="51.5242950" lon="-0.1157409"/>
+  <node id="8784071420" lat="51.5237293" lon="-0.1150825">
+    <tag k="crossing" v="marked"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="8787730929" lat="51.5244337" lon="-0.1157594">
+    <tag k="cycleway" v="asl"/>
+    <tag k="direction" v="backward"/>
+  </node>
+  <node id="8787730930" lat="51.5243044" lon="-0.1161323">
+    <tag k="cycleway" v="asl"/>
+    <tag k="direction" v="forward"/>
+  </node>
+  <node id="8787730932" lat="51.5247311" lon="-0.1163014"/>
+  <node id="8787730933" lat="51.5245213" lon="-0.1160729"/>
+  <node id="8836172409" lat="51.5235689" lon="-0.1150262"/>
+  <node id="8836172410" lat="51.5236256" lon="-0.1149696"/>
+  <node id="8836172411" lat="51.5238478" lon="-0.1152350"/>
+  <node id="8837317628" lat="51.5230214" lon="-0.1145074"/>
+  <node id="8837317633" lat="51.5241712" lon="-0.1156918"/>
+  <node id="8837317635" lat="51.5245301" lon="-0.1159785">
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="8837317636" lat="51.5242472" lon="-0.1158716">
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="9024001783" lat="51.5230444" lon="-0.1146483">
+    <tag k="bicycle" v="yes"/>
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing_ref" v="parallel"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="9024001789" lat="51.5232606" lon="-0.1148145"/>
+  <node id="9042102896" lat="51.5245872" lon="-0.1160300"/>
+  <node id="9042102897" lat="51.5247403" lon="-0.1162030"/>
+  <node id="9042102899" lat="51.5234330" lon="-0.1149716">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="9042126286" lat="51.5238451" lon="-0.1154182"/>
+  <node id="9287286714" lat="51.5231095" lon="-0.1146993"/>
+  <node id="9287286715" lat="51.5245088" lon="-0.1160594">
+    <tag k="highway" v="traffic_signals"/>
+    <tag k="traffic_signals:direction" v="forward"/>
+  </node>
+  <node id="9287286716" lat="51.5241649" lon="-0.1157873"/>
+  <node id="9289257959" lat="51.5245764" lon="-0.1154471"/>
+  <node id="9808795613" lat="51.5241728" lon="-0.1167285"/>
+  <node id="10547761257" lat="51.5230765" lon="-0.1146750">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+    <tag k="tactile_paving" v="yes"/>
+    <tag k="traffic_calming" v="table"/>
+  </node>
+  <node id="10884083496" lat="51.5242165" lon="-0.1161908"/>
+  <node id="11674350266" lat="51.5247853" lon="-0.1149841">
+    <tag k="crossing" v="uncontrolled"/>
+    <tag k="crossing:island" v="no"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="crossing_ref" v="zebra"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="11674361369" lat="51.5247481" lon="-0.1149421"/>
+  <node id="11674361370" lat="51.5248337" lon="-0.1150390"/>
+  <node id="12709846284" lat="51.5235467" lon="-0.1150912"/>
+  <node id="12726616103" lat="51.5239034" lon="-0.1154002"/>
+  <node id="12769325162" lat="51.5242179" lon="-0.1156588"/>
+  <node id="12792105835" lat="51.5244845" lon="-0.1161134"/>
+  <node id="12792105836" lat="51.5245152" lon="-0.1161247"/>
+  <node id="12792105837" lat="51.5245372" lon="-0.1161330"/>
+  <node id="12792105838" lat="51.5245538" lon="-0.1161499"/>
+  <node id="12792105839" lat="51.5247561" lon="-0.1163847"/>
+  <node id="12792105840" lat="51.5244675" lon="-0.1160951"/>
+  <node id="13246463243" lat="51.5248430" lon="-0.1162581"/>
+  <node id="13246463244" lat="51.5248085" lon="-0.1162579"/>
+  <node id="13395998121" lat="51.5244024" lon="-0.1160773"/>
+  <node id="13395998122" lat="51.5243737" lon="-0.1160974"/>
+  <node id="13395998123" lat="51.5243582" lon="-0.1160894"/>
+  <node id="13395998124" lat="51.5242877" lon="-0.1160471"/>
+  <node id="13395998125" lat="51.5242698" lon="-0.1160364"/>
+  <node id="13395998126" lat="51.5242885" lon="-0.1159546"/>
+  <node id="13395998127" lat="51.5242714" lon="-0.1159197"/>
+  <node id="13395998128" lat="51.5242814" lon="-0.1158922">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="13395998129" lat="51.5243444" lon="-0.1157514">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="13395998130" lat="51.5243515" lon="-0.1157366"/>
+  <node id="13395998131" lat="51.5243953" lon="-0.1157346">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="13395998132" lat="51.5244621" lon="-0.1158111">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="13395998133" lat="51.5244759" lon="-0.1158252"/>
+  <node id="13395998134" lat="51.5244838" lon="-0.1158741"/>
+  <node id="13395998135" lat="51.5244763" lon="-0.1158969"/>
+  <node id="13395998136" lat="51.5244154" lon="-0.1160478"/>
+  <node id="13396011553" lat="51.5243770" lon="-0.1157354"/>
+  <node id="13396011554" lat="51.5241901" lon="-0.1169061"/>
+  <node id="13396011555" lat="51.5242013" lon="-0.1169309"/>
+  <node id="13396011556" lat="51.5241959" lon="-0.1169537"/>
+  <node id="13396011557" lat="51.5242288" lon="-0.1162095"/>
+  <node id="13396011558" lat="51.5242331" lon="-0.1161913"/>
+  <node id="13396011559" lat="51.5242310" lon="-0.1162002">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13396011560" lat="51.5240812" lon="-0.1168330"/>
+  <node id="13396011561" lat="51.5240566" lon="-0.1168203"/>
+  <node id="13396011562" lat="51.5240524" lon="-0.1168330"/>
+  <node id="13842060018" lat="51.5247418" lon="-0.1149550"/>
+  <node id="13842060022" lat="51.5241619" lon="-0.1155189"/>
+  <node id="13842060023" lat="51.5241490" lon="-0.1155060"/>
+  <node id="13842060024" lat="51.5240692" lon="-0.1154105"/>
+  <node id="13842060025" lat="51.5239427" lon="-0.1152775"/>
+  <node id="13842448668" lat="51.5248374" lon="-0.1162475"/>
+  <node id="13842448678" lat="51.5240846" lon="-0.1168184"/>
+  <node id="13842559877" lat="51.5247554" lon="-0.1164771"/>
+  <node id="13842559878" lat="51.5247814" lon="-0.1165050"/>
+  <node id="13842559879" lat="51.5248639" lon="-0.1165938">
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="13842944922" lat="51.5241944" lon="-0.1168878"/>
+  <way id="81430722">
+    <nd ref="948810056"/>
+    <nd ref="13396011559"/>
+    <nd ref="12443172"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Brownlow Mews"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="81430731">
+    <nd ref="948810170"/>
+    <nd ref="948810149"/>
+    <nd ref="10884083496"/>
+    <tag k="covered" v="yes"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="layer" v="-1"/>
+    <tag k="maxheight" v="below_default"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Brownlow Mews"/>
+    <tag k="surface" v="sett"/>
+    <tag k="tunnel" v="building_passage"/>
+  </way>
+  <way id="741748763">
+    <nd ref="8837317628"/>
+    <nd ref="6943750649"/>
+    <nd ref="9024001783"/>
+    <nd ref="10547761257"/>
+    <nd ref="9287286714"/>
+    <nd ref="9024001789"/>
+    <nd ref="6943750652"/>
+    <nd ref="9042102899"/>
+    <nd ref="6943750654"/>
+    <nd ref="12709846284"/>
+    <nd ref="9042126286"/>
+    <nd ref="9287286716"/>
+    <nd ref="8837317636"/>
+    <nd ref="6943750665"/>
+    <nd ref="6335504269"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="source" v="https://consultations.wearecamden.org/communications-strategy-improvement/gray-s-inn-road-cycling-walking-road-safety-propos/supporting_documents/Consultation%20plans.pdf"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="827537931">
+    <nd ref="6335504265"/>
+    <nd ref="108909"/>
+    <nd ref="6335504269"/>
+    <tag k="cycleway:both" v="no"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="name:ja" v="グレイズ・イン・ロード"/>
+    <tag k="ref" v="A5200"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="827537932">
+    <nd ref="6943650957"/>
+    <nd ref="6335504265"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="name:ja" v="グレイズ・イン・ロード"/>
+    <tag k="ref" v="A5200"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="888009900">
+    <nd ref="9808795613"/>
+    <nd ref="12443172"/>
+    <nd ref="6335504264"/>
+    <nd ref="8787730930"/>
+    <nd ref="3360127822"/>
+    <tag k="cycleway:left" v="lane"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Guilford Street"/>
+    <tag k="name:etymology:wikidata" v="Q312593"/>
+    <tag k="ref" v="B502"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="949246250">
+    <nd ref="6335504263"/>
+    <nd ref="8837317633"/>
+    <tag k="cycleway:both" v="separate"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="name:ja" v="グレイズ・イン・ロード"/>
+    <tag k="ref" v="A5200"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="949246251">
+    <nd ref="6335504269"/>
+    <nd ref="6335504263"/>
+    <tag k="cycleway:both" v="separate"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="name:ja" v="グレイズ・イン・ロード"/>
+    <tag k="ref" v="A5200"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="949246252">
+    <nd ref="8787730932"/>
+    <nd ref="5619570539"/>
+    <nd ref="8787730933"/>
+    <tag k="cycleway:both" v="separate"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="name:ja" v="グレイズ・イン・ロード"/>
+    <tag k="ref" v="A5200"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="949246254">
+    <nd ref="8787730933"/>
+    <nd ref="9287286715"/>
+    <nd ref="6943650957"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="name:ja" v="グレイズ・イン・ロード"/>
+    <tag k="ref" v="A5200"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="954648755">
+    <nd ref="6335504269"/>
+    <nd ref="6943758090"/>
+    <nd ref="12769325162"/>
+    <nd ref="8836172411"/>
+    <nd ref="6943750657"/>
+    <nd ref="8784071420"/>
+    <nd ref="6943750681"/>
+    <nd ref="8836172410"/>
+    <nd ref="8836172409"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="source" v="https://consultations.wearecamden.org/communications-strategy-improvement/gray-s-inn-road-cycling-walking-road-safety-propos/supporting_documents/Consultation%20plans.pdf"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="954782755">
+    <nd ref="8837317633"/>
+    <nd ref="5619570538"/>
+    <nd ref="12726616103"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="cycleway:right" v="separate"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="name:ja" v="グレイズ・イン・ロード"/>
+    <tag k="ref" v="A5200"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="954782769">
+    <nd ref="8787730932"/>
+    <nd ref="9042102897"/>
+    <nd ref="9042102896"/>
+    <nd ref="8837317635"/>
+    <nd ref="6943650957"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1006650874">
+    <nd ref="6335504267"/>
+    <nd ref="1684437696"/>
+    <tag k="cycleway" v="lane"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Calthorpe Street"/>
+    <tag k="name:etymology:wikidata" v="Q18528526"/>
+    <tag k="ref" v="B502"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:ref" v="OS OpenData StreetView"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1006650875">
+    <nd ref="108909"/>
+    <nd ref="6335504266"/>
+    <nd ref="8787730929"/>
+    <nd ref="6335504267"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Calthorpe Street"/>
+    <tag k="name:etymology:wikidata" v="Q18528526"/>
+    <tag k="ref" v="B502"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:ref" v="OS OpenData StreetView"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1006870311">
+    <nd ref="1684437696"/>
+    <nd ref="9289257959"/>
+    <tag k="cycleway:left" v="lane"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Calthorpe Street"/>
+    <tag k="name:etymology:wikidata" v="Q18528526"/>
+    <tag k="ref" v="B502"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:ref" v="OS OpenData StreetView"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1068540424">
+    <nd ref="3360127822"/>
+    <nd ref="108909"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Guilford Street"/>
+    <tag k="name:etymology:wikidata" v="Q312593"/>
+    <tag k="ref" v="B502"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:ref" v="OS OpenData StreetView"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1171284887">
+    <nd ref="10884083496"/>
+    <nd ref="948810056"/>
+    <tag k="covered" v="yes"/>
+    <tag k="highway" v="unclassified"/>
+    <tag k="maxheight" v="below_default"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Brownlow Mews"/>
+    <tag k="surface" v="sett"/>
+  </way>
+  <way id="1381722146">
+    <nd ref="6943650957"/>
+    <nd ref="12792105840"/>
+    <nd ref="12792105835"/>
+    <nd ref="12792105836"/>
+    <nd ref="12792105837"/>
+    <nd ref="12792105838"/>
+    <nd ref="12792105839"/>
+    <nd ref="14776839"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="name" v="Gray's Inn Road"/>
+    <tag k="name:etymology:wikidata" v="Q7308924"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="left"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1443552244">
+    <nd ref="13246463243"/>
+    <nd ref="13842448668"/>
+    <nd ref="13246463244"/>
+    <nd ref="13395998134"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1460592833">
+    <nd ref="13395998123"/>
+    <nd ref="13395998122"/>
+    <nd ref="13395998121"/>
+    <nd ref="13395998136"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460592834">
+    <nd ref="13395998124"/>
+    <nd ref="3360127822"/>
+    <nd ref="13395998123"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460592835">
+    <nd ref="13395998129"/>
+    <nd ref="6335504269"/>
+    <nd ref="13395998128"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460592836">
+    <nd ref="13395998131"/>
+    <nd ref="13396011553"/>
+    <nd ref="13395998130"/>
+    <nd ref="13395998129"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460592837">
+    <nd ref="13395998132"/>
+    <nd ref="6335504266"/>
+    <nd ref="13395998131"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460592838">
+    <nd ref="13395998135"/>
+    <nd ref="13395998134"/>
+    <nd ref="13395998133"/>
+    <nd ref="13395998132"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460592839">
+    <nd ref="13395998136"/>
+    <nd ref="6335504265"/>
+    <nd ref="13395998135"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="dots"/>
+    <tag k="crossing:signals" v="yes"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460592840">
+    <nd ref="13395998128"/>
+    <nd ref="13395998127"/>
+    <nd ref="13395998126"/>
+    <nd ref="13395998125"/>
+    <nd ref="13395998124"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460595033">
+    <nd ref="9289257959"/>
+    <nd ref="1684437697"/>
+    <nd ref="11674350266"/>
+    <nd ref="10703295"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Calthorpe Street"/>
+    <tag k="name:etymology:wikidata" v="Q18528526"/>
+    <tag k="ref" v="B502"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:ref" v="OS OpenData StreetView"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1460595034">
+    <nd ref="13395998133"/>
+    <nd ref="11674361370"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460595035">
+    <nd ref="11674361369"/>
+    <nd ref="13842060018"/>
+    <nd ref="13396011553"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460595037">
+    <nd ref="13396011556"/>
+    <nd ref="13396011555"/>
+    <nd ref="13396011554"/>
+    <nd ref="13842944922"/>
+    <nd ref="13395998122"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460595039">
+    <nd ref="13396011558"/>
+    <nd ref="13396011559"/>
+    <nd ref="13396011557"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460595040">
+    <nd ref="13395998125"/>
+    <nd ref="13396011558"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1460595041">
+    <nd ref="13396011557"/>
+    <nd ref="13842448678"/>
+    <nd ref="13396011560"/>
+    <nd ref="13396011561"/>
+    <nd ref="13396011562"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720963">
+    <nd ref="13842060022"/>
+    <nd ref="13395998130"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720964">
+    <nd ref="13842060023"/>
+    <nd ref="13842060022"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515720965">
+    <nd ref="13842060023"/>
+    <nd ref="13842060024"/>
+    <nd ref="13842060025"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1515911253">
+    <nd ref="13395998121"/>
+    <nd ref="13842559877"/>
+    <nd ref="13842559878"/>
+    <nd ref="13842559879"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

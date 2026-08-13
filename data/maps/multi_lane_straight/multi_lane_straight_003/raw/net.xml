@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-30T19:13:11.190789+08:00 by Eclipse SUMO netconvert 1.27.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="data\map_sources\multi_lane_straight\multi_lane_straight_003\raw\osm.osm.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\map_sources\multi_lane_straight\multi_lane_straight_003\raw\net.xml"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <processing>
+        <geometry.remove value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.discard-simple value="true"/>
+        <tls.join value="true"/>
+        <tls.guess-signals value="true"/>
+    </tls_building>
+
+    <ramp_guessing>
+        <ramps.guess value="true"/>
+    </ramp_guessing>
+
+    <junctions>
+        <junctions.join value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="-697849.92,-5709458.23" convBoundary="0.00,0.00,514.73,121.58" origBoundary="-0.149234,51.501436,-0.141842,51.502662" projParameter="+proj=utm +zone=30 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+
+    <type id="highway.cycleway" priority="1" numLanes="1" speed="5.56" allow="bicycle" oneway="0" width="2.00"/>
+    <type id="highway.footway" priority="1" numLanes="1" speed="2.78" allow="pedestrian" oneway="1" width="2.00"/>
+    <type id="highway.residential" priority="3" numLanes="1" speed="13.89" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" oneway="0"/>
+
+    <edge id=":1130845644_0" function="internal">
+        <lane id=":1130845644_0_0" index="0" allow="pedestrian bicycle" speed="3.23" length="3.65" width="2.50" shape="489.17,101.11 490.12,101.71 490.45,102.33 490.15,102.96 489.23,103.61"/>
+    </edge>
+    <edge id=":1607421000_0" function="internal">
+        <lane id=":1607421000_0_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="3.65" length="4.67" shape="23.02,100.93 21.81,100.16 21.39,99.36 21.77,98.56 22.96,97.73"/>
+    </edge>
+    <edge id=":4487890200_0" function="internal">
+        <lane id=":4487890200_0_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="3.65" length="4.67" shape="514.67,85.13 515.90,85.89 516.33,86.67 515.96,87.49 514.79,88.33"/>
+    </edge>
+    <edge id=":78594239_0" function="internal">
+        <lane id=":78594239_0_0" index="0" allow="pedestrian bicycle" speed="3.23" length="3.65" width="2.50" shape="0.02,114.26 -0.93,113.65 -1.25,113.03 -0.95,112.40 -0.02,111.76"/>
+    </edge>
+
+    <edge id="-451984384" from="78594239" to="1130845644" priority="1" type="highway.cycleway" shape="0.00,113.01 27.27,112.49 489.20,102.36">
+        <lane id="-451984384_0" index="0" allow="pedestrian bicycle" speed="5.56" length="489.31" width="2.50" shape="-0.02,111.76 27.24,111.24 489.17,101.11"/>
+    </edge>
+    <edge id="-48049630#2" from="4487890200" to="1607421000" priority="3" type="highway.residential" shape="514.73,86.73 507.94,86.98 498.74,87.14 445.83,90.12 22.99,99.33">
+        <lane id="-48049630#2_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="8.94" length="491.95" shape="514.79,88.33 507.98,88.58 498.80,88.74 445.89,91.72 23.02,100.93"/>
+    </edge>
+    <edge id="1498235164" from="12254000724" to="2921613883" priority="1" type="highway.footway" spreadType="center" shape="67.88,88.86 143.11,87.81 225.65,86.11 365.94,85.71 459.29,81.55 492.37,80.69 501.68,79.66 507.84,78.63">
+        <lane id="1498235164_0" index="0" allow="pedestrian" speed="2.78" length="440.23" width="2.00" shape="67.88,88.86 143.11,87.81 225.65,86.11 365.94,85.71 459.29,81.55 492.37,80.69 501.68,79.66 507.84,78.63"/>
+    </edge>
+    <edge id="451984384" from="1130845644" to="78594239" priority="1" type="highway.cycleway" shape="489.20,102.36 27.27,112.49 0.00,113.01">
+        <lane id="451984384_0" index="0" allow="pedestrian bicycle" speed="5.56" length="489.32" width="2.50" shape="489.23,103.61 27.30,113.74 0.02,114.26"/>
+    </edge>
+    <edge id="48049630#0" from="1607421000" to="4487890200" priority="3" type="highway.residential" shape="22.99,99.33 445.83,90.12 498.74,87.14 507.94,86.98 514.73,86.73">
+        <lane id="48049630#0_0" index="0" disallow="tram rail_urban rail rail_electric rail_fast ship container cable_car subway aircraft wheelchair scooter drone" speed="8.94" length="491.91" shape="22.96,97.73 445.77,88.52 498.68,85.54 507.90,85.38 514.67,85.13"/>
+    </edge>
+    <edge id="5022026" from="1489231759" to="1489231790" priority="1" type="highway.footway" spreadType="center" shape="407.91,0.00 388.41,28.20 379.20,34.98 370.15,38.56 345.54,44.60 317.05,48.09 303.89,50.66 286.26,57.44 267.20,64.02 246.68,69.86 220.05,71.66 201.00,69.74 185.01,62.53">
+        <lane id="5022026_0" index="0" allow="pedestrian" speed="2.78" length="246.67" width="2.00" shape="407.91,0.00 388.41,28.20 379.20,34.98 370.15,38.56 345.54,44.60 317.05,48.09 303.89,50.66 286.26,57.44 267.20,64.02 246.68,69.86 220.05,71.66 201.00,69.74 185.01,62.53"/>
+    </edge>
+    <edge id="71799580" from="260278460" to="78594243" priority="1" type="highway.footway" spreadType="center" shape="24.10,121.58 26.96,120.83 73.14,119.75 378.51,113.84 437.36,113.15 463.39,112.84 494.26,113.07 509.21,103.67">
+        <lane id="71799580_0" index="0" allow="pedestrian" speed="2.78" length="487.99" width="2.00" shape="24.10,121.58 26.96,120.83 73.14,119.75 378.51,113.84 437.36,113.15 463.39,112.84 494.26,113.07 509.21,103.67"/>
+    </edge>
+
+    <junction id="1130845644" type="priority" x="489.20" y="102.36" incLanes="-451984384_0" intLanes=":1130845644_0_0" shape="489.20,102.36 489.15,99.86 489.20,102.36">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="12254000724" type="dead_end" x="67.88" y="88.86" incLanes="" intLanes="" shape="67.89,89.86 67.87,87.86"/>
+    <junction id="1489231759" type="dead_end" x="407.91" y="0.00" incLanes="" intLanes="" shape="407.09,-0.57 408.73,0.57"/>
+    <junction id="1489231790" type="dead_end" x="185.01" y="62.53" incLanes="5022026_0" intLanes="" shape="184.60,63.44 185.42,61.62"/>
+    <junction id="1607421000" type="priority" x="22.99" y="99.33" incLanes="-48049630#2_0" intLanes=":1607421000_0_0" shape="22.99,99.33 23.06,102.53 22.99,99.33">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="260278460" type="dead_end" x="24.10" y="121.58" incLanes="" intLanes="" shape="24.35,122.55 23.85,120.61"/>
+    <junction id="2921613883" type="dead_end" x="507.84" y="78.63" incLanes="1498235164_0" intLanes="" shape="507.68,77.64 508.00,79.62"/>
+    <junction id="4487890200" type="priority" x="514.73" y="86.73" incLanes="48049630#0_0" intLanes=":4487890200_0_0" shape="514.73,86.73 514.61,83.53 514.73,86.73">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="78594239" type="priority" x="0.00" y="113.01" incLanes="451984384_0" intLanes=":78594239_0_0" shape="0.00,113.01 0.05,115.51 0.00,113.01">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="78594243" type="dead_end" x="509.21" y="103.67" incLanes="71799580_0" intLanes="" shape="508.68,102.82 509.74,104.52"/>
+
+    <connection from="-451984384" to="451984384" fromLane="0" toLane="0" via=":1130845644_0_0" dir="t" state="M"/>
+    <connection from="-48049630#2" to="48049630#0" fromLane="0" toLane="0" via=":1607421000_0_0" dir="t" state="M"/>
+    <connection from="451984384" to="-451984384" fromLane="0" toLane="0" via=":78594239_0_0" dir="t" state="M"/>
+    <connection from="48049630#0" to="-48049630#2" fromLane="0" toLane="0" via=":4487890200_0_0" dir="t" state="M"/>
+
+    <connection from=":1130845644_0" to="451984384" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":1607421000_0" to="48049630#0" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":4487890200_0" to="-48049630#2" fromLane="0" toLane="0" dir="t" state="M"/>
+    <connection from=":78594239_0" to="-451984384" fromLane="0" toLane="0" dir="t" state="M"/>
+
+</net>

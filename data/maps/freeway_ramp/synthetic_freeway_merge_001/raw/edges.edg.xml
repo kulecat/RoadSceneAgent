@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge id="main_in" from="west" to="merge" numLanes="3" speed="30" priority="5" />
+  <edge id="main_out" from="merge" to="east" numLanes="3" speed="30" priority="5" />
+  <edge id="ramp_in" from="ramp_start" to="merge" numLanes="1" speed="18" priority="2" shape="-75,-55 -45,-35 -15,-12 0,0" />
+</edges>

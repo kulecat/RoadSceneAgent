@@ -1,0 +1,1561 @@
+{
+  "root": "outputs\\github_map_gallery_v2",
+  "generated_at": "2026-07-08",
+  "target": "GitHub Pages map gallery v2",
+  "category_count": 9,
+  "target_maps_per_category": 5,
+  "image_count": 45,
+  "categories": [
+    "multi_lane_straight",
+    "freeway_mainline",
+    "freeway_ramp",
+    "four_way_intersection",
+    "t_intersection",
+    "curve_road",
+    "roundabout",
+    "y_intersection_120",
+    "y_intersection_asymmetric"
+  ],
+  "prompt_bank": "outputs\\github_map_gallery_v2\\manifests\\map_prompt_bank.json",
+  "entries": [
+    {
+      "category": "multi_lane_straight",
+      "category_title": "Multi-lane straight",
+      "slot": 1,
+      "prompt_title": "One-way lane-change corridor",
+      "prompt": "A long one-way multi-lane straight road for lane-change and overtake interactions.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "lanes": 3
+      },
+      "map_id": "generated_multi_lane_straight_001",
+      "road_type": "multi_lane_straight",
+      "description": "A clean generated 3-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "cut_in",
+        "lane_change",
+        "multi_lane",
+        "multi_lane_straight",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\multi_lane_straight\\01_generated_multi_lane_straight_001_generated_multi_lane_straight_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\multi_lane_straight\\01_one-way_lane-change_corridor.png"
+    },
+    {
+      "category": "multi_lane_straight",
+      "category_title": "Multi-lane straight",
+      "slot": 2,
+      "prompt_title": "Four-lane same-direction corridor",
+      "prompt": "A wider same-direction straight road with four lanes and mild alignment variation.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "lanes": 4
+      },
+      "map_id": "generated_multi_lane_straight_002",
+      "road_type": "multi_lane_straight",
+      "description": "A clean generated 4-lane road with a gentle natural alignment for lane change and cut-in scenarios.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "cut_in",
+        "lane_change",
+        "multi_lane",
+        "multi_lane_straight",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\multi_lane_straight\\generated_multi_lane_straight_002\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\multi_lane_straight\\02_generated_multi_lane_straight_002_generated_multi_lane_straight_002.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\multi_lane_straight\\02_four-lane_same-direction_corridor.png"
+    },
+    {
+      "category": "multi_lane_straight",
+      "category_title": "Multi-lane straight",
+      "slot": 3,
+      "prompt_title": "Undivided bidirectional road",
+      "prompt": "A bidirectional road with opposite traffic and no physical median.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "bidirectional": true
+      },
+      "map_id": "generated_bidirectional_straight_001",
+      "road_type": "multi_lane_straight",
+      "description": "A clean generated bidirectional undivided road with 2 lane(s) in each direction and slight natural curvature.",
+      "tags": [
+        "adjacent_lane",
+        "bidirectional",
+        "clean",
+        "multi_lane_straight",
+        "opposite_direction",
+        "osm",
+        "straight",
+        "synthetic",
+        "undivided"
+      ],
+      "source_map_info": "data\\generated_maps\\multi_lane_straight\\generated_bidirectional_straight_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\multi_lane_straight\\03_generated_bidirectional_straight_001_generated_bidirectional_straight_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\multi_lane_straight\\03_undivided_bidirectional_road.png"
+    },
+    {
+      "category": "multi_lane_straight",
+      "category_title": "Multi-lane straight",
+      "slot": 4,
+      "prompt_title": "Divided straight with median",
+      "prompt": "A divided bidirectional straight road with a visible central median.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "median": true
+      },
+      "map_id": "generated_divided_straight_001",
+      "road_type": "multi_lane_straight",
+      "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+      "tags": [
+        "bidirectional",
+        "clean",
+        "divided",
+        "median",
+        "multi_lane",
+        "multi_lane_straight",
+        "opposite_direction",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\multi_lane_straight\\04_generated_divided_straight_001_generated_divided_straight_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\multi_lane_straight\\04_divided_straight_with_median.png"
+    },
+    {
+      "category": "multi_lane_straight",
+      "category_title": "Multi-lane straight",
+      "slot": 5,
+      "prompt_title": "Gentle curved straight corridor",
+      "prompt": "A mostly straight multilane corridor with a gentle natural bend.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "multi_lane_straight",
+        "naturalness": 0.35
+      },
+      "map_id": "generated_divided_straight_002",
+      "road_type": "multi_lane_straight",
+      "description": "A clean generated divided bidirectional road with 2 lane(s) in each direction and a central median.",
+      "tags": [
+        "bidirectional",
+        "clean",
+        "divided",
+        "median",
+        "multi_lane",
+        "multi_lane_straight",
+        "opposite_direction",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\multi_lane_straight\\generated_divided_straight_002\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\multi_lane_straight\\05_generated_divided_straight_002_generated_divided_straight_002.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\multi_lane_straight\\05_gentle_curved_straight_corridor.png"
+    },
+    {
+      "category": "freeway_mainline",
+      "category_title": "Freeway mainline",
+      "slot": 1,
+      "prompt_title": "Long mild freeway bend",
+      "prompt": "A long freeway mainline with a mild bend and three lanes.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline",
+        "lanes": 3
+      },
+      "map_id": "generated_freeway_mainline_001",
+      "road_type": "freeway_mainline",
+      "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "freeway",
+        "freeway_mainline",
+        "lane_change",
+        "mainline",
+        "multi_lane",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_mainline\\01_generated_freeway_mainline_001_generated_freeway_mainline_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_mainline\\01_long_mild_freeway_bend.png"
+    },
+    {
+      "category": "freeway_mainline",
+      "category_title": "Freeway mainline",
+      "slot": 2,
+      "prompt_title": "Nearly straight high-speed mainline",
+      "prompt": "A nearly straight high-speed freeway mainline for cut-in scenes.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      },
+      "map_id": "generated_freeway_mainline_002",
+      "road_type": "freeway_mainline",
+      "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "freeway",
+        "freeway_mainline",
+        "lane_change",
+        "mainline",
+        "multi_lane",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_002\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_mainline\\02_generated_freeway_mainline_002_generated_freeway_mainline_002.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_mainline\\02_nearly_straight_high-speed_mainline.png"
+    },
+    {
+      "category": "freeway_mainline",
+      "category_title": "Freeway mainline",
+      "slot": 3,
+      "prompt_title": "Offset freeway corridor",
+      "prompt": "A freeway mainline with slight lateral offset between start and end.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      },
+      "map_id": "generated_freeway_mainline_003",
+      "road_type": "freeway_mainline",
+      "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "freeway",
+        "freeway_mainline",
+        "lane_change",
+        "mainline",
+        "multi_lane",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_003\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_mainline\\03_generated_freeway_mainline_003_generated_freeway_mainline_003.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_mainline\\03_offset_freeway_corridor.png"
+    },
+    {
+      "category": "freeway_mainline",
+      "category_title": "Freeway mainline",
+      "slot": 4,
+      "prompt_title": "Wide gentle arc",
+      "prompt": "A freeway mainline with a wide gradual arc.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      },
+      "map_id": "generated_freeway_mainline_004",
+      "road_type": "freeway_mainline",
+      "description": "A clean generated freeway mainline with 3 lanes and a mild natural curve.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "freeway",
+        "freeway_mainline",
+        "lane_change",
+        "mainline",
+        "multi_lane",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\freeway_mainline\\generated_freeway_mainline_004\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_mainline\\04_generated_freeway_mainline_004_generated_freeway_mainline_004.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_mainline\\04_wide_gentle_arc.png"
+    },
+    {
+      "category": "freeway_mainline",
+      "category_title": "Freeway mainline",
+      "slot": 5,
+      "prompt_title": "Curved real-source mainline",
+      "prompt": "A larger freeway segment with pronounced curvature.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_mainline"
+      },
+      "map_id": "freeway_mainline_001",
+      "road_type": "freeway_mainline",
+      "description": "An OSM-derived freeway_mainline road structure with tags: adjacent_lane, dual_carriageway, expressway, freeway, freeway_mainline, high_speed, highway, highway_mainline.",
+      "tags": [
+        "adjacent_lane",
+        "dual_carriageway",
+        "expressway",
+        "freeway",
+        "freeway_mainline",
+        "high_speed",
+        "highway",
+        "highway_mainline",
+        "multi_lane",
+        "osm",
+        "same_direction",
+        "straight"
+      ],
+      "source_map_info": "data\\maps\\freeway_mainline\\freeway_mainline_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_mainline\\05_freeway_mainline_001_freeway_mainline_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_mainline\\05_curved_real-source_mainline.png"
+    },
+    {
+      "category": "freeway_ramp",
+      "category_title": "Freeway ramp",
+      "slot": 1,
+      "prompt_title": "Right-side merge ramp",
+      "prompt": "A right-side freeway merge ramp with a compact acceleration lane.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      },
+      "map_id": "generated_freeway_merge_001",
+      "road_type": "freeway_ramp",
+      "description": "A clean synthetic freeway merge with a three-lane mainline and one-lane on-ramp.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "cut_in",
+        "freeway",
+        "freeway_ramp",
+        "merge",
+        "osm",
+        "ramp",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\freeway_ramp\\generated_freeway_merge_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_ramp\\01_generated_freeway_merge_001_generated_freeway_merge_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_ramp\\01_right-side_merge_ramp.png"
+    },
+    {
+      "category": "freeway_ramp",
+      "category_title": "Freeway ramp",
+      "slot": 2,
+      "prompt_title": "Longer merge taper",
+      "prompt": "A freeway ramp with a longer acceleration taper before merging.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      },
+      "map_id": "generated_freeway_merge_002",
+      "road_type": "freeway_ramp",
+      "description": "A clean synthetic freeway merge with a three-lane mainline and one-lane on-ramp.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "cut_in",
+        "freeway",
+        "freeway_ramp",
+        "merge",
+        "osm",
+        "ramp",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\freeway_ramp\\generated_freeway_merge_002\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_ramp\\02_generated_freeway_merge_002_generated_freeway_merge_002.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_ramp\\02_longer_merge_taper.png"
+    },
+    {
+      "category": "freeway_ramp",
+      "category_title": "Freeway ramp",
+      "slot": 3,
+      "prompt_title": "Complex interchange fragment",
+      "prompt": "A more complex ramp/intersection fragment for routing stress cases.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      },
+      "map_id": "freeway_ramp_001",
+      "road_type": "freeway_ramp",
+      "description": "An OSM-derived freeway_ramp road structure with tags: adjacent_lane, freeway, freeway_ramp, highway, left_turn, merge, merge_conflict, multi_lane.",
+      "tags": [
+        "adjacent_lane",
+        "freeway",
+        "freeway_ramp",
+        "highway",
+        "left_turn",
+        "merge",
+        "merge_conflict",
+        "multi_lane",
+        "osm",
+        "ramp",
+        "right_turn",
+        "same_direction",
+        "straight"
+      ],
+      "source_map_info": "data\\maps\\freeway_ramp\\freeway_ramp_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_ramp\\03_freeway_ramp_001_freeway_ramp_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_ramp\\03_complex_interchange_fragment.png"
+    },
+    {
+      "category": "freeway_ramp",
+      "category_title": "Freeway ramp",
+      "slot": 4,
+      "prompt_title": "Asymmetric ramp network",
+      "prompt": "An asymmetric ramp network with multiple branch approaches.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      },
+      "map_id": "freeway_ramp_002",
+      "road_type": "freeway_ramp",
+      "description": "An OSM-derived freeway_ramp road structure with tags: adjacent_lane, freeway, freeway_ramp, highway, left_turn, merge, merge_conflict, multi_lane.",
+      "tags": [
+        "adjacent_lane",
+        "freeway",
+        "freeway_ramp",
+        "highway",
+        "left_turn",
+        "merge",
+        "merge_conflict",
+        "multi_lane",
+        "osm",
+        "ramp",
+        "right_turn",
+        "same_direction",
+        "straight"
+      ],
+      "source_map_info": "data\\maps\\freeway_ramp\\freeway_ramp_002\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_ramp\\04_freeway_ramp_002_freeway_ramp_002.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_ramp\\04_asymmetric_ramp_network.png"
+    },
+    {
+      "category": "freeway_ramp",
+      "category_title": "Freeway ramp",
+      "slot": 5,
+      "prompt_title": "Curved ramp corridor",
+      "prompt": "A curved ramp corridor with a long approach and exit.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "freeway_ramp"
+      },
+      "map_id": "freeway_ramp_003",
+      "road_type": "freeway_ramp",
+      "description": "An OSM-derived freeway_ramp road structure with tags: freeway, freeway_ramp, highway, left_turn, merge, merge_conflict, multi_lane, osm.",
+      "tags": [
+        "freeway",
+        "freeway_ramp",
+        "highway",
+        "left_turn",
+        "merge",
+        "merge_conflict",
+        "multi_lane",
+        "osm",
+        "ramp",
+        "right_turn",
+        "same_direction",
+        "straight"
+      ],
+      "source_map_info": "data\\maps\\freeway_ramp\\freeway_ramp_003\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\freeway_ramp\\05_freeway_ramp_003_freeway_ramp_003.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\freeway_ramp\\05_curved_ramp_corridor.png"
+    },
+    {
+      "category": "four_way_intersection",
+      "category_title": "Four-way intersection",
+      "slot": 1,
+      "prompt_title": "Orthogonal city crossroad",
+      "prompt": "A standard orthogonal four-way intersection with balanced approaches.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          0,
+          90,
+          180,
+          270
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.02
+      },
+      "map_id": "generated_four_way_intersection_001",
+      "road_type": "four_way_intersection",
+      "description": "A clean synthetic four-way signalized intersection with arm bearings 360,90,180,270 and 2 lane(s) per directed approach.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "four_way",
+        "four_way_intersection",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "signalized",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\four_way_intersection\\slot_01\\four_way_intersection\\generated_four_way_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\four_way_intersection\\01_generated_four_way_intersection_001_generated_four_way_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\four_way_intersection\\01_orthogonal_city_crossroad.png"
+    },
+    {
+      "category": "four_way_intersection",
+      "category_title": "Four-way intersection",
+      "slot": 2,
+      "prompt_title": "Skewed four-way intersection",
+      "prompt": "A lightly skewed four-way intersection with non-right-angle approaches.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          0,
+          82,
+          178,
+          265
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.08
+      },
+      "map_id": "generated_four_way_intersection_001",
+      "road_type": "four_way_intersection",
+      "description": "A clean synthetic four-way signalized intersection with arm bearings 359.9,81.9,178,265.1 and 2 lane(s) per directed approach.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "four_way",
+        "four_way_intersection",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "signalized",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\four_way_intersection\\slot_02\\four_way_intersection\\generated_four_way_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\four_way_intersection\\02_generated_four_way_intersection_001_generated_four_way_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\four_way_intersection\\02_skewed_four-way_intersection.png"
+    },
+    {
+      "category": "four_way_intersection",
+      "category_title": "Four-way intersection",
+      "slot": 3,
+      "prompt_title": "Offset urban crossroad",
+      "prompt": "A four-way urban intersection with all arms shifted away from perfect symmetry.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          5,
+          96,
+          185,
+          278
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.14
+      },
+      "map_id": "generated_four_way_intersection_001",
+      "road_type": "four_way_intersection",
+      "description": "A clean synthetic four-way signalized intersection with arm bearings 4.8,95.9,185.1,278.2 and 3 lane(s) per directed approach.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "four_way",
+        "four_way_intersection",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "signalized",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\four_way_intersection\\slot_03\\four_way_intersection\\generated_four_way_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\four_way_intersection\\03_generated_four_way_intersection_001_generated_four_way_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\four_way_intersection\\03_offset_urban_crossroad.png"
+    },
+    {
+      "category": "four_way_intersection",
+      "category_title": "Four-way intersection",
+      "slot": 4,
+      "prompt_title": "Wide-main skew crossroad",
+      "prompt": "A skewed crossroad with a wider main road and compact side-road geometry.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          0,
+          76,
+          190,
+          285
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.18
+      },
+      "map_id": "generated_four_way_intersection_001",
+      "road_type": "four_way_intersection",
+      "description": "A clean synthetic four-way signalized intersection with arm bearings 359.8,75.8,190.1,285.3 and 2 lane(s) per directed approach.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "four_way",
+        "four_way_intersection",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "signalized",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\four_way_intersection\\slot_04\\four_way_intersection\\generated_four_way_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\four_way_intersection\\04_generated_four_way_intersection_001_generated_four_way_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\four_way_intersection\\04_wide-main_skew_crossroad.png"
+    },
+    {
+      "category": "four_way_intersection",
+      "category_title": "Four-way intersection",
+      "slot": 5,
+      "prompt_title": "Rotated asymmetric crossroad",
+      "prompt": "A rotated asymmetric four-way intersection with an enlarged central region.",
+      "geometry_constraints": {
+        "road_type": "four_way_intersection",
+        "bearings_deg": [
+          12,
+          104,
+          198,
+          286
+        ],
+        "lanes_per_direction": 1,
+        "naturalness": 0.22
+      },
+      "map_id": "generated_four_way_intersection_001",
+      "road_type": "four_way_intersection",
+      "description": "A clean synthetic four-way signalized intersection with arm bearings 11.7,103.8,198.1,286.3 and 1 lane(s) per directed approach.",
+      "tags": [
+        "clean",
+        "four_way",
+        "four_way_intersection",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "signalized",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\four_way_intersection\\slot_05\\four_way_intersection\\generated_four_way_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\four_way_intersection\\05_generated_four_way_intersection_001_generated_four_way_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\four_way_intersection\\05_rotated_asymmetric_crossroad.png"
+    },
+    {
+      "category": "t_intersection",
+      "category_title": "T-intersection",
+      "slot": 1,
+      "prompt_title": "Standard T-intersection",
+      "prompt": "A standard T-intersection with a perpendicular side branch.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          180,
+          0,
+          90
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.03
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 180.0,0.0,90.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\t_intersection\\slot_01\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\t_intersection\\01_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\t_intersection\\01_standard_t-intersection.png"
+    },
+    {
+      "category": "t_intersection",
+      "category_title": "T-intersection",
+      "slot": 2,
+      "prompt_title": "Obtuse angled T",
+      "prompt": "A T-intersection where the side branch enters at an obtuse angle.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          185,
+          5,
+          112
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.1
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 185.0,5.0,112.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\t_intersection\\slot_02\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\t_intersection\\02_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\t_intersection\\02_obtuse_angled_t.png"
+    },
+    {
+      "category": "t_intersection",
+      "category_title": "T-intersection",
+      "slot": 3,
+      "prompt_title": "Acute skew T",
+      "prompt": "A skewed T-intersection with one acute branch.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          170,
+          350,
+          72
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.12
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 170.0,350.0,72.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\t_intersection\\slot_03\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\t_intersection\\03_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\t_intersection\\03_acute_skew_t.png"
+    },
+    {
+      "category": "t_intersection",
+      "category_title": "T-intersection",
+      "slot": 4,
+      "prompt_title": "Rotated three-way junction",
+      "prompt": "A rotated three-way junction for cross-traffic conflicts.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          95,
+          205
+        ],
+        "lanes_per_direction": 1,
+        "naturalness": 0.16
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 0.0,95.0,205.0 and 1 lane(s) per directed arm.",
+      "tags": [
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\t_intersection\\slot_04\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\t_intersection\\04_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\t_intersection\\04_rotated_three-way_junction.png"
+    },
+    {
+      "category": "t_intersection",
+      "category_title": "T-intersection",
+      "slot": 5,
+      "prompt_title": "Wide skewed T",
+      "prompt": "A wider skewed T-intersection with a large angle spread.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          15,
+          180,
+          285
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.18
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 15.0,180.0,285.0 and 3 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\t_intersection\\slot_05\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\t_intersection\\05_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\t_intersection\\05_wide_skewed_t.png"
+    },
+    {
+      "category": "curve_road",
+      "category_title": "Curve road",
+      "slot": 1,
+      "prompt_title": "Left curve",
+      "prompt": "A left-bending road segment for curve-following interaction.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      },
+      "map_id": "generated_left_curve_road_001",
+      "road_type": "curve_road",
+      "description": "A clean generated 2-lane road with a 40-degree left curve.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "curve",
+        "curve_road",
+        "lane_keep",
+        "left_curve",
+        "osm",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\curve_road\\generated_left_curve_road_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\curve_road\\01_generated_left_curve_road_001_generated_left_curve_road_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\curve_road\\01_left_curve.png"
+    },
+    {
+      "category": "curve_road",
+      "category_title": "Curve road",
+      "slot": 2,
+      "prompt_title": "Right curve",
+      "prompt": "A right-bending road segment for curve-following interaction.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      },
+      "map_id": "generated_right_curve_road_001",
+      "road_type": "curve_road",
+      "description": "A clean generated 2-lane road with a 40-degree right curve.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "curve",
+        "curve_road",
+        "lane_keep",
+        "osm",
+        "right_curve",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\curve_road\\generated_right_curve_road_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\curve_road\\02_generated_right_curve_road_001_generated_right_curve_road_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\curve_road\\02_right_curve.png"
+    },
+    {
+      "category": "curve_road",
+      "category_title": "Curve road",
+      "slot": 3,
+      "prompt_title": "S-curve",
+      "prompt": "An S-shaped road segment with two curvature directions.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      },
+      "map_id": "generated_s_curve_road_001",
+      "road_type": "curve_road",
+      "description": "A clean generated 2-lane S-curve road with alternating left and right curvature.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "curve",
+        "curve_road",
+        "lane_keep",
+        "osm",
+        "s_curve",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\curve_road\\generated_s_curve_road_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\curve_road\\03_generated_s_curve_road_001_generated_s_curve_road_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\curve_road\\03_s-curve.png"
+    },
+    {
+      "category": "curve_road",
+      "category_title": "Curve road",
+      "slot": 4,
+      "prompt_title": "Bidirectional curve",
+      "prompt": "A bidirectional curve with opposite-direction traffic.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      },
+      "map_id": "generated_bidirectional_left_curve_road_001",
+      "road_type": "curve_road",
+      "description": "A clean generated undivided bidirectional left-curve road with 2 lane(s) in each direction.",
+      "tags": [
+        "adjacent_lane",
+        "bidirectional",
+        "clean",
+        "curve",
+        "curve_road",
+        "lane_keep",
+        "left_curve",
+        "opposite_direction",
+        "osm",
+        "straight",
+        "synthetic",
+        "undivided"
+      ],
+      "source_map_info": "data\\generated_maps\\curve_road\\generated_bidirectional_left_curve_road_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\curve_road\\04_generated_bidirectional_left_curve_road_001_generated_bidirectional_left_curve_road_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\curve_road\\04_bidirectional_curve.png"
+    },
+    {
+      "category": "curve_road",
+      "category_title": "Curve road",
+      "slot": 5,
+      "prompt_title": "Divided curve",
+      "prompt": "A divided curve with a visible central median.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "curve_road"
+      },
+      "map_id": "generated_divided_right_curve_road_001",
+      "road_type": "curve_road",
+      "description": "A clean generated divided bidirectional right-curve road with 2 lane(s) in each direction.",
+      "tags": [
+        "bidirectional",
+        "clean",
+        "curve",
+        "curve_road",
+        "divided",
+        "lane_keep",
+        "median",
+        "opposite_direction",
+        "osm",
+        "right_curve",
+        "same_direction",
+        "straight",
+        "synthetic"
+      ],
+      "source_map_info": "data\\generated_maps\\curve_road\\generated_divided_right_curve_road_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\curve_road\\05_generated_divided_right_curve_road_001_generated_divided_right_curve_road_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\curve_road\\05_divided_curve.png"
+    },
+    {
+      "category": "roundabout",
+      "category_title": "Roundabout",
+      "slot": 1,
+      "prompt_title": "Four-arm circular roundabout",
+      "prompt": "A circular roundabout with four approach arms.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      },
+      "map_id": "generated_roundabout_001",
+      "road_type": "roundabout",
+      "description": "A clean generated 2-lane circle roundabout with approach bearings 23.2,95.9,203.0,303.8.",
+      "tags": [
+        "2_lane_roundabout",
+        "adjacent_lane",
+        "circle",
+        "clean",
+        "intersection",
+        "merge",
+        "osm",
+        "right_turn",
+        "roundabout",
+        "straight",
+        "synthetic",
+        "yield"
+      ],
+      "source_map_info": "data\\generated_maps\\roundabout\\generated_roundabout_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\roundabout\\01_generated_roundabout_001_generated_roundabout_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\roundabout\\01_four-arm_circular_roundabout.png"
+    },
+    {
+      "category": "roundabout",
+      "category_title": "Roundabout",
+      "slot": 2,
+      "prompt_title": "Five-arm roundabout",
+      "prompt": "A roundabout with five approach arms for dense traffic flow.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      },
+      "map_id": "generated_roundabout_002",
+      "road_type": "roundabout",
+      "description": "A clean generated 2-lane circle roundabout with approach bearings 351.4,72.5,150.9,232.6,303.0.",
+      "tags": [
+        "2_lane_roundabout",
+        "adjacent_lane",
+        "circle",
+        "clean",
+        "intersection",
+        "merge",
+        "osm",
+        "right_turn",
+        "roundabout",
+        "straight",
+        "synthetic",
+        "yield"
+      ],
+      "source_map_info": "data\\generated_maps\\roundabout\\generated_roundabout_002\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\roundabout\\02_generated_roundabout_002_generated_roundabout_002.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\roundabout\\02_five-arm_roundabout.png"
+    },
+    {
+      "category": "roundabout",
+      "category_title": "Roundabout",
+      "slot": 3,
+      "prompt_title": "Three-arm compact roundabout",
+      "prompt": "A compact three-arm roundabout.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      },
+      "map_id": "generated_roundabout_003",
+      "road_type": "roundabout",
+      "description": "A clean generated 2-lane circle roundabout with approach bearings 23.4,136.9,258.3.",
+      "tags": [
+        "2_lane_roundabout",
+        "adjacent_lane",
+        "circle",
+        "clean",
+        "cut_in",
+        "exit",
+        "intersection",
+        "lane_change",
+        "merge",
+        "multi_lane",
+        "osm",
+        "right_turn",
+        "roundabout",
+        "same_direction",
+        "straight",
+        "synthetic",
+        "yield"
+      ],
+      "source_map_info": "data\\generated_maps\\roundabout\\generated_roundabout_003\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\roundabout\\03_generated_roundabout_003_generated_roundabout_003.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\roundabout\\03_three-arm_compact_roundabout.png"
+    },
+    {
+      "category": "roundabout",
+      "category_title": "Roundabout",
+      "slot": 4,
+      "prompt_title": "Offset approach roundabout",
+      "prompt": "A roundabout with unevenly spaced approach arms.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      },
+      "map_id": "generated_roundabout_004",
+      "road_type": "roundabout",
+      "description": "A clean generated 2-lane circle roundabout with approach bearings 19.8,97.8,204.2,307.7.",
+      "tags": [
+        "2_lane_roundabout",
+        "adjacent_lane",
+        "circle",
+        "clean",
+        "cut_in",
+        "exit",
+        "intersection",
+        "lane_change",
+        "merge",
+        "multi_lane",
+        "osm",
+        "right_turn",
+        "roundabout",
+        "same_direction",
+        "straight",
+        "synthetic",
+        "yield"
+      ],
+      "source_map_info": "data\\generated_maps\\roundabout\\generated_roundabout_004\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\roundabout\\04_generated_roundabout_004_generated_roundabout_004.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\roundabout\\04_offset_approach_roundabout.png"
+    },
+    {
+      "category": "roundabout",
+      "category_title": "Roundabout",
+      "slot": 5,
+      "prompt_title": "Asymmetric multi-arm roundabout",
+      "prompt": "A multi-arm roundabout with asymmetric approach bearings.",
+      "geometry_constraints": {
+        "source": "existing",
+        "road_type": "roundabout"
+      },
+      "map_id": "generated_roundabout_005",
+      "road_type": "roundabout",
+      "description": "A clean generated 2-lane circle roundabout with approach bearings 347.7,72.8,153.0,234.9,301.9.",
+      "tags": [
+        "2_lane_roundabout",
+        "adjacent_lane",
+        "circle",
+        "clean",
+        "cut_in",
+        "exit",
+        "intersection",
+        "lane_change",
+        "merge",
+        "multi_lane",
+        "osm",
+        "right_turn",
+        "roundabout",
+        "same_direction",
+        "straight",
+        "synthetic",
+        "yield"
+      ],
+      "source_map_info": "data\\generated_maps\\roundabout\\generated_roundabout_005\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\roundabout\\05_generated_roundabout_005_generated_roundabout_005.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\roundabout\\05_asymmetric_multi-arm_roundabout.png"
+    },
+    {
+      "category": "y_intersection_120",
+      "category_title": "Y-intersection 120 deg",
+      "slot": 1,
+      "prompt_title": "Equal Y at 0/120/240",
+      "prompt": "A standard equal-angle Y-intersection with three 120-degree branches.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          120,
+          240
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.03
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 0.0,120.0,240.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_120\\slot_01\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_120\\01_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_120\\01_equal_y_at_0_120_240.png"
+    },
+    {
+      "category": "y_intersection_120",
+      "category_title": "Y-intersection 120 deg",
+      "slot": 2,
+      "prompt_title": "Rotated equal Y",
+      "prompt": "A rotated equal-angle Y-intersection preserving 120-degree separation.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          20,
+          140,
+          260
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.09
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 20.0,140.0,260.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_120\\slot_02\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_120\\02_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_120\\02_rotated_equal_y.png"
+    },
+    {
+      "category": "y_intersection_120",
+      "category_title": "Y-intersection 120 deg",
+      "slot": 3,
+      "prompt_title": "Wide equal Y",
+      "prompt": "A wider equal-angle Y-intersection with a large center region.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          40,
+          160,
+          280
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.12
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 40.0,160.0,280.0 and 3 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_120\\slot_03\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_120\\03_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_120\\03_wide_equal_y.png"
+    },
+    {
+      "category": "y_intersection_120",
+      "category_title": "Y-intersection 120 deg",
+      "slot": 4,
+      "prompt_title": "Compact rotated Y",
+      "prompt": "A compact equal-angle Y-intersection rotated around the center.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          60,
+          180,
+          300
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.16
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 60.0,180.0,300.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_120\\slot_04\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_120\\04_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_120\\04_compact_rotated_y.png"
+    },
+    {
+      "category": "y_intersection_120",
+      "category_title": "Y-intersection 120 deg",
+      "slot": 5,
+      "prompt_title": "Vertical equal Y",
+      "prompt": "A vertical equal-angle Y-intersection with mild natural curvature.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          90,
+          210,
+          330
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.2
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 90.0,210.0,330.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_120\\slot_05\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_120\\05_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_120\\05_vertical_equal_y.png"
+    },
+    {
+      "category": "y_intersection_asymmetric",
+      "category_title": "Asymmetric Y-intersection",
+      "slot": 1,
+      "prompt_title": "150/150/60 asymmetric Y",
+      "prompt": "An asymmetric Y-intersection with explicit 150,150,60 degree branch gaps.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          150,
+          300
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.04
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 0.0,150.0,300.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_asymmetric\\slot_01\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_asymmetric\\01_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_asymmetric\\01_150_150_60_asymmetric_y.png"
+    },
+    {
+      "category": "y_intersection_asymmetric",
+      "category_title": "Asymmetric Y-intersection",
+      "slot": 2,
+      "prompt_title": "140/160/60 asymmetric Y",
+      "prompt": "An asymmetric Y-intersection with 140,160,60 degree branch gaps.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          140,
+          300
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.08
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 0.0,140.0,300.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_asymmetric\\slot_02\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_asymmetric\\02_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_asymmetric\\02_140_160_60_asymmetric_y.png"
+    },
+    {
+      "category": "y_intersection_asymmetric",
+      "category_title": "Asymmetric Y-intersection",
+      "slot": 3,
+      "prompt_title": "130/160/70 asymmetric Y",
+      "prompt": "An asymmetric Y-intersection with a sharper side branch.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          0,
+          130,
+          290
+        ],
+        "lanes_per_direction": 3,
+        "naturalness": 0.12
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 0.0,130.0,290.0 and 3 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_asymmetric\\slot_03\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_asymmetric\\03_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_asymmetric\\03_130_160_70_asymmetric_y.png"
+    },
+    {
+      "category": "y_intersection_asymmetric",
+      "category_title": "Asymmetric Y-intersection",
+      "slot": 4,
+      "prompt_title": "Oblique asymmetric Y",
+      "prompt": "An oblique asymmetric Y-intersection suitable for crossing near-miss scenes.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          10,
+          155,
+          292
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.16
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 10.0,155.0,292.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_asymmetric\\slot_04\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_asymmetric\\04_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_asymmetric\\04_oblique_asymmetric_y.png"
+    },
+    {
+      "category": "y_intersection_asymmetric",
+      "category_title": "Asymmetric Y-intersection",
+      "slot": 5,
+      "prompt_title": "Skewed merge-like Y",
+      "prompt": "A skewed merge-like Y-intersection with a shallow branch approach.",
+      "geometry_constraints": {
+        "road_type": "t_intersection",
+        "bearings_deg": [
+          350,
+          120,
+          285
+        ],
+        "lanes_per_direction": 2,
+        "naturalness": 0.2
+      },
+      "map_id": "generated_t_intersection_001",
+      "road_type": "t_intersection",
+      "description": "A clean generated three-way intersection with arm bearings 350.0,120.0,285.0 and 2 lane(s) per directed arm.",
+      "tags": [
+        "adjacent_lane",
+        "clean",
+        "intersection",
+        "left_turn",
+        "merge",
+        "opposite_straight",
+        "osm",
+        "right_turn",
+        "straight",
+        "synthetic",
+        "t_intersection",
+        "three_way"
+      ],
+      "source_map_info": "outputs\\github_map_gallery_v2\\source_maps\\y_intersection_asymmetric\\slot_05\\t_intersection\\generated_t_intersection_001\\map_info.json",
+      "raw_render": "outputs\\github_map_gallery_v2\\raw_rendered\\y_intersection_asymmetric\\05_generated_t_intersection_001_generated_t_intersection_001.png",
+      "image": "outputs\\github_map_gallery_v2\\maps\\y_intersection_asymmetric\\05_skewed_merge-like_y.png"
+    }
+  ],
+  "category_contact_sheets": [
+    "outputs\\github_map_gallery_v2\\contact_sheets\\multi_lane_straight_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\freeway_mainline_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\freeway_ramp_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\four_way_intersection_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\t_intersection_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\curve_road_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\roundabout_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\y_intersection_120_contact_sheet.png",
+    "outputs\\github_map_gallery_v2\\contact_sheets\\y_intersection_asymmetric_contact_sheet.png"
+  ],
+  "master_contact_sheet": "outputs\\github_map_gallery_v2\\contact_sheets\\all_maps_contact_sheet.png",
+  "errors": []
+}

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:08:22Z"/>
+
+  <node id="196386" lat="51.6125498" lon="-0.1334630"/>
+  <node id="196388" lat="51.6134956" lon="-0.1317311"/>
+  <node id="1590827682" lat="51.6128309" lon="-0.1329967">
+    <tag k="direction" v="forward"/>
+    <tag k="maxheight" v="4.7"/>
+    <tag k="traffic_sign" v="GB:629.2A"/>
+  </node>
+  <node id="1745325107" lat="51.6128361" lon="-0.1332016"/>
+  <node id="1745325148" lat="51.6129710" lon="-0.1330178"/>
+  <node id="1745325160" lat="51.6126532" lon="-0.1335109"/>
+  <node id="1745361197" lat="51.6118814" lon="-0.1345397"/>
+  <node id="7216871112" lat="51.6129204" lon="-0.1325477"/>
+  <node id="11488409203" lat="51.6121178" lon="-0.1341659"/>
+  <node id="11505438297" lat="51.6122035" lon="-0.1342483">
+    <tag k="direction" v="backward"/>
+    <tag k="highway" v="give_way"/>
+  </node>
+  <node id="11505438299" lat="51.6122279" lon="-0.1342127">
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11505438300" lat="51.6121981" lon="-0.1342562">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="lowered"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11505438302" lat="51.6131365" lon="-0.1324525"/>
+  <node id="11505438304" lat="51.6129574" lon="-0.1327681">
+    <tag k="direction" v="backward"/>
+    <tag k="maxheight" v="4.7"/>
+    <tag k="traffic_sign" v="GB:629.2A"/>
+  </node>
+  <node id="11505438310" lat="51.6118241" lon="-0.1342907">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="flush"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11505438311" lat="51.6123288" lon="-0.1335411"/>
+  <node id="11505438314" lat="51.6134649" lon="-0.1314700"/>
+  <way id="8119808">
+    <nd ref="1745361197"/>
+    <nd ref="11488409203"/>
+    <nd ref="196386"/>
+    <nd ref="1590827682"/>
+    <nd ref="11505438304"/>
+    <nd ref="11505438302"/>
+    <nd ref="196388"/>
+    <tag k="alt_name" v="North Circular Road"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="cycleway:left" v="separate"/>
+    <tag k="cycleway:left:oneway" v="no"/>
+    <tag k="cycleway:right" v="no"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="4.7"/>
+    <tag k="maxspeed" v="40 mph"/>
+    <tag k="name" v="Telford Road"/>
+    <tag k="not:name" v="Telford Road North Circular Road"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A406"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:maxheight" v="sign"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="verge" v="right"/>
+  </way>
+  <way id="609816807">
+    <nd ref="11505438300"/>
+    <nd ref="11505438297"/>
+    <nd ref="11505438299"/>
+    <nd ref="1745325160"/>
+    <nd ref="1745325107"/>
+    <nd ref="1745325148"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="cycleway" v="sidewalk"/>
+    <tag k="cycleway:surface" v="asphalt"/>
+    <tag k="foot" v="designated"/>
+    <tag k="footway:surface" v="asphalt"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="is_sidepath" v="yes"/>
+    <tag k="is_sidepath:of:name" v="Telford Road"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Telford Road"/>
+    <tag k="oneway" v="no"/>
+    <tag k="segregated" v="yes"/>
+    <tag k="street:name" v="Telford Road"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1238522882">
+    <nd ref="11505438310"/>
+    <nd ref="11505438311"/>
+    <nd ref="7216871112"/>
+    <nd ref="11505438314"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Telford Road"/>
+    <tag k="street:name" v="Telford Road"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+
+</osm>

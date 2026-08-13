@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-31T13:47:27.213749+08:00 by Eclipse SUMO netconvert 1.27.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="data\map_sources\synthetic_clean\freeway_ramp\synthetic_freeway_merge_001\raw\nodes.nod.xml"/>
+        <edge-files value="data\map_sources\synthetic_clean\freeway_ramp\synthetic_freeway_merge_001\raw\edges.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="data\map_sources\synthetic_clean\freeway_ramp\synthetic_freeway_merge_001\raw\net.xml"/>
+    </output>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="12"/>
+    </junctions>
+
+    <report>
+        <no-warnings value="true"/>
+    </report>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="12" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="100.00,55.00" convBoundary="0.00,0.00,210.00,55.00" origBoundary="-100.00,-55.00,110.00,0.00" projParameter="!"/>
+
+    <edge id=":merge_0" function="internal">
+        <lane id=":merge_0_0" index="0" speed="10.58" length="8.07" shape="87.83,43.21 89.62,44.83 90.91,46.02 92.35,46.75 94.62,47.00"/>
+    </edge>
+    <edge id=":merge_1" function="internal">
+        <lane id=":merge_1_0" index="0" speed="30.00" length="8.12" shape="86.50,47.00 94.62,47.00"/>
+        <lane id=":merge_1_1" index="1" speed="30.00" length="8.12" shape="86.50,50.20 94.62,50.20"/>
+        <lane id=":merge_1_2" index="2" speed="30.00" length="8.12" shape="86.50,53.40 94.62,53.40"/>
+    </edge>
+
+    <edge id="main_in" from="west" to="merge" priority="5">
+        <lane id="main_in_0" index="0" speed="30.00" length="86.50" shape="0.00,47.00 86.50,47.00"/>
+        <lane id="main_in_1" index="1" speed="30.00" length="86.50" shape="0.00,50.20 86.50,50.20"/>
+        <lane id="main_in_2" index="2" speed="30.00" length="86.50" shape="0.00,53.40 86.50,53.40"/>
+    </edge>
+    <edge id="main_out" from="merge" to="east" priority="5">
+        <lane id="main_out_0" index="0" speed="30.00" length="115.38" shape="94.62,47.00 210.00,47.00"/>
+        <lane id="main_out_1" index="1" speed="30.00" length="115.38" shape="94.62,50.20 210.00,50.20"/>
+        <lane id="main_out_2" index="2" speed="30.00" length="115.38" shape="94.62,53.40 210.00,53.40"/>
+    </edge>
+    <edge id="ramp_in" from="ramp_start" to="merge" priority="2" shape="25.00,0.00 55.00,20.00 85.00,43.00 100.00,55.00">
+        <lane id="ramp_in_0" index="0" speed="18.00" length="76.34" shape="25.89,-1.33 55.93,18.70 85.99,41.74 87.83,43.21"/>
+    </edge>
+
+    <junction id="east" type="dead_end" x="210.00" y="55.00" incLanes="main_out_0 main_out_1 main_out_2" intLanes="" shape="210.00,45.40 210.00,55.00"/>
+    <junction id="merge" type="priority" x="100.00" y="55.00" incLanes="ramp_in_0 main_in_0 main_in_1 main_in_2" intLanes=":merge_0_0 :merge_1_0 :merge_1_1 :merge_1_2" shape="94.62,55.00 94.62,45.40 93.30,45.31 92.78,45.19 92.34,45.04 91.96,44.84 91.61,44.60 91.29,44.33 90.97,44.02 90.27,43.29 89.86,42.88 89.39,42.44 88.83,41.96 86.83,44.46 87.13,44.73 87.23,44.85 87.30,44.95 87.33,45.05 87.34,45.13 87.32,45.20 87.26,45.26 87.17,45.31 87.05,45.35 86.90,45.38 86.71,45.39 86.50,45.40 86.50,55.00">
+        <request index="0" response="1110" foes="1110" cont="0"/>
+        <request index="1" response="0000" foes="0001" cont="0"/>
+        <request index="2" response="0000" foes="0001" cont="0"/>
+        <request index="3" response="0000" foes="0001" cont="0"/>
+    </junction>
+    <junction id="ramp_start" type="dead_end" x="25.00" y="0.00" incLanes="" intLanes="" shape="25.00,0.00 26.78,-2.66"/>
+    <junction id="west" type="dead_end" x="0.00" y="55.00" incLanes="" intLanes="" shape="0.00,55.00 0.00,45.40"/>
+
+    <connection from="main_in" to="main_out" fromLane="0" toLane="0" via=":merge_1_0" dir="s" state="M"/>
+    <connection from="main_in" to="main_out" fromLane="1" toLane="1" via=":merge_1_1" dir="s" state="M"/>
+    <connection from="main_in" to="main_out" fromLane="2" toLane="2" via=":merge_1_2" dir="s" state="M"/>
+    <connection from="ramp_in" to="main_out" fromLane="0" toLane="0" via=":merge_0_0" dir="s" state="m"/>
+
+    <connection from=":merge_0" to="main_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":merge_1" to="main_out" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":merge_1" to="main_out" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from=":merge_1" to="main_out" fromLane="2" toLane="2" dir="s" state="M"/>
+
+</net>

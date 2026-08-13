@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:07:21Z"/>
+
+  <node id="17413841" lat="51.5865947" lon="-0.1842792">
+    <tag k="highway" v="turning_circle"/>
+  </node>
+  <node id="5220734625" lat="51.5861692" lon="-0.1857795"/>
+  <node id="5224240252" lat="51.5860310" lon="-0.1845116"/>
+  <node id="7611713410" lat="51.5865753" lon="-0.1899705"/>
+  <node id="8715807841" lat="51.5864606" lon="-0.1845431"/>
+  <node id="10748311418" lat="51.5864212" lon="-0.1886061"/>
+  <node id="10748311463" lat="51.5860548" lon="-0.1839995"/>
+  <node id="10748311464" lat="51.5860590" lon="-0.1841471"/>
+  <node id="10748311465" lat="51.5861157" lon="-0.1846504"/>
+  <node id="10748311471" lat="51.5861273" lon="-0.1859898"/>
+  <node id="10748311473" lat="51.5862513" lon="-0.1871014"/>
+  <node id="10748914480" lat="51.5859038" lon="-0.1840451">
+    <tag k="tactile_paving" v="no"/>
+  </node>
+  <node id="10748914482" lat="51.5861354" lon="-0.1846443">
+    <tag k="barrier" v="bollard"/>
+  </node>
+  <node id="10748914483" lat="51.5861417" lon="-0.1855273">
+    <tag k="crossing" v="no"/>
+    <tag k="traffic_calming" v="island"/>
+  </node>
+  <node id="10748914484" lat="51.5862366" lon="-0.1857140">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="flush"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="10748914501" lat="51.5862664" lon="-0.1872347"/>
+  <way id="941122477">
+    <nd ref="17413841"/>
+    <nd ref="8715807841"/>
+    <nd ref="10748914482"/>
+    <nd ref="10748311465"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1155848448">
+    <nd ref="7611713410"/>
+    <nd ref="10748311418"/>
+    <nd ref="10748914501"/>
+    <nd ref="10748311473"/>
+    <nd ref="10748311471"/>
+    <nd ref="10748914480"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="is_sidepath:of:name" v="Falloden Way"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Falloden Way"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1155848453">
+    <nd ref="10748914483"/>
+    <nd ref="5220734625"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lanes:backward" v="1"/>
+    <tag k="lanes:forward" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="30 mph"/>
+    <tag k="name" v="Falloden Way"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="parking:both:restriction" v="no_stopping"/>
+    <tag k="ref" v="A1"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="turn:lanes:forward" v="none|right"/>
+  </way>
+  <way id="1155848454">
+    <nd ref="5224240252"/>
+    <nd ref="10748914483"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="30 mph"/>
+    <tag k="name" v="Falloden Way"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="parking:both" v="separate"/>
+    <tag k="ref" v="A1"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1524470797">
+    <nd ref="10748311463"/>
+    <nd ref="10748311464"/>
+    <nd ref="10748311465"/>
+    <nd ref="10748914484"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Falloden Way"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+
+</osm>

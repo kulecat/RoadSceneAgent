@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-30T11:08:22Z"/>
+
+  <node id="109715" lat="51.4982660" lon="-0.1452124"/>
+  <node id="25507331" lat="51.4982113" lon="-0.1446408"/>
+  <node id="25507332" lat="51.4982659" lon="-0.1455244"/>
+  <node id="25507335" lat="51.4978054" lon="-0.1456737"/>
+  <node id="25507336" lat="51.4974218" lon="-0.1459369"/>
+  <node id="25507337" lat="51.4976223" lon="-0.1458045"/>
+  <node id="1232048350" lat="51.4981582" lon="-0.1442515"/>
+  <node id="2144176209" lat="51.4981044" lon="-0.1454705"/>
+  <node id="2144176212" lat="51.4981292" lon="-0.1454643"/>
+  <node id="2144176242" lat="51.4981577" lon="-0.1454686"/>
+  <node id="2314788166" lat="51.4981880" lon="-0.1467674"/>
+  <node id="2314796039" lat="51.4982652" lon="-0.1451259"/>
+  <node id="2314796042" lat="51.4982575" lon="-0.1450438"/>
+  <node id="2314797189" lat="51.4981844" lon="-0.1454810">
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="6648902959" lat="51.4982058" lon="-0.1465797"/>
+  <node id="10012442887" lat="51.4980626" lon="-0.1467520">
+    <tag k="barrier" v="kerb"/>
+    <tag k="tactile_paving" v="yes"/>
+  </node>
+  <node id="11238325714" lat="51.4982808" lon="-0.1447160"/>
+  <node id="12965630976" lat="51.4972892" lon="-0.1460950">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="12965630977" lat="51.4972871" lon="-0.1461775"/>
+  <node id="12965630978" lat="51.4972955" lon="-0.1462330"/>
+  <node id="12965630979" lat="51.4973175" lon="-0.1462734"/>
+  <node id="12965630980" lat="51.4980836" lon="-0.1467448"/>
+  <node id="12965630981" lat="51.4981004" lon="-0.1467246"/>
+  <node id="12965630982" lat="51.4981601" lon="-0.1464687"/>
+  <node id="12965630984" lat="51.4981094" lon="-0.1455334"/>
+  <node id="12965630985" lat="51.4981325" lon="-0.1455221"/>
+  <node id="12965630986" lat="51.4981659" lon="-0.1455161"/>
+  <node id="12965630987" lat="51.4981835" lon="-0.1455160">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="13168907814" lat="51.4983145" lon="-0.1468347"/>
+  <node id="13169125138" lat="51.4983002" lon="-0.1467485"/>
+  <node id="13169125139" lat="51.4983377" lon="-0.1451792"/>
+  <node id="13169125140" lat="51.4983159" lon="-0.1448596"/>
+  <node id="13169125141" lat="51.4983010" lon="-0.1447842"/>
+  <node id="13169144515" lat="51.4982190" lon="-0.1451654"/>
+  <node id="13169144516" lat="51.4982190" lon="-0.1453032"/>
+  <node id="13169152921" lat="51.4981915" lon="-0.1454292">
+    <tag k="barrier" v="kerb"/>
+    <tag k="kerb" v="flush"/>
+  </node>
+  <node id="13169174853" lat="51.4978125" lon="-0.1455825"/>
+  <node id="13196318219" lat="51.4981660" lon="-0.1447092">
+    <tag k="barrier" v="kerb"/>
+  </node>
+  <node id="13239614139" lat="51.4977834" lon="-0.1457813"/>
+  <node id="13721039055" lat="51.4983069" lon="-0.1467909"/>
+  <node id="13721064954" lat="51.4978257" lon="-0.1455735"/>
+  <node id="13721064955" lat="51.4981685" lon="-0.1447307"/>
+  <node id="13721065019" lat="51.4981986" lon="-0.1453964"/>
+  <node id="13734894988" lat="51.4977631" lon="-0.1457039"/>
+  <way id="4256992">
+    <nd ref="25507332"/>
+    <nd ref="2314797189"/>
+    <nd ref="2144176242"/>
+    <nd ref="2144176212"/>
+    <nd ref="2144176209"/>
+    <nd ref="25507335"/>
+    <nd ref="13734894988"/>
+    <nd ref="25507337"/>
+    <nd ref="25507336"/>
+    <tag k="cycleway:left" v="no"/>
+    <tag k="highway" v="secondary"/>
+    <tag k="lanes" v="1"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="maxspeed:type" v="GB:zone20"/>
+    <tag k="name" v="Beeston Place"/>
+    <tag k="name:etymology:wikidata" v="Q1791022"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="ref" v="B312"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="source:ref" v="OS OpenData StreetView"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="206702994">
+    <nd ref="2314788166"/>
+    <nd ref="6648902959"/>
+    <nd ref="25507332"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="horse" v="yes"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Lower Grosvenor Place"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A302"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q65672354"/>
+  </way>
+  <way id="245607865">
+    <nd ref="25507332"/>
+    <nd ref="109715"/>
+    <nd ref="2314796039"/>
+    <nd ref="2314796042"/>
+    <nd ref="25507331"/>
+    <nd ref="1232048350"/>
+    <tag k="bicycle" v="yes"/>
+    <tag k="foot" v="yes"/>
+    <tag k="highway" v="trunk"/>
+    <tag k="horse" v="yes"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="20 mph"/>
+    <tag k="name" v="Lower Grosvenor Place"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="operator" v="Transport for London"/>
+    <tag k="operator:wikidata" v="Q682520"/>
+    <tag k="ref" v="A302"/>
+    <tag k="sidewalk:both" v="separate"/>
+    <tag k="surface" v="asphalt"/>
+    <tag k="wikidata" v="Q65672354"/>
+  </way>
+  <way id="1411071534">
+    <nd ref="12965630976"/>
+    <nd ref="12965630977"/>
+    <nd ref="12965630978"/>
+    <nd ref="12965630979"/>
+    <nd ref="10012442887"/>
+    <nd ref="12965630980"/>
+    <nd ref="12965630981"/>
+    <nd ref="12965630982"/>
+    <nd ref="12965630987"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1411071535">
+    <nd ref="13239614139"/>
+    <nd ref="12965630984"/>
+    <nd ref="12965630985"/>
+    <nd ref="12965630986"/>
+    <nd ref="12965630987"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1432732590">
+    <nd ref="13168907814"/>
+    <nd ref="13721039055"/>
+    <nd ref="13169125138"/>
+    <nd ref="13169125139"/>
+    <nd ref="13169125140"/>
+    <nd ref="13169125141"/>
+    <nd ref="11238325714"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1432737950">
+    <nd ref="12965630987"/>
+    <nd ref="2314797189"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1432737951">
+    <nd ref="13169152921"/>
+    <nd ref="2314797189"/>
+    <tag k="crossing" v="unmarked"/>
+    <tag k="crossing:markings" v="no"/>
+    <tag k="footway" v="crossing"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1432739489">
+    <nd ref="13169144516"/>
+    <nd ref="13721064954"/>
+    <nd ref="13169174853"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1435725155">
+    <nd ref="13196318219"/>
+    <nd ref="13721064955"/>
+    <nd ref="13169144515"/>
+    <nd ref="13169144516"/>
+    <nd ref="13721065019"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1498235212">
+    <nd ref="13721065019"/>
+    <nd ref="13169152921"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+
+</osm>

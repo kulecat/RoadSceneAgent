@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges>
+  <edge id="curve" from="start" to="end" numLanes="2" speed="16.7" priority="3" shape="-70,-20 -45,-8 -20,10 10,25 40,33 70,35" />
+</edges>
